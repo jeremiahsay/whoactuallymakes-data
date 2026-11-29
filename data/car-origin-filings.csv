@@ -658,6 +658,15 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2026,Mazda Motor Corporation,Mazda,MX-5 Miata,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
 2026,Mazda Motor Corporation,Mazda,Mazda3,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
 2026,Mazda Motor Corporation,Mazda,Mazda3,PC,10,70,M,15,J,M,M+J,TH+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2020,Polestar,Polestar,PS1 Aut (8vxl) FWD + ERAD,PC,1,40,CH,20,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2021,Polestar,Polestar,PS1 Aut (8vxl) FWD + ERAD,PC,1,40,CH,20,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Polestar,Polestar,PS2 (Polestar 2),PC,1,95,CH,5,SE,CH,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2022,Polestar,Polestar,PS2 (Polestar 2) Dual Motor,PC,1,95,CH,5,TH,CH,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Polestar,Polestar,PS2 (Polestar 2) Single Motor,PC,1,95,CH,5,TH,CH,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2024,Polestar,Polestar,Polestar 2 AWD (Dual Motor),PC,0,95,CH,,,CH,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Polestar,Polestar,Polestar 2 RWD (Single Motor),PC,0,95,CH,,,CH,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2025,Polestar,Polestar,Polestar 2,PC,1,95,CH,,,CH,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Polestar,Polestar,Polestar 3,MPV,1,95,CH,,,CH,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2018,Subaru,Subaru,BRZ,PC,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Subaru,Subaru,Crosstrek,MPV,5,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Subaru,Subaru,Forester,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
@@ -983,3 +992,189 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2026,Toyota,Toyota,bZ Woodland,MPV,0,75,J,25,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
 2026,Toyota,Toyota,bZ4x,MPV,0,80,J,20,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
 2027,Toyota,Toyota,Land Cruiser,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
+2018,Volvo,Volvo,S60 Aut (8vxl) AWD (T5 AWD),PC,1,25,BE,20,SW,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S60 Aut (8vxl) AWD (T6 AWD),PC,1,20,BE,20,SW,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S60 Aut (8vxl) FWD (T5 FWD),PC,1,30,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S60 Polestar Aut (8vxl) AWD (T6 AWD),PC,1,30,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S60CC Aut (8vxl) AWD (T5 AWD),MPV,1,30,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S60L Aut (8vxl) AWD (T5 AWD),PC,1,40,CH,20,SW,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S60L Aut (8vxl) FWD (T5 FWD),PC,1,40,CH,20,SW,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S90 Aut (8vxl) AWD (T5 AWD),PC,1,40,CH,30,SW,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S90 Aut (8vxl) AWD (T6 AWD),PC,1,40,CH,30,SW,CH,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S90 Aut (8vxl) FWD (T5 FWD),PC,1,30,CH,30,SW,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,S90 Aut (8vxl) FWD + ERAD (T8 AWD),PC,3,30,CH,15,SW,CH,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V60 Aut (8vxl) AWD (T5 AWD),PC,1,25,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V60 Aut (8vxl) AWD (T6 AWD),PC,1,25,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V60 Aut (8vxl) FWD (T5 FWD),PC,1,30,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V60 Polestar Aut (8vxl) AWD (T6 AWD),PC,1,30,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V60CC Aut (8vxl) AWD (T5 AWD),MPV,1,30,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V90 Aut (8vxl) AWD (T6 AWD),PC,1,35,SW,15,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V90 Aut (8vxl) FWD (T5 FWD),PC,1,35,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V90 CC Aut (8vxl) AWD (T5 AWD),MPV,1,35,SW,10,F,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,V90 CC Aut (8vxl) AWD (T6 AWD),MPV,1,30,SW,15,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,XC60 Aut (8vxl) AWD (T5 AWD),MPV,1,30,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,XC60 Aut (8vxl) AWD (T6 AWD),MPV,1,30,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,XC90 Aut (8vxl) AWD (T5 AWD),MPV,1,35,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,XC90 Aut (8vxl) AWD (T6 AWD),MPV,1,35,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,XC90 Aut (8vxl) FWD (T5 FWD),MPV,1,35,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2018,Volvo,Volvo,XC90 Excellence Aut (8vxl) FWD + ERAD,MPV,,25,SW,,,SW,SW,,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
+2019,Volvo,Volvo,S60 Aut (8vxl) AWD (T6 AWD),PC,20,20,SW,20,BE,US,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,S60 Aut (8vxl) FWD (T5 FWD),PC,20,20,SW,15,BE,US,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,S90 Aut (8vxl) AWD (T5 AWD),PC,1,50,CH,10,SW,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,S90 Aut (8vxl) AWD (T6 AWD),PC,1,45,CH,20,SW,CH,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,S90 Aut (8vxl) FWD (T5 FWD),PC,1,50,CH,10,SW,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,S90 Aut (8vxl) FWD + ERAD (T8 AWD),PC,3,30,CH,20,SW,CH,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,V60 Aut (8vxl) AWD (T5 AWD),PC,6,25,SW,20,BE,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,V60 Aut (8vxl) FWD (T5 FWD),PC,6,20,SW,20,BE,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,V90 Aut (8vxl) AWD (T6 AWD),PC,1,35,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,V90 Aut (8vxl) FWD (T5 FWD),PC,1,30,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,V90 CC Aut (8vxl) AWD (T5 AWD),MPV,1,35,SW,10,FR,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,V90 CC Aut (8vxl) AWD (T6 AWD),MPV,1,30,SW,15,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC40 Aut (8vxl) AWD (T5 AWD),MPV,1,25,BE,20,SW,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC40 Aut (8vxl) FWD (T4 FWD),MPV,1,20,BE,20,SW,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC60 Aut (8vxl) AWD (T5 AWD),MPV,1,65,CH,15,SW,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC60 Aut (8vxl) AWD (T6 AWD),MPV,1,45,CH,20,SW,CH,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC60 Aut (8vxl) FWD (T5 FWD),MPV,1,65,CH,10,SW,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC60 Aut (8vxl) FWD + ERAD (T8 AWD),MPV,5,30,CH,15,SW,CH,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC90 Aut (8vxl) AWD (T5 AWD),MPV,1,35,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC90 Aut (8vxl) AWD (T6 AWD),MPV,1,40,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC90 Aut (8vxl) FWD (T5 FWD),MPV,1,30,SW,10,G,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC90 Aut (8vxl) FWD + ERAD (T8 AWD),MPV,5,30,SW,10,K,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2019,Volvo,Volvo,XC90 Excellence Aut (8vxl) FWD +,MPV,5,25,SW,10,K,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2019_aala_alpha_06042019.pdf
+2020,Volvo,Volvo,S60 Aut (8vxl) AWD (T6 AWD),PC,20,20,SE,20,BE,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,S60 Aut (8vxl) FWD (T5 FWD),PC,20,20,SE,15,BE,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,S60 Aut (8vxl) FWD + AWD (Polestar,PC,17,15,JP,10,SE,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,S60 Aut (8vxl) FWD + AWD (T8 AWD),PC,10,20,BE,15,SE,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,S90 Aut (8vxl) AWD (T6 AWD),PC,1,45,CH,20,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,S90 Aut (8vxl) FWD + ERAD (T8 AWD),PC,3,30,CH,20,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,V60 Aut (8vxl) FWD (T5 FWD),PC,1,30,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,V60 Aut (8vxl) FWD + AWD (Polestar,PC,1,30,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,V60 CC Aut (8vxl) AWD (T5 AWD),MPV,1,20,SE,20,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,V90 Aut (8vxl) AWD (T6 AWD),PC,1,35,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,V90 Aut (8vxl) FWD (T5 FWD),PC,1,30,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,V90 CC Aut (8vxl) AWD (T6 AWD),MPV,1,30,SE,15,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC40 Aut (8vxl) AWD (T5 AWD),MPV,1,25,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC40 Aut (8vxl) FWD (T4 FWD),MPV,1,20,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC60 Aut (8vxl) AWD (T5 AWD),MPV,1,25,SE,15,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC60 Aut (8vxl) AWD (T6 AWD),MPV,1,25,SE,15,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC60 Aut (8vxl) FWD (T5 FWD),MPV,1,25,SE,10,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC60 Aut (8vxl) FWD + ERAD (Polestar,MPV,3,20,SE,15,CH,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC60 Aut (8vxl) FWD + ERAD (T8 AWD),MPV,3,20,SE,10,KR,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC90 Aut (8vxl) AWD (T5 AWD),MPV,1,30,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC90 Aut (8vxl) AWD (T6 AWD),MPV,1,40,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC90 Aut (8vxl) AWD (T6 AWD) (6 seat),MPV,1,30,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC90 Aut (8vxl) FWD (T5 FWD),MPV,1,30,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2020,Volvo,Volvo,XC90 Aut (8vxl) FWD + ERAD (T8 AWD),MPV,3,30,SE,10,KR,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2021,Volvo,Volvo,S60 Aut (8vxl) AWD (T6 AWD),PC,20,20,SE,15,BE,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,S60 Aut (8vxl) FWD (T5 FWD),PC,20,20,SE,15,BE,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,S60 Aut (8vxl) FWD + AWD (Polestar,PC,17,15,JP,10,SE,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,S60 Aut (8vxl) FWD + AWD (T8 AWD),PC,10,20,BE,15,SE,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,S90 Aut (8vxl) AWD (T6 AWD),PC,1,45,CH,20,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,S90 Aut (8vxl) FWD + ERAD (T8 AWD),PC,3,30,CH,15,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V60 Aut (8vxl) AWD (T6 AWD),PC,5,25,SE,20,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V60 Aut (8vxl) AWD (T6 AWD),PC,0,25,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V60 Aut (8vxl) FWD (T5 FWD),PC,5,20,SE,20,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V60 Aut (8vxl) FWD (T5 FWD),PC,5,20,SE,20,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V60 Aut (8vxl) FWD (T5 FWD),PC,5,20,SE,20,BE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V60 Aut (8vxl) FWD + AWD (Polestar Engineered),PC,5,15,SE,15,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V60 Aut (8vxl) FWD + AWD (T8 AWD),PC,5,15,SE,15,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V60 CC Aut (8vxl) AWD (T5 AWD),PC,1,20,SE,20,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V90 Aut (8vxl) AWD (T6 AWD),PC,1,35,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V90 Aut (8vxl) FWD (T5 FWD),PC,1,30,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,V90 CC Aut (8vxl) AWD (T6 AWD),MPV,1,30,SE,15,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC40 Aut (8vxl) AWD (T4 AWD),MPV,1,20,SE,15,BE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC40 Aut (8vxl) AWD (T5 AWD),MPV,1,25,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC40 Aut (8vxl) FWD (T4 FWD),MPV,1,20,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC60 Aut (8vxl) AWD (T5 AWD),MPV,1,20,SE,15,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC60 Aut (8vxl) AWD (T6 AWD),MPV,1,25,SE,15,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC60 Aut (8vxl) FWD (T5 FWD),MPV,1,25,SE,15,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC60 Aut (8vxl) FWD + ERAD (Polestar,MPV,3,15,SE,15,CH,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC90 Aut (8vxl) AWD (T5 AWD),MPV,1,35,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC90 Aut (8vxl) AWD (T6 AWD),MPV,1,30,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo,Volvo,XC90 Aut (8vxl) FWD (T5 FWD),MPV,1,35,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2021,Volvo Volvo,Volvo,XC90 Aut (8vxl) FWD + ERAD (T8 AWD) (6 seat) XC90 Aut (8vxl) FWD + ERAD (T8 AWD) MPV,MPV,3,30,SE,10,G,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
+2022,Volvo,Volvo,S60 B5 AWD Inscription,PC,30,15,SE,10,MX,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 B5 AWD Momentum,PC,30,20,SE,10,MX,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 B5 AWD R-Design,PC,30,20,SE,10,MX,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 B5 FWD Inscription,PC,35,15,SE,10,MX,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 B5 FWD Momentum,PC,35,20,SE,10,MX,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 B5 FWD R-Design,PC,35,15,SE,10,MX,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 Polestar Engineered,PC,25,15,SE,10,K,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 Recharge T8 eAWD Inscription,PC,25,15,SE,15,K,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 Recharge T8 eAWD R-Design,PC,25,15,SE,15,K,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S60 Recharge T8 eAWD R-Design,PC,25,15,SE,15,K,USA,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S90 B6 AWD Inscription,PC,1,75,CH,10,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S90 B6 AWD Momentum,PC,1,75,CH,10,J,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S90 B6 AWD R-Design,PC,1,75,CH,10,J,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S90 Recharge R-Design,PC,1,45,CH,15,K,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,S90 Recharge R-Design,PC,1,45,CH,15,K,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,V60 Cross Country T5 AWD,MPV,1,40,SE,10,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,V60 T8 eAWD Polestar Engineered,PC,1,30,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,V90 Cross Country B6 AWD,MPV,1,45,SE,10,CZ,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC40 Recharge Twin - Level 2,MPV,1,40,PL,25,CH,BE,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC40 Recharge Twin - Level 3,MPV,1,30,CH,10,BE,BE,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC40 T4 FWD Inscription,MPV,1,20,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC40 T4 FWD Momentum,MPV,1,20,SE,20,BE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC40 T4 FWD R-Design,MPV,1,20,BE,20,SE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC40 T5 AWD Inscription,MPV,1,25,SE,25,BE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC40 T5 AWD Momentum,MPV,1,25,SE,25,BE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC40 T5 AWD R-Design,MPV,1,25,SE,25,BE,BE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 B5 AWD Inscription,MPV,1,40,SE,10,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 B5 AWD Momentum,MPV,1,40,SE,10,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 B5 AWD R-Design,MPV,1,45,SE,10,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 B5 FWD Inscription,MPV,1,40,SE,10,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 B5 FWD Momentum,MPV,1,40,SE,10,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 B5 FWD R-Design,MPV,1,40,SE,10,CH,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 B6 AWD Inscription,MPV,1,40,SE,10,CZ,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 B6 AWD R-Design,MPV,1,40,SE,10,CZ,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 Polestar Engineered,MPV,5,30,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 Recharge eAWD Inscription,MPV,1,30,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 Recharge eAWD Inscription,MPV,1,30,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC60 Recharge eAWD R-Design,MPV,1,30,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 Recharge T8 eAWD Inscription,MPV,1,35,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 Recharge T8 eAWD Inscription,MPV,1,35,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 Recharge T8 eAWD Inscription,MPV,1,35,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 Recharge T8 eAWD Inscription 6-,MPV,1,35,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 Recharge T8 eAWD R-Design,MPV,1,35,SE,20,PL,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 T5 AWD Momentum,MPV,1,50,SE,10,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 T5 FWD Momentum,MPV,1,50,SE,10,BE,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 T6 AWD Inscription,MPV,1,50,SE,10,CZ,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 T6 AWD Inscription 6-Seater,MPV,1,50,SE,10,CZ,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 T6 AWD Momentum,MPV,1,50,SE,10,CZ,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2022,Volvo,Volvo,XC90 T6 AWD Momentum 6-Seater,MPV,1,50,SE,10,CZ,SE,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/MY2022-AALA-Alphabetical-4-11-24_0.pdf
+2024,Volvo,Volvo,C40 Recharge RWD,MPV,0,50,CH,,,BE,SW,SW,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,C40 Recharge Twin AWD,MPV,0,45,PL,15,CH,,,,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,S60 B5,PC,30,15,SW,,,USA,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,S60 Recharge,PC,20,20,FN,15,SW,USA,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,S90 B6,PC,0,80,CH,,,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,S90 Recharge,PC,0,75,CH,,,CH,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,V60 Cross Country B5,MPV,0,40,SW,10,PL,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,V60 Recharge,PC,0,30,SW,20,FN,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,V90 Cross Country B6,MPV,0,45,SW,,,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,XC40 B5,MPV,0,20,SW,,,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,XC40 Recharge RWD,MPV,0,50,CH,,,BE,SW,SW,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,XC40 Recharge Twin AWD,MPV,0,45,PL,15,CH,,,,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,XC60 B5,MPV,0,40,SW,,,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,XC60 Recharge,MPV,0,30,SW,20,FN,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,XC90 B5,MPV,0,50,SW,,,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,XC90 B6,MPV,0,45,SW,,,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2024,Volvo,Volvo,XC90 Recharge,MPV,0,35,SW,20,FN,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2025,Volvo,Volvo,EC40 Single Motor,MPV,0,40,CH,15,SW,BE,SW,SW,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,EC40 Twin Motor,MPV,0,40,CH,15,SW,,,,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,EC40 Twin Motor,MPV,0,40,CH,,,,,,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,EX40 Single Motor,MPV,0,40,CH,15,SW,BE,SW,SW,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,EX90 Twin Motor Plus,MPV,20,30,M,30,CH,US,SW,SW,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,EX90 Twin Motor Ultra,MPV,25,30,M,30,CH,US,SW,SW,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,Engineered Plug-in,PC,0,30,SW,15,FN,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,S60 B5,PC,30,15,SW,,,US,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,S60 T8 Plug-in Hybrid,PC,20,15,FN,15,SW,US,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,S90 B6,PC,0,75,CH,,,CH,CH,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,S90 T8 Plug-in Hybrid,PC,0,70,CH,15,SW,CH,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,V60 Cross Country B5,MPV,0,25,SW,20,BE,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,V90 Cross Country B6,MPV,0,45,SW,,,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,XC40 B5,MPV,0,25,SW,,,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,XC60 B5,MPV,0,40,SW,,,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,XC60 T8 Plug-in Hybrid,MPV,0,30,SW,15,FN,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,XC90 B5,MPV,0,50,SW,,,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,XC90 B6,MPV,0,50,SW,,,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Volvo,Volvo,XC90 T8 Plug-in Hybrid,MPV,0,35,SW,15,FN,SW,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf

@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-28",
- "last_change": "2026-11-28",
+ "generated": "2026-11-29",
+ "last_change": "2026-11-29",
  "cadence_months": {
   "confirmed": 12,
   "documented": 6,
@@ -483,7 +483,7 @@
    "once": false,
    "last": "2026-11-06",
    "due": "2027-11-06",
-   "result": "39 rule texts on file"
+   "result": "46 rule texts on file"
   },
   {
    "id": "usda-legend-read",
@@ -671,8 +671,8 @@
    "file_url": null,
    "hand_note": "A weekly read of TTB's label approvals for Kirkland (Sundays). TTB doesn't answer our servers, so it runs from a desktop computer. A person reads each new label before it is added.",
    "once": false,
-   "last": "2026-11-22",
-   "due": "2026-11-29",
+   "last": "2026-11-29",
+   "due": "2026-12-06",
    "result": "513 Kirkland approvals; 414 on the spirits pages, 8 not yet cited"
   },
   {
@@ -2309,9 +2309,112 @@
    "last": "2026-11-28",
    "due": "2026-12-28",
    "result": "Appeal open as to Milwaukee Electric Tool; dismissed as to TTI by stipulation (order 21 Apr 2026); district docket's last entry 29 Apr 2026"
+  },
+  {
+   "id": "tool-compare-warranty",
+   "what": "Milwaukee's and DeWalt's warranty pages, and the two battery pages",
+   "gives": "Each brand's tool and battery warranty, money back and free service, and battery voltage, on Milwaukee vs DeWalt",
+   "how": "hand",
+   "every_days": 90,
+   "source": {
+    "id": "maker-dewalt",
+    "name": "DEWALT website (dewalt.com) and DEWALT press releases",
+    "publisher": "DEWALT (Stanley Black & Decker)",
+    "url": "https://www.dewalt.com/"
+   },
+   "file_url": null,
+   "hand_note": "Both makers' warranty pages are read again every three months.",
+   "once": false,
+   "last": "2026-11-28",
+   "due": "2026-12-28",
+   "result": "Milwaukee 5-year portable power tools, 3-year M18/M12 packs, no money back; DeWalt 3-year, 1-year free service, 90-day money back; both 18V nominal"
+  },
+  {
+   "id": "clothing-maker-pages",
+   "what": "Clothing makers' own pages and store product feeds (36 brands), Pendleton's mill and Made in USA pages, the Levi Strauss and Kontoor 10-Ks, the textile rules (16 CFR 303.1, 303.20, 303.33, 303.34; 19 CFR 102.21) and the FTC's clothing cases and closing letters",
+   "gives": "Every brand row, listing count, label row and timeline line on Clothing made in the USA",
+   "how": "hand",
+   "every_days": 30,
+   "source": {
+    "id": "ecfr",
+    "name": "Electronic Code of Federal Regulations",
+    "publisher": "US National Archives (Office of the Federal Register)",
+    "url": "https://www.ecfr.gov/"
+   },
+   "file_url": null,
+   "hand_note": "The clothing makers' own pages and store listings, their owners' filings and the FTC's clothing cases are re-read every month.",
+   "once": false,
+   "last": "2026-11-28",
+   "due": "2026-12-28",
+   "result": "75 records read and saved on 28 Nov 2026; every quote, place and timeline line checked against the saved copy by tools/build_clothing_usa.py, and each store's listings counted from its saved feed."
+  },
+  {
+   "id": "clothing-qcew",
+   "what": "BLS QCEW annual averages for apparel manufacturing (NAICS 315), private, by state",
+   "gives": "The factory jobs table and hero bars on Clothing made in the USA",
+   "how": "hand",
+   "every_days": 182,
+   "source": {
+    "id": "bls-qcew",
+    "name": "BLS Quarterly Census of Employment and Wages",
+    "publisher": "US Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/cew/"
+   },
+   "file_url": null,
+   "hand_note": "BLS's apparel factory counts are read when each new annual file comes out.",
+   "once": false,
+   "last": "2026-11-28",
+   "due": "2027-05-29",
+   "result": "2024 annual file read on 28 Nov 2026: 82,256 jobs at 6,340 private establishments; 48 states shown, 3 withheld; Puerto Rico (8,238 jobs) reported outside the national total."
+  },
+  {
+   "id": "rn-ftc-reads",
+   "what": "The FTC's RN database, searched by company name in a browser (ftc.gov refuses scripts), plus Canada's CA number page",
+   "gives": "The RN table, the lookup's answers and the counts on the RN number lookup page",
+   "how": "hand",
+   "every_days": 90,
+   "source": {
+    "id": "ftc",
+    "name": "US Federal Trade Commission",
+    "publisher": "US Federal Trade Commission",
+    "url": "https://www.ftc.gov/business-guidance/advertising-marketing/made-in-usa"
+   },
+   "file_url": null,
+   "hand_note": "We search the FTC's RN database by each company's name every three months and update the table.",
+   "once": false,
+   "last": "2026-11-28",
+   "due": "2027-02-26",
+   "result": "Rows for the companies in data/guidance/rn-lookup.json"
+  },
+  {
+   "id": "volvo-origin-reads",
+   "what": "Where is Volvo made: NHTSA report, Volvo reports and releases, Polestar's 20-F",
+   "gives": "Any Volvo or Polestar rows in the AALA reports (none for 2023 or 2026 when read), Geely's holding, and new plant statements, for /where-is-volvo-made/",
+   "how": "hand",
+   "every_days": 30,
+   "source": {
+    "id": "nhtsa-aala",
+    "name": "NHTSA Part 583 American Automobile Labeling Act reports",
+    "publisher": "US National Highway Traffic Safety Administration",
+    "url": "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
+   },
+   "file_url": null,
+   "hand_note": "The same NHTSA report, plus Volvo's own reports and Polestar's SEC filing. Has the XC60 started in South Carolina yet?",
+   "once": false,
+   "last": null,
+   "due": "2026-12-29",
+   "result": null
   }
  ],
  "terms": [
+  {
+   "source": "3sixteen website",
+   "publisher": "3sixteen (Los Angeles)",
+   "url": "https://www.3sixteen.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
   {
    "source": "425 Business",
    "publisher": "425 Business",
@@ -2425,12 +2528,44 @@
    "automated_read": "ask"
   },
   {
+   "source": "All American Clothing website",
+   "publisher": "All American Clothing Co.",
+   "url": "https://www.allamericanclothing.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "no"
+  },
+  {
    "source": "All Blog Things",
    "publisher": "All Blog Things",
    "url": "https://www.allblogthings.com/",
    "checked": "2026-11-06",
    "due": "2027-11-06",
    "automated_read": "ask"
+  },
+  {
+   "source": "Alliance for American Manufacturing blog",
+   "publisher": "Alliance for American Manufacturing (a US manufacturers' and steelworkers' partnership)",
+   "url": "https://www.americanmanufacturing.org/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
+   "source": "American Giant website",
+   "publisher": "American Giant",
+   "url": "https://www.american-giant.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
+   "source": "American Trench website",
+   "publisher": "American Trench (Philadelphia)",
+   "url": "https://www.americantrench.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Ansmann AG: product information sheets",
@@ -2529,6 +2664,14 @@
    "automated_read": "no"
   },
   {
+   "source": "Ball and Buck website",
+   "publisher": "Ball and Buck (Boston)",
+   "url": "https://www.ballandbuck.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Bangkok Post (Kyodo News)",
    "publisher": "Post Publishing PCL",
    "url": "https://www.bangkokpost.com/",
@@ -2559,6 +2702,14 @@
    "checked": "2026-11-19",
    "due": "2027-11-19",
    "automated_read": "no"
+  },
+  {
+   "source": "Bills Khakis website",
+   "publisher": "Bills Khakis",
+   "url": "https://www.billskhakis.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Bisnow",
@@ -2625,6 +2776,14 @@
    "automated_read": "ask"
   },
   {
+   "source": "Buck Mason website",
+   "publisher": "Buck Mason",
+   "url": "https://www.buckmason.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "CAR magazine",
    "publisher": "H Bauer Publishing",
    "url": "https://www.carmagazine.co.uk/",
@@ -2689,12 +2848,28 @@
    "automated_read": "ask"
   },
   {
+   "source": "Camber website",
+   "publisher": "Camber Sportswear",
+   "url": "https://camberusa.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "CarNewsChina",
    "publisher": "CarNewsChina",
    "url": "https://carnewschina.com/",
    "checked": "2026-11-19",
    "due": "2027-11-19",
    "automated_read": "ask"
+  },
+  {
+   "source": "Carhartt website",
+   "publisher": "Carhartt, Inc. (Dearborn, Michigan)",
+   "url": "https://www.carhartt.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "no"
   },
   {
    "source": "Case Knives website and knowledge base",
@@ -2761,6 +2936,14 @@
    "automated_read": "no"
   },
   {
+   "source": "Christy Dawn website",
+   "publisher": "Christy Dawn (Los Angeles)",
+   "url": "https://christydawn.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "yes"
+  },
+  {
    "source": "Clarios Digital Library",
    "publisher": "Clarios",
    "url": "https://www.clarios.com/",
@@ -2814,6 +2997,14 @@
    "url": "https://find-and-update.company-information.service.gov.uk/help/terms-conditions",
    "checked": "2026-11-15",
    "due": "2027-11-15",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Competition Bureau Canada",
+   "publisher": "Competition Bureau Canada (Government of Canada)",
+   "url": "https://www.canada.ca/en/transparency/terms.html",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
    "automated_read": "yes"
   },
   {
@@ -2945,12 +3136,28 @@
    "automated_read": "no"
   },
   {
+   "source": "Darn Tough website",
+   "publisher": "Cabot Hosiery Mills (Northfield, Vermont)",
+   "url": "https://darntough.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Dealmoon",
    "publisher": "Dealmoon",
    "url": "https://www.dealmoon.com/en/terms-of-service",
    "checked": "2026-11-06",
    "due": "2027-11-06",
    "automated_read": "ask"
+  },
+  {
+   "source": "Dearborn Denim website",
+   "publisher": "Dearborn Denim & Apparel (Chicago)",
+   "url": "https://dearborndenim.us/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Defense Logistics Agency news",
@@ -2969,6 +3176,14 @@
    "automated_read": "ask"
   },
   {
+   "source": "Detroit Denim website",
+   "publisher": "Detroit Denim Co. (Detroit, Michigan)",
+   "url": "https://detroitdenim.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "yes"
+  },
+  {
    "source": "Dexter-Russell website",
    "publisher": "Dexter-Russell, Inc. (Southbridge, Massachusetts)",
    "url": "https://www.dexter1818.com/robots.txt",
@@ -2982,6 +3197,14 @@
    "url": "https://diamondpetcompany.com/diamond-pet-foods-copyright-trademark",
    "checked": "2026-11-03",
    "due": "2027-11-03",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Dickies website",
+   "publisher": "Dickies (sold by VF Corporation to Bluestar Alliance on 12 Nov 2025)",
+   "url": "https://www.dickies.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
    "automated_read": "yes"
   },
   {
@@ -3007,6 +3230,14 @@
    "checked": "2026-11-05",
    "due": "2027-11-05",
    "automated_read": "public-domain"
+  },
+  {
+   "source": "Duckworth website",
+   "publisher": "Duckworth (Dillon, Montana)",
+   "url": "https://duckworthco.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Duracell company website",
@@ -3193,6 +3424,14 @@
    "automated_read": "ask"
   },
   {
+   "source": "Farm to Feet website",
+   "publisher": "Farm to Feet (Mount Airy, North Carolina)",
+   "url": "https://www.farmtofeet.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "FashionUnited (AFP reports)",
    "publisher": "FashionUnited, republishing Agence France-Presse",
    "url": "https://fashionunited.uk/robots.txt",
@@ -3230,6 +3469,14 @@
    "url": "https://www.ferrara.com/",
    "checked": "2026-11-06",
    "due": "2027-11-06",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Filson website",
+   "publisher": "Filson (Seattle)",
+   "url": "https://www.filson.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
    "automated_read": "yes"
   },
   {
@@ -3289,6 +3536,22 @@
    "automated_read": "ask"
   },
   {
+   "source": "Fox River website",
+   "publisher": "Fox River Mills (Osage, Iowa)",
+   "url": "https://www.foxsox.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Freenote Cloth website",
+   "publisher": "Freenote Cloth",
+   "url": "https://freenotecloth.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "French company register (Annuaire des entreprises / SIRENE)",
    "publisher": "French government (DINUM, data from INSEE's SIRENE register and the national business register)",
    "url": "https://recherche-entreprises.api.gouv.fr/docs/",
@@ -3342,6 +3605,14 @@
    "url": "https://be.gpbatteries.com/robots.txt",
    "checked": "2026-11-26",
    "due": "2027-11-26",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Gap Inc. website",
+   "publisher": "Gap Inc.",
+   "url": "https://www.gapinc.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
    "automated_read": "yes"
   },
   {
@@ -3409,6 +3680,22 @@
    "automated_read": "yes"
   },
   {
+   "source": "Gitman Bros. website",
+   "publisher": "Gitman Bros. (Ashland, Pennsylvania)",
+   "url": "https://www.gitman.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Golden Bear website",
+   "publisher": "Golden Bear Sportswear (San Francisco)",
+   "url": "https://goldenbearsportswear.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Golf Monthly",
    "publisher": "Future plc",
    "url": "https://www.golfmonthly.com/robots.txt",
@@ -3422,6 +3709,14 @@
    "url": "https://www.golfwrx.com/",
    "checked": "2026-11-03",
    "due": "2027-11-03",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Goodwear website",
+   "publisher": "Goodwear USA",
+   "url": "https://goodwear.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
    "automated_read": "yes"
   },
   {
@@ -3457,11 +3752,27 @@
    "automated_read": "yes"
   },
   {
+   "source": "Groceries Apparel website",
+   "publisher": "Groceries Apparel (Los Angeles)",
+   "url": "https://groceriesapparel.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "yes"
+  },
+  {
    "source": "HKEX filings: TPV Technology Limited privatisation, 2019",
    "publisher": "TPV Technology Limited and CEIEC (H.K.) Limited",
    "url": "https://www.hkexnews.hk/",
    "checked": "2026-11-24",
    "due": "2027-11-24",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Hamilton Shirts website",
+   "publisher": "Hamilton Shirt Co. (Houston)",
+   "url": "https://hamiltonshirts.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
    "automated_read": "yes"
   },
   {
@@ -3649,6 +3960,22 @@
    "automated_read": "no"
   },
   {
+   "source": "Imogene + Willie website",
+   "publisher": "Imogene + Willie (Nashville)",
+   "url": "https://imogeneandwillie.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Inditex website",
+   "publisher": "Industria de Diseño Textil, S.A. (Inditex)",
+   "url": "https://www.inditex.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Industrial Info Resources",
    "publisher": "Industrial Info Resources",
    "url": "https://www.industrialinfo.com/",
@@ -3713,6 +4040,14 @@
    "automated_read": "ask"
   },
   {
+   "source": "Johnson Woolen Mills website",
+   "publisher": "Johnson Woolen Mills (Johnson, Vermont)",
+   "url": "https://johnsonwoolenmills.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Just Auto",
    "publisher": "GlobalData",
    "url": "https://www.just-auto.com/",
@@ -3735,6 +4070,14 @@
    "checked": "2026-11-19",
    "due": "2027-11-19",
    "automated_read": "no"
+  },
+  {
+   "source": "Karen Kane website",
+   "publisher": "Karen Kane, Inc. (Los Angeles)",
+   "url": "https://www.karenkane.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Kenmore website",
@@ -3825,6 +4168,14 @@
    "automated_read": "ask"
   },
   {
+   "source": "L.L.Bean website",
+   "publisher": "L.L.Bean, Inc. (Freeport, Maine)",
+   "url": "https://www.llbean.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "no"
+  },
+  {
    "source": "LNK International website",
    "publisher": "LNK International, Inc.",
    "url": "https://www.lnkintl.com/privacy-and-cookies-policy",
@@ -3879,6 +4230,14 @@
    "checked": "2026-11-15",
    "due": "2027-11-15",
    "automated_read": "ask"
+  },
+  {
+   "source": "Los Angeles Apparel website",
+   "publisher": "Los Angeles Apparel",
+   "url": "https://losangelesapparel.net/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Louis Vuitton client-service FAQ",
@@ -4353,6 +4712,14 @@
    "automated_read": "yes"
   },
   {
+   "source": "Origin website",
+   "publisher": "Origin USA (Farmington, Maine)",
+   "url": "https://originusa.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Pacific Northwest National Laboratory technical reports",
    "publisher": "Pacific Northwest National Laboratory (for the US Department of Energy)",
    "url": "https://www.pnnl.gov/robots.txt",
@@ -4385,12 +4752,28 @@
    "automated_read": "yes"
   },
   {
+   "source": "Patagonia website",
+   "publisher": "Patagonia, Inc. (Ventura, California)",
+   "url": "https://www.patagonia.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "no"
+  },
+  {
    "source": "Peg Perego website and manuals",
    "publisher": "Peg Perego S.p.A.",
    "url": "https://www.pegperego.com/robots.txt",
    "checked": "2026-11-19",
    "due": "2027-11-19",
    "automated_read": "yes"
+  },
+  {
+   "source": "Pendleton website",
+   "publisher": "Pendleton Woolen Mills (Portland, Oregon)",
+   "url": "https://www.pendleton-usa.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "no"
   },
   {
    "source": "PepsiCo newsroom",
@@ -4423,6 +4806,14 @@
    "checked": "2026-11-15",
    "due": "2027-11-15",
    "automated_read": "no"
+  },
+  {
+   "source": "Pointer Brand website",
+   "publisher": "L.C. King Manufacturing (Bristol, Tennessee)",
+   "url": "https://lcking.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Poison Control (National Capital Poison Center)",
@@ -4553,12 +4944,36 @@
    "automated_read": "yes"
   },
   {
+   "source": "Rogue Territory website",
+   "publisher": "Rogue Territory (Los Angeles)",
+   "url": "https://rogueterritory.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Rolex.com and the Rolex newsroom",
    "publisher": "Rolex SA",
    "url": "https://www.rolex.com/legal-notices",
    "checked": "2026-11-17",
    "due": "2027-11-17",
    "automated_read": "no"
+  },
+  {
+   "source": "Round House website",
+   "publisher": "Round House American Made (Shawnee, Oklahoma)",
+   "url": "https://www.round-house.com/robots.txt",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "no"
+  },
+  {
+   "source": "Royal Apparel website",
+   "publisher": "Royal Apparel (New York)",
+   "url": "https://royalapparel.net/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "SEAT & CUPRA media centre",
@@ -4617,6 +5032,14 @@
    "automated_read": "yes"
   },
   {
+   "source": "Schott NYC website",
+   "publisher": "Schott Bros. (New Jersey)",
+   "url": "https://www.schottnyc.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Schwarz Group",
    "publisher": "Schwarz Corporate Affairs GmbH & Co. KG",
    "url": "https://gruppe.schwarz/en",
@@ -4654,6 +5077,14 @@
    "url": "https://archive.shawangunkjournal.com/",
    "checked": "2026-11-19",
    "due": "2027-11-19",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Shockoe Atelier website",
+   "publisher": "Shockoe Atelier (Richmond, Virginia)",
+   "url": "https://shockoeatelier.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
    "automated_read": "yes"
   },
   {
@@ -4793,6 +5224,14 @@
    "automated_read": "ask"
   },
   {
+   "source": "Swiftwick website",
+   "publisher": "Swiftwick (Tennessee)",
+   "url": "https://www.swiftwick.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Swiss federal law (classified compilation)",
    "publisher": "Swiss Federal Council (Federal Chancellery publications)",
    "url": "https://www.fedlex.admin.ch/en/broadcast/legal",
@@ -4839,6 +5278,14 @@
    "checked": "2026-11-15",
    "due": "2027-11-15",
    "automated_read": "ask"
+  },
+  {
+   "source": "Tellason website",
+   "publisher": "Tellason (San Francisco)",
+   "url": "https://tellason.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Tesla owner's manuals",
@@ -4921,6 +5368,14 @@
    "automated_read": "ask"
   },
   {
+   "source": "The Vermont Flannel Co. website",
+   "publisher": "The Vermont Flannel Company",
+   "url": "https://www.vermontflannel.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "The Virginian-Pilot",
    "publisher": "Virginian-Pilot",
    "url": "https://www.pilotonline.com/",
@@ -4950,6 +5405,14 @@
    "url": "https://www.tiresplus.com/robots.txt",
    "checked": "2026-11-06",
    "due": "2027-11-06",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Todd Shelton website",
+   "publisher": "Todd Shelton",
+   "url": "https://toddshelton.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
    "automated_read": "yes"
   },
   {
@@ -5177,6 +5640,14 @@
    "automated_read": "public-domain"
   },
   {
+   "source": "VF Corporation website",
+   "publisher": "V.F. Corporation",
+   "url": "https://www.vfc.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Victorinox website",
    "publisher": "Victorinox AG (Ibach, Switzerland)",
    "url": "https://www.victorinox.com/robots.txt",
@@ -5207,6 +5678,14 @@
    "checked": "2026-11-13",
    "due": "2027-11-13",
    "automated_read": "ask"
+  },
+  {
+   "source": "Volvo Cars: press releases and Volvo Car USA pages",
+   "publisher": "Volvo Car Corporation",
+   "url": "https://www.volvocars.com/intl/media/",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "no"
   },
   {
    "source": "WIX Filters (Mann+Hummel): catalogs",
@@ -5273,6 +5752,14 @@
    "automated_read": "yes"
   },
   {
+   "source": "Wigwam website",
+   "publisher": "Wigwam Mills (Sheboygan, Wisconsin)",
+   "url": "https://www.wigwam.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
    "source": "Wikipedia",
    "publisher": "Wikimedia Foundation",
    "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
@@ -5295,6 +5782,14 @@
    "checked": "2026-11-03",
    "due": "2027-11-03",
    "automated_read": "ask"
+  },
+  {
+   "source": "Zkano website",
+   "publisher": "Zkano (Fort Payne, Alabama)",
+   "url": "https://www.zkano.com/robots.txt",
+   "checked": "2026-11-28",
+   "due": "2027-11-28",
+   "automated_read": "yes"
   },
   {
    "source": "Zwilling website",
@@ -13027,12 +13522,12 @@
   {
    "path": "/kirkland-signature/",
    "changed": "2026-11-22",
-   "next": "2026-11-29",
+   "next": "2026-12-06",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-11-29"
+     "due": "2026-12-06"
     }
    ],
    "claims": null,
@@ -13288,12 +13783,12 @@
   {
    "path": "/kirkland-signature/vodka/",
    "changed": "2026-11-22",
-   "next": "2026-11-29",
+   "next": "2026-12-06",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-11-29"
+     "due": "2026-12-06"
     }
    ],
    "claims": 5,
@@ -13304,12 +13799,12 @@
   {
    "path": "/kirkland-signature/tequila/",
    "changed": "2026-11-14",
-   "next": "2026-11-29",
+   "next": "2026-12-06",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-11-29"
+     "due": "2026-12-06"
     }
    ],
    "claims": 8,
@@ -13320,12 +13815,12 @@
   {
    "path": "/kirkland-signature/bourbon/",
    "changed": "2026-11-08",
-   "next": "2026-11-29",
+   "next": "2026-12-06",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-11-29"
+     "due": "2026-12-06"
     }
    ],
    "claims": 3,
@@ -13573,7 +14068,7 @@
   },
   {
    "path": "/how-we-know/",
-   "changed": "2026-11-28",
+   "changed": "2026-11-29",
    "next": "2026-12-08",
    "tasks": [],
    "claims": null,
@@ -13581,7 +14076,7 @@
   },
   {
    "path": "/sources/",
-   "changed": "2026-11-28",
+   "changed": "2026-11-29",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -13597,7 +14092,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-11-28",
+   "changed": "2026-11-29",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -13660,7 +14155,7 @@
   {
    "path": "/makers/misa-imports/",
    "changed": "2026-11-22",
-   "next": "2026-11-29",
+   "next": "2026-12-03",
    "tasks": [
     {
      "id": "maker-pages",
@@ -13670,7 +14165,7 @@
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-11-29"
+     "due": "2026-12-06"
     }
    ],
    "claims": 3,
@@ -13722,7 +14217,7 @@
   },
   {
    "path": "/home/",
-   "changed": "2026-11-28",
+   "changed": "2026-11-29",
    "next": "2026-12-01",
    "tasks": [
     {
@@ -13741,7 +14236,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-11-28",
+   "changed": "2026-11-29",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -13854,12 +14349,12 @@
   {
    "path": "/kirkland-signature/wine/",
    "changed": "2026-11-08",
-   "next": "2026-11-29",
+   "next": "2026-12-06",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-11-29"
+     "due": "2026-12-06"
     },
     {
      "id": "federal-rule-texts",
@@ -13873,12 +14368,12 @@
   {
    "path": "/kirkland-signature/beer/",
    "changed": "2026-11-08",
-   "next": "2026-11-29",
+   "next": "2026-12-06",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-11-29"
+     "due": "2026-12-06"
     },
     {
      "id": "federal-rule-texts",
@@ -15024,6 +15519,82 @@
    ],
    "claims": 0,
    "stamps": {}
+  },
+  {
+   "path": "/milwaukee-vs-dewalt/",
+   "changed": "2026-11-28",
+   "next": "2026-12-28",
+   "tasks": [
+    {
+     "id": "tool-compare-warranty",
+     "what": "Milwaukee's and DeWalt's warranty pages, and the two battery pages",
+     "due": "2026-12-28"
+    },
+    {
+     "id": "tool-origin-cpsc",
+     "what": "CPSC recalls naming Milwaukee or DeWalt",
+     "due": "2026-12-28"
+    },
+    {
+     "id": "tool-origin-makers",
+     "what": "TTI annual report, Stanley Black & Decker 10-K, DeWalt's and Milwaukee's US-made pages",
+     "due": "2026-12-28"
+    },
+    {
+     "id": "tool-origin-cec",
+     "what": "California appliance register: DeWalt and Milwaukee battery chargers",
+     "due": "2026-12-28"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
+  },
+  {
+   "path": "/clothing-made-in-usa/",
+   "changed": "2026-11-29",
+   "next": "2026-12-28",
+   "tasks": [
+    {
+     "id": "clothing-maker-pages",
+     "what": "Clothing makers' own pages and store product feeds (36 brands), Pendleton's mill and Made in USA pages, the Levi Strauss and Kontoor 10-Ks, the textile rules (16 CFR 303.1, 303.20, 303.33, 303.34; 19 CFR 102.21) and the FTC's clothing cases and closing letters",
+     "due": "2026-12-28"
+    },
+    {
+     "id": "clothing-qcew",
+     "what": "BLS QCEW annual averages for apparel manufacturing (NAICS 315), private, by state",
+     "due": "2027-05-29"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
+  },
+  {
+   "path": "/rn-number-lookup/",
+   "changed": "2026-11-28",
+   "next": "2027-02-26",
+   "tasks": [
+    {
+     "id": "rn-ftc-reads",
+     "what": "The FTC's RN database, searched by company name in a browser (ftc.gov refuses scripts), plus Canada's CA number page",
+     "due": "2027-02-26"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
+  },
+  {
+   "path": "/where-is-volvo-made/",
+   "changed": "2026-11-29",
+   "next": "2026-12-29",
+   "tasks": [
+    {
+     "id": "volvo-origin-reads",
+     "what": "Where is Volvo made: NHTSA report, Volvo reports and releases, Polestar's 20-F",
+     "due": "2026-12-29"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
   }
  ],
  "done": [
@@ -15078,8 +15649,9 @@
   {
    "on": "2026-11-22",
    "task": "ttb-kirkland",
-   "what": "TTB label approvals for Kirkland (script, from the Mac)",
-   "result": "513 Kirkland approvals; 414 on the spirits pages, 8 not yet cited"
+   "what": "TTB approved a new Kirkland vodka label",
+   "result": "New since 15 November 2026: a Kirkland vodka at 80 to 89 proof for O'Neill Beverages Co. LLC of Parlier, CA, completed 16 November 2026 under permit DSP-CA-399 (TTB ID 26314001000438). It is the first Kirkland spirits approval since the two Buffalo Trace bourbons of 17 September. Nothing on the vodka page changes until a person has read the form. Now listed: 12 on the vodka page",
+   "status": "513 Kirkland approvals; 414 on the spirits pages, 8 not yet cited"
   },
   {
    "on": "2026-11-21",
@@ -15130,12 +15702,6 @@
    "result": "1,249 codes; 3 added, 1 changed"
   },
   {
-   "on": "2026-11-15",
-   "task": "ttb-kirkland",
-   "what": "TTB label approvals for Kirkland (script, from the Mac)",
-   "result": "512 Kirkland approvals; 413 on the spirits pages, 7 not yet cited"
-  },
-  {
    "on": "2026-11-14",
    "task": "wam-wayback-saves",
    "what": "Checked the Wayback save job and the archive warnings",
@@ -15180,8 +15746,8 @@
   {
    "on": "2026-11-08",
    "task": "ttb-kirkland",
-   "what": "TTB label approvals for Kirkland (script, from the Mac)",
-   "result": "512 Kirkland approvals; 413 on the spirits pages, 7 not yet cited"
+   "what": "First weekly read of TTB's Kirkland label approvals",
+   "result": "TTB's registry returned 512 Kirkland approvals completed in the 15 years to 8 November 2026. Early runs that day placed 38 on the spirits pages (11 vodka, 16 tequila, 11 bourbon); the last run also opened every wine and beer form, which put 324 wine and 51 beer labels on the new Kirkland wine and beer answers. 7 spirits approvals were cited by none of our evidence and were listed for a person to read"
   },
   {
    "on": "2026-11-08",

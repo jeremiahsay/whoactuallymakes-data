@@ -1,9 +1,9 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-28",
- "count": 380,
- "primary": 301,
- "by_hand": 60,
+ "generated": "2026-11-29",
+ "count": 430,
+ "primary": 350,
+ "by_hand": 67,
  "sources": [
   {
    "id": "api-eolcs",
@@ -660,6 +660,11 @@
      "label": "Shoes made in the USA",
      "url": "/shoes-made-in-usa/",
      "note": "2024 footwear manufacturing (NAICS 316210) jobs and establishments by state"
+    },
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "Apparel manufacturing jobs by state (NAICS 315)"
     }
    ],
    "pulls": [
@@ -673,6 +678,17 @@
      "edition": null,
      "file_url": null,
      "hand_note": "BLS's footwear factory counts are read when each new annual file comes out."
+    },
+    {
+     "what": "BLS QCEW annual averages for apparel manufacturing (NAICS 315), private, by state",
+     "how": "hand",
+     "every_days": 182,
+     "last": "2026-11-28",
+     "due": "2027-05-29",
+     "result": "2024 annual file read on 28 Nov 2026: 82,256 jobs at 6,340 private establishments; 48 states shown, 3 withheld; Puerto Rico (8,238 jobs) reported outside the national total.",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "BLS's apparel factory counts are read when each new annual file comes out."
     }
    ]
   },
@@ -1362,6 +1378,17 @@
      "edition": null,
      "file_url": null,
      "hand_note": "The brands' own US-made pages are read again every three months, and the owners' annual reports when they are filed."
+    },
+    {
+     "what": "Milwaukee's and DeWalt's warranty pages, and the two battery pages",
+     "how": "hand",
+     "every_days": 90,
+     "last": "2026-11-28",
+     "due": "2026-12-28",
+     "result": "Milwaukee 5-year portable power tools, 3-year M18/M12 packs, no money back; DeWalt 3-year, 1-year free service, 90-day money back; both 18V nominal",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "Both makers' warranty pages are read again every three months."
     }
    ]
   },
@@ -1626,6 +1653,16 @@
      "label": "Car seat expiration",
      "url": "/car-seat-expiration/",
      "note": "49 CFR 571.213: the month and year a car seat was made, on its label"
+    },
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "16 CFR 303.33 and 19 CFR 102.21, the origin rules for clothing labels"
+    },
+    {
+     "label": "RN number lookup",
+     "url": "/rn-number-lookup/",
+     "note": "16 CFR 303.16 and 303.20, the rules for RNs on textile labels"
     }
    ],
    "pulls": [
@@ -1635,10 +1672,21 @@
      "every_days": 365,
      "last": "2026-11-06",
      "due": "2027-11-06",
-     "result": "39 rule texts on file",
+     "result": "46 rule texts on file",
      "edition": null,
      "file_url": null,
      "hand_note": "Re-read each rule on the eCFR, check our short quote still stands, and log any change on the corrections page."
+    },
+    {
+     "what": "Clothing makers' own pages and store product feeds (36 brands), Pendleton's mill and Made in USA pages, the Levi Strauss and Kontoor 10-Ks, the textile rules (16 CFR 303.1, 303.20, 303.33, 303.34; 19 CFR 102.21) and the FTC's clothing cases and closing letters",
+     "how": "hand",
+     "every_days": 30,
+     "last": "2026-11-28",
+     "due": "2026-12-28",
+     "result": "75 records read and saved on 28 Nov 2026; every quote, place and timeline line checked against the saved copy by tools/build_clothing_usa.py, and each store's listings counted from its saved feed.",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The clothing makers' own pages and store listings, their owners' filings and the FTC's clothing cases are re-read every month."
     }
    ]
   },
@@ -2395,6 +2443,17 @@
      "edition": null,
      "file_url": null,
      "hand_note": "The same NHTSA report, plus Mazda's shareholder list and monthly production figures. Has Mazda said where the new CX-5 for North America is built?"
+    },
+    {
+     "what": "Where is Volvo made: NHTSA report, Volvo reports and releases, Polestar's 20-F",
+     "how": "hand",
+     "every_days": 30,
+     "last": null,
+     "due": "2026-12-29",
+     "result": null,
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The same NHTSA report, plus Volvo's own reports and Polestar's SEC filing. Has the XC60 started in South Carolina yet?"
     }
    ]
   },
@@ -2730,6 +2789,11 @@
      "label": "Who makes Range Rover, Land Rover and Jaguar?",
      "url": "/who-makes-range-rover-land-rover-and-jaguar/",
      "note": "Ford's purchase of Land Rover from BMW in 2000 and its sale of Jaguar Land Rover to Tata Motors in 2008"
+    },
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "Levi Strauss and Kontoor Brands (Wrangler, Lee) on where they make and source clothing; Ralph Lauren, Gap, Nike, Under Armour, Gildan, Hanesbrands, Carter's and VF on where they make clothing"
     }
    ],
    "pulls": [
@@ -3084,8 +3148,8 @@
      "what": "TTB label approvals for Kirkland",
      "how": "script",
      "every_days": 7,
-     "last": "2026-11-22",
-     "due": "2026-11-29",
+     "last": "2026-11-29",
+     "due": "2026-12-06",
      "result": "513 Kirkland approvals; 414 on the spirits pages, 8 not yet cited",
      "edition": null,
      "file_url": null,
@@ -3238,6 +3302,16 @@
      "label": "Shoes made in the USA",
      "url": "/shoes-made-in-usa/",
      "note": "Footwear Made in USA matters: Oak Street, Chaucer/Bates, the SAS closing letter"
+    },
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "Clothing Made in USA matters: Lions Not Sheep, Electrowarmth, Bollman Hat and closing letters; Clothing closing letters read in full, and the FTC's textile labelling guide"
+    },
+    {
+     "label": "RN number lookup",
+     "url": "/rn-number-lookup/",
+     "note": "The FTC's RN database, its RN page and search page"
     }
    ],
    "pulls": [
@@ -3251,6 +3325,17 @@
      "edition": null,
      "file_url": null,
      "hand_note": "The FTC's Made in USA case list, the federal car parts report and the vodka label approvals, read monthly. The page won't rebuild if a count it relies on changes until the lines are rewritten."
+    },
+    {
+     "what": "The FTC's RN database, searched by company name in a browser (ftc.gov refuses scripts), plus Canada's CA number page",
+     "how": "hand",
+     "every_days": 90,
+     "last": "2026-11-28",
+     "due": "2027-02-26",
+     "result": "Rows for the companies in data/guidance/rn-lookup.json",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "We search the FTC's RN database by each company's name every three months and update the table."
     }
    ]
   },
@@ -3551,6 +3636,33 @@
      "label": "Who makes Kirkland Signature golf clubs",
      "url": "/kirkland-signature/golf-clubs/",
      "note": "Listed manufacturer of the Kirkland Signature driver"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-3sixteen",
+   "name": "3sixteen website",
+   "short": "3sixteen",
+   "publisher": "3sixteen (Los Angeles)",
+   "url": "https://www.3sixteen.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.3sixteen.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -3883,6 +3995,33 @@
    "pulls": []
   },
   {
+   "id": "maker-all-american",
+   "name": "All American Clothing website",
+   "short": "All American Clothing",
+   "publisher": "All American Clothing Co.",
+   "url": "https://www.allamericanclothing.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.allamericanclothing.com/robots.txt",
+    "read": "The site refuses scripts, so single pages or files are read in a browser, not by script.",
+    "automated": false,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "allblogthings",
    "name": "All Blog Things",
    "short": "All Blog Things",
@@ -3905,6 +4044,87 @@
      "label": "Costco diapers: prices and sales",
      "url": "/costco-diapers/",
      "note": "Past offer dates"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "aam-blog",
+   "name": "Alliance for American Manufacturing blog",
+   "short": "AAM",
+   "publisher": "Alliance for American Manufacturing (a US manufacturers' and steelworkers' partnership)",
+   "url": "https://www.americanmanufacturing.org/",
+   "kind": "Press",
+   "primary": false,
+   "proves": "What the Alliance for American Manufacturing published, and when.",
+   "cannot_prove": "That the report is right, or still current; it is a report, not a record.",
+   "terms": {
+    "url": "https://www.americanmanufacturing.org/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "Carhartt's US factories, as reported in 2018"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-american-giant",
+   "name": "American Giant website",
+   "short": "American Giant",
+   "publisher": "American Giant",
+   "url": "https://www.american-giant.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.american-giant.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-american-trench",
+   "name": "American Trench website",
+   "short": "American Trench",
+   "publisher": "American Trench (Philadelphia)",
+   "url": "https://www.americantrench.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.americantrench.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -4203,6 +4423,33 @@
    "pulls": []
   },
   {
+   "id": "maker-ball-and-buck",
+   "name": "Ball and Buck website",
+   "short": "Ball and Buck",
+   "publisher": "Ball and Buck (Boston)",
+   "url": "https://www.ballandbuck.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.ballandbuck.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "bangkok-post",
    "name": "Bangkok Post (Kyodo News)",
    "short": "Bangkok Post",
@@ -4300,6 +4547,33 @@
      "label": "Knives made in the USA",
      "url": "/knives-made-in-usa/",
      "note": "Benchmade's home page: every knife made in Oregon City"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-bills-khakis",
+   "name": "Bills Khakis website",
+   "short": "Bills Khakis",
+   "publisher": "Bills Khakis",
+   "url": "https://www.billskhakis.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.billskhakis.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -4482,6 +4756,33 @@
    "pulls": []
   },
   {
+   "id": "maker-buck-mason",
+   "name": "Buck Mason website",
+   "short": "Buck Mason",
+   "publisher": "Buck Mason",
+   "url": "https://www.buckmason.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.buckmason.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "car-magazine",
    "name": "CAR magazine",
    "short": "CAR",
@@ -4611,6 +4912,33 @@
    "pulls": []
   },
   {
+   "id": "maker-camber",
+   "name": "Camber website",
+   "short": "Camber",
+   "publisher": "Camber Sportswear",
+   "url": "https://camberusa.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://camberusa.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "carnewschina",
    "name": "CarNewsChina",
    "short": "CarNewsChina",
@@ -4633,6 +4961,33 @@
      "label": "Chinese car brands in the UK",
      "url": "/chinese-car-brands-uk/",
      "note": "A plant or a UK sales change no filing we read covers"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-carhartt",
+   "name": "Carhartt website",
+   "short": "Carhartt",
+   "publisher": "Carhartt, Inc. (Dearborn, Michigan)",
+   "url": "https://www.carhartt.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.carhartt.com/robots.txt",
+    "read": "The site refuses scripts, so single pages or files are read in a browser, not by script.",
+    "automated": false,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "Carhartt's own factory map and supply chain statement"
     }
    ],
    "pulls": []
@@ -4842,6 +5197,33 @@
    "pulls": []
   },
   {
+   "id": "maker-christy-dawn",
+   "name": "Christy Dawn website",
+   "short": "Christy Dawn",
+   "publisher": "Christy Dawn (Los Angeles)",
+   "url": "https://christydawn.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://christydawn.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What Christy Dawn's own store listings say"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-clarios-library",
    "name": "Clarios Digital Library",
    "short": "Clarios Digital Library",
@@ -5008,6 +5390,33 @@
      "label": "Propane tank expiration",
      "url": "/propane-tank-expiration/",
      "note": "49 CFR 180.209 and 180.213: when a propane cylinder must be requalified, and how the stamp reads"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "cb-canada",
+   "name": "Competition Bureau Canada",
+   "short": "Competition Bureau",
+   "publisher": "Competition Bureau Canada (Government of Canada)",
+   "url": "https://competition-bureau.canada.ca/",
+   "kind": "Regulator",
+   "primary": true,
+   "proves": "What Canada's Competition Bureau says about CA Identification Numbers: who can hold one and how to search them.",
+   "cannot_prove": "Who holds a given CA number: that is in the Bureau's own database, which we link to.",
+   "terms": {
+    "url": "https://www.canada.ca/en/transparency/terms.html",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "RN number lookup",
+     "url": "/rn-number-lookup/",
+     "note": "What a CA number on a tag is, and where to look it up"
     }
    ],
    "pulls": []
@@ -5288,6 +5697,33 @@
    "pulls": []
   },
   {
+   "id": "maker-darn-tough",
+   "name": "Darn Tough website",
+   "short": "Darn Tough",
+   "publisher": "Cabot Hosiery Mills (Northfield, Vermont)",
+   "url": "https://darntough.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://darntough.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "dealmoon",
    "name": "Dealmoon",
    "short": "Dealmoon",
@@ -5310,6 +5746,33 @@
      "label": "Costco diapers: prices and sales",
      "url": "/costco-diapers/",
      "note": "Past offer dates"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-dearborn",
+   "name": "Dearborn Denim website",
+   "short": "Dearborn Denim",
+   "publisher": "Dearborn Denim & Apparel (Chicago)",
+   "url": "https://dearborndenim.us/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://dearborndenim.us/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -5369,6 +5832,33 @@
    "pulls": []
   },
   {
+   "id": "maker-detroit-denim",
+   "name": "Detroit Denim website",
+   "short": "Detroit Denim",
+   "publisher": "Detroit Denim Co. (Detroit, Michigan)",
+   "url": "https://detroitdenim.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://detroitdenim.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "The maker's own notice that it has closed"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-dexter-russell",
    "name": "Dexter-Russell website",
    "short": "Dexter-Russell",
@@ -5414,6 +5904,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-dickies",
+   "name": "Dickies website",
+   "short": "Dickies",
+   "publisher": "Dickies (sold by VF Corporation to Bluestar Alliance on 12 Nov 2025)",
+   "url": "https://www.dickies.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.dickies.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What Dickies' own store listings say"
+    }
+   ],
    "pulls": []
   },
   {
@@ -5493,6 +6010,33 @@
      "label": "Who makes Kirkland Signature medicine",
      "url": "/kirkland-signature/medicine/",
      "note": "Who holds the approval number printed in each label's file"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-duckworth",
+   "name": "Duckworth website",
+   "short": "Duckworth",
+   "publisher": "Duckworth (Dillon, Montana)",
+   "url": "https://duckworthco.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://duckworthco.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -5876,6 +6420,33 @@
    "pulls": []
   },
   {
+   "id": "maker-farm-to-feet",
+   "name": "Farm to Feet website",
+   "short": "Farm to Feet",
+   "publisher": "Farm to Feet (Mount Airy, North Carolina)",
+   "url": "https://www.farmtofeet.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.farmtofeet.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "fashionunited",
    "name": "FashionUnited (AFP reports)",
    "short": "FashionUnited",
@@ -5942,6 +6513,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-filson",
+   "name": "Filson website",
+   "short": "Filson",
+   "publisher": "Filson (Seattle)",
+   "url": "https://www.filson.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.filson.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
    "pulls": []
   },
   {
@@ -6134,6 +6732,60 @@
    "pulls": []
   },
   {
+   "id": "maker-fox-river",
+   "name": "Fox River website",
+   "short": "Fox River",
+   "publisher": "Fox River Mills (Osage, Iowa)",
+   "url": "https://www.foxsox.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.foxsox.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-freenote",
+   "name": "Freenote Cloth website",
+   "short": "Freenote Cloth",
+   "publisher": "Freenote Cloth",
+   "url": "https://freenotecloth.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://freenotecloth.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "ge-appliances-web",
    "name": "GE Appliances and Hotpoint websites",
    "short": "GE Appliances",
@@ -6295,6 +6947,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "gapinc-site",
+   "name": "Gap Inc. website",
+   "short": "Gap Inc.",
+   "publisher": "Gap Inc.",
+   "url": "https://www.gapinc.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands the company says it owns, in its own words, on the day we read it.",
+   "cannot_prove": "Which RN a given brand's tags carry: a brand's labels may use an RN registered to another entity in the group.",
+   "terms": {
+    "url": "https://www.gapinc.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "RN number lookup",
+     "url": "/rn-number-lookup/",
+     "note": "Which brands the company owns, so the lookup can find its RNs by brand name"
+    }
+   ],
    "pulls": []
   },
   {
@@ -6481,6 +7160,60 @@
    "pulls": []
   },
   {
+   "id": "maker-gitman",
+   "name": "Gitman Bros. website",
+   "short": "Gitman Bros.",
+   "publisher": "Gitman Bros. (Ashland, Pennsylvania)",
+   "url": "https://www.gitman.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.gitman.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-golden-bear",
+   "name": "Golden Bear website",
+   "short": "Golden Bear",
+   "publisher": "Golden Bear Sportswear (San Francisco)",
+   "url": "https://goldenbearsportswear.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://goldenbearsportswear.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "golf-monthly",
    "name": "Golf Monthly",
    "short": "Golf Monthly",
@@ -6530,6 +7263,33 @@
      "label": "Who makes Kirkland Signature golf clubs",
      "url": "/kirkland-signature/golf-clubs/",
      "note": "What the USGA database showed for Kirkland wedges and irons"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-goodwear",
+   "name": "Goodwear website",
+   "short": "Goodwear",
+   "publisher": "Goodwear USA",
+   "url": "https://goodwear.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://goodwear.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -6616,6 +7376,33 @@
    "pulls": []
   },
   {
+   "id": "maker-groceries",
+   "name": "Groceries Apparel website",
+   "short": "Groceries Apparel",
+   "publisher": "Groceries Apparel (Los Angeles)",
+   "url": "https://groceriesapparel.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://groceriesapparel.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "hkex-tpv",
    "name": "HKEX filings: TPV Technology Limited privatisation, 2019",
    "short": "HKEX filing",
@@ -6634,6 +7421,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-hamilton",
+   "name": "Hamilton Shirts website",
+   "short": "Hamilton Shirts",
+   "publisher": "Hamilton Shirt Co. (Houston)",
+   "url": "https://hamiltonshirts.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://hamiltonshirts.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
    "pulls": []
   },
   {
@@ -7242,6 +8056,60 @@
    "pulls": []
   },
   {
+   "id": "maker-imogene-willie",
+   "name": "Imogene + Willie website",
+   "short": "Imogene + Willie",
+   "publisher": "Imogene + Willie (Nashville)",
+   "url": "https://imogeneandwillie.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://imogeneandwillie.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "inditex-site",
+   "name": "Inditex website",
+   "short": "Inditex",
+   "publisher": "Industria de Diseño Textil, S.A. (Inditex)",
+   "url": "https://www.inditex.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands the company says it owns, in its own words, on the day we read it.",
+   "cannot_prove": "Which RN a given brand's tags carry: a brand's labels may use an RN registered to another entity in the group.",
+   "terms": {
+    "url": "https://www.inditex.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "RN number lookup",
+     "url": "/rn-number-lookup/",
+     "note": "Which brands the company owns, so the lookup can find its RNs by brand name"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "industrial-info",
    "name": "Industrial Info Resources",
    "short": "Industrial Info",
@@ -7398,6 +8266,33 @@
    "pulls": []
   },
   {
+   "id": "maker-johnson-woolen",
+   "name": "Johnson Woolen Mills website",
+   "short": "Johnson Woolen Mills",
+   "publisher": "Johnson Woolen Mills (Johnson, Vermont)",
+   "url": "https://johnsonwoolenmills.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://johnsonwoolenmills.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "just-auto",
    "name": "Just Auto",
    "short": "Just Auto",
@@ -7474,6 +8369,33 @@
      "label": "Knives made in the USA",
      "url": "/knives-made-in-usa/",
      "note": "Kershaw's USA-made page and catalogue count, Zero Tolerance's manufacturing page, Shun's home page"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-karen-kane",
+   "name": "Karen Kane website",
+   "short": "Karen Kane",
+   "publisher": "Karen Kane, Inc. (Los Angeles)",
+   "url": "https://www.karenkane.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.karenkane.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -7748,6 +8670,33 @@
    "pulls": []
   },
   {
+   "id": "maker-llbean",
+   "name": "L.L.Bean website",
+   "short": "L.L.Bean",
+   "publisher": "L.L.Bean, Inc. (Freeport, Maine)",
+   "url": "https://www.llbean.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.llbean.com/robots.txt",
+    "read": "The site refuses scripts, so single pages or files are read in a browser, not by script.",
+    "automated": false,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What L.L.Bean's own Made in USA filter shows"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-lnk",
    "name": "LNK International website",
    "short": "LNK International",
@@ -7895,6 +8844,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-la-apparel",
+   "name": "Los Angeles Apparel website",
+   "short": "Los Angeles Apparel",
+   "publisher": "Los Angeles Apparel",
+   "url": "https://losangelesapparel.net/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://losangelesapparel.net/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
    "pulls": []
   },
   {
@@ -9192,6 +10168,33 @@
    "pulls": []
   },
   {
+   "id": "maker-origin",
+   "name": "Origin website",
+   "short": "Origin",
+   "publisher": "Origin USA (Farmington, Maine)",
+   "url": "https://originusa.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://originusa.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "pnnl-reports",
    "name": "Pacific Northwest National Laboratory technical reports",
    "short": "PNNL",
@@ -9288,6 +10291,33 @@
    "pulls": []
   },
   {
+   "id": "maker-patagonia",
+   "name": "Patagonia website",
+   "short": "Patagonia",
+   "publisher": "Patagonia, Inc. (Ventura, California)",
+   "url": "https://www.patagonia.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.patagonia.com/robots.txt",
+    "read": "The site refuses scripts, so single pages or files are read in a browser, not by script.",
+    "automated": false,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "Patagonia's own list of finished-goods factories"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-pegperego",
    "name": "Peg Perego website and manuals",
    "short": "Peg Perego",
@@ -9310,6 +10340,33 @@
      "label": "Car seat expiration",
      "url": "/car-seat-expiration/",
      "note": "Peg Perego's US Primo Viaggio manuals: 12 or 7 years from purchase"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-pendleton",
+   "name": "Pendleton website",
+   "short": "Pendleton",
+   "publisher": "Pendleton Woolen Mills (Portland, Oregon)",
+   "url": "https://www.pendleton-usa.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.pendleton-usa.com/robots.txt",
+    "read": "The site refuses scripts, so single pages or files are read in a browser, not by script.",
+    "automated": false,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -9375,6 +10432,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-pointer",
+   "name": "Pointer Brand website",
+   "short": "Pointer Brand",
+   "publisher": "L.C. King Manufacturing (Bristol, Tennessee)",
+   "url": "https://lcking.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://lcking.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
    "pulls": []
   },
   {
@@ -9758,6 +10842,33 @@
    "pulls": []
   },
   {
+   "id": "maker-rogue-territory",
+   "name": "Rogue Territory website",
+   "short": "Rogue Territory",
+   "publisher": "Rogue Territory (Los Angeles)",
+   "url": "https://rogueterritory.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://rogueterritory.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "rolex-com",
    "name": "Rolex.com and the Rolex newsroom",
    "short": "Rolex",
@@ -9780,6 +10891,60 @@
      "label": "Where are luxury brands made?",
      "url": "/where-are-luxury-brands-made/",
      "note": "Rolex's five production-site pages and its Certified Pre-Owned page"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-round-house",
+   "name": "Round House website",
+   "short": "Round House",
+   "publisher": "Round House American Made (Shawnee, Oklahoma)",
+   "url": "https://www.round-house.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.round-house.com/robots.txt",
+    "read": "The site refuses scripts, so single pages or files are read in a browser, not by script.",
+    "automated": false,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-royal-apparel",
+   "name": "Royal Apparel website",
+   "short": "Royal Apparel",
+   "publisher": "Royal Apparel (New York)",
+   "url": "https://royalapparel.net/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://royalapparel.net/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -9884,6 +11049,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-schott",
+   "name": "Schott NYC website",
+   "short": "Schott NYC",
+   "publisher": "Schott Bros. (New Jersey)",
+   "url": "https://www.schottnyc.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.schottnyc.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
    "pulls": []
   },
   {
@@ -10014,6 +11206,33 @@
      "label": "Knives made in the USA",
      "url": "/knives-made-in-usa/",
      "note": "The Imperial Schrade plant in Ellenville shut in 2004"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-shockoe",
+   "name": "Shockoe Atelier website",
+   "short": "Shockoe Atelier",
+   "publisher": "Shockoe Atelier (Richmond, Virginia)",
+   "url": "https://shockoeatelier.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://shockoeatelier.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -10443,6 +11662,33 @@
    "pulls": []
   },
   {
+   "id": "maker-swiftwick",
+   "name": "Swiftwick website",
+   "short": "Swiftwick",
+   "publisher": "Swiftwick (Tennessee)",
+   "url": "https://www.swiftwick.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.swiftwick.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "swiss-federal-law",
    "name": "Swiss federal law (classified compilation)",
    "short": "Swiss law",
@@ -10509,6 +11755,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-tellason",
+   "name": "Tellason website",
+   "short": "Tellason",
+   "publisher": "Tellason (San Francisco)",
+   "url": "https://tellason.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://tellason.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
    "pulls": []
   },
   {
@@ -10727,6 +12000,33 @@
    "pulls": []
   },
   {
+   "id": "maker-vermont-flannel",
+   "name": "The Vermont Flannel Co. website",
+   "short": "The Vermont Flannel Co.",
+   "publisher": "The Vermont Flannel Company",
+   "url": "https://www.vermontflannel.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.vermontflannel.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "virginian-pilot",
    "name": "The Virginian-Pilot",
    "short": "Virginian-Pilot",
@@ -10830,6 +12130,33 @@
      "label": "Battery date code decoder",
      "url": "/battery-date-code/",
      "note": "Tires Plus's date code rule"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-todd-shelton",
+   "name": "Todd Shelton website",
+   "short": "Todd Shelton",
+   "publisher": "Todd Shelton",
+   "url": "https://toddshelton.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://toddshelton.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []
@@ -11351,6 +12678,33 @@
    "pulls": []
   },
   {
+   "id": "vfc-site",
+   "name": "VF Corporation website",
+   "short": "VF Corporation",
+   "publisher": "V.F. Corporation",
+   "url": "https://www.vfc.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands the company says it owns, in its own words, on the day we read it.",
+   "cannot_prove": "Which RN a given brand's tags carry: a brand's labels may use an RN registered to another entity in the group.",
+   "terms": {
+    "url": "https://www.vfc.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "RN number lookup",
+     "url": "/rn-number-lookup/",
+     "note": "Which brands the company owns, so the lookup can find its RNs by brand name"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-victorinox",
    "name": "Victorinox website",
    "short": "Victorinox",
@@ -11461,6 +12815,27 @@
      "note": "Owners and shareholdings"
     }
    ],
+   "pulls": []
+  },
+  {
+   "id": "volvo-cars-media",
+   "name": "Volvo Cars: press releases and Volvo Car USA pages",
+   "short": "Volvo Cars",
+   "publisher": "Volvo Car Corporation",
+   "url": "https://www.volvocars.com/intl/media/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "What Volvo Cars itself says about where its models are built, and when it said it.",
+   "cannot_prove": "Where one car was built: that is in its VIN, or on its window sticker.",
+   "terms": {
+    "url": "https://www.volvocars.com/intl/media/",
+    "read": "The site refuses scripts, so single pages or files are read in a browser, not by script.",
+    "automated": false,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [],
    "pulls": []
   },
   {
@@ -11596,6 +12971,33 @@
    "pulls": []
   },
   {
+   "id": "maker-wigwam",
+   "name": "Wigwam website",
+   "short": "Wigwam",
+   "publisher": "Wigwam Mills (Sheboygan, Wisconsin)",
+   "url": "https://www.wigwam.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.wigwam.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "wikipedia",
    "name": "Wikipedia",
    "short": "Wikipedia",
@@ -11666,6 +13068,33 @@
      "label": "Tire date code: how old are my tires?",
      "url": "/tire-date-code/",
      "note": "Its tire age recommendation, in the Who says what table"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-zkano",
+   "name": "Zkano website",
+   "short": "Zkano",
+   "publisher": "Zkano (Fort Payne, Alabama)",
+   "url": "https://www.zkano.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Where the maker says it makes its clothes, in its own words, on the date we read it.",
+   "cannot_prove": "Where any one garment was made: the label sewn into it has to name the country (16 CFR 303.33).",
+   "terms": {
+    "url": "https://www.zkano.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-28",
+    "due": "2027-11-28"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Clothing made in the USA",
+     "url": "/clothing-made-in-usa/",
+     "note": "What the maker says about where it makes its clothes"
     }
    ],
    "pulls": []

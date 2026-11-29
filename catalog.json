@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 17592,
+ "records": 18040,
  "datasets": [
   {
    "id": "claims",
@@ -927,8 +927,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-brands.json",
-     "bytes": 233421,
-     "sha256": "a48a158ceac6126160f539f1c003c50cee8cc085928e94c956a3b42f82f3dddd"
+     "bytes": 236109,
+     "sha256": "d5c45ea52f7644da066054e46c8d13703d4aab83414e60d08ee11ac75a6decbc"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-brands.csv",
@@ -1140,8 +1140,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-age.json",
-     "bytes": 36733,
-     "sha256": "63214775a92376678bd026d1f0fa45f2e9127d2855e69b66d75acd2d56563cf5"
+     "bytes": 36822,
+     "sha256": "2a955b4fb0087ccb9f997831e43d6f5352f5d928df669ab30a2a7787fadf3785"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-age.csv",
@@ -1219,8 +1219,8 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2858-2015%22"
    ],
-   "records": 2843,
-   "updated": "2026-11-28",
+   "records": 3041,
+   "updated": "2026-11-29",
    "fields": [
     {
      "name": "id",
@@ -1313,58 +1313,58 @@
      "note": "The same paragraph requires the complete physical address, month and year of manufacture, model identification and prototype number."
     },
     {
-     "id": "ev-16-cfr-323-2",
+     "id": "ev-16-cfr-303-1-u",
      "source": "ecfr",
      "publisher": "US National Archives (Office of the Federal Register)",
      "type": "regulator-document",
-     "title": "16 CFR 323.2: the FTC's Made in USA Labeling Rule",
-     "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-323",
+     "title": "16 CFR 303.1(u): mail order includes electronic listings",
+     "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-303/section-303.1",
      "archive_url": null,
-     "retrieved": "2026-11-17",
+     "retrieved": "2026-11-28",
      "doc_date": null,
-     "quote": "all or virtually all ingredients or components of the product are made and sourced in the United States.",
-     "sha256": "c76862aa863a179978fa49690cf7a344c9cc9902d3201639184705fe32bfcb6a",
-     "note": "An unqualified \"Made in USA\" label needs final assembly or processing in the US, all significant processing in the US, and all or virtually all parts made and sourced in the US."
+     "quote": "disseminated to ultimate consumers in print or by electronic means, other than by broadcast",
+     "sha256": "8ef1a802306eb0bba3a8c273536b03b2e7bdd3270b2b07e0579a2636cf38ee58",
+     "note": "Read from the eCFR's versioner API for 1 Nov 2026: the definition behind 303.34."
     },
     {
-     "id": "ev-19-cfr-134-1",
+     "id": "ev-16-cfr-303-16",
      "source": "ecfr",
      "publisher": "US National Archives (Office of the Federal Register)",
      "type": "regulator-document",
-     "title": "19 CFR 134.1(b): country of origin",
-     "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-134/subpart-A/section-134.1",
+     "title": "16 CFR 303.16: what a textile label has to show",
+     "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-303/section-303.16",
      "archive_url": null,
-     "retrieved": "2026-11-17",
+     "retrieved": "2026-11-28",
      "doc_date": null,
-     "quote": "Further work or material added to an article in another country must effect a substantial transformation in order to render such other country the “country of origin” within the meaning of this part",
-     "sha256": "be2e60a88e41722c81eb712a9f6d2f37bfda5c977dc72a7d2ecdc1366bb6c750",
-     "note": "US Customs' definition: the country of origin is where the article was made; work in a second country counts only if it substantially transforms it."
+     "quote": "registered identification number issued by the Commission, of the manufacturer or of one or more persons marketing or handling the textile fiber product",
+     "sha256": "e12a1858c1ee54b381df40b8c07daa41665d7c631caa0e6c348568c69b2ec05e",
+     "note": "Read from the eCFR's versioner API (issue of 25 Nov 2026). The same paragraph requires the fiber content and the country where the product was processed or manufactured, and lets the details sit on any attached label, including the care label."
     },
     {
-     "id": "ev-19-cfr-134-43",
+     "id": "ev-16-cfr-303-20",
      "source": "ecfr",
      "publisher": "US National Archives (Office of the Federal Register)",
      "type": "regulator-document",
-     "title": "19 CFR 134.43(a): how imported knives must be marked",
-     "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-134/subpart-D/section-134.43",
+     "title": "16 CFR 303.20: registered identification (RN) numbers on textile labels",
+     "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-303/section-303.20",
      "archive_url": null,
-     "retrieved": "2026-11-19",
+     "retrieved": "2026-11-28",
      "doc_date": null,
-     "quote": "shall be marked legibly and conspicuously by die stamping, cast-in-the-mold lettering, etching (acid or electrolytic), engraving, or by means of metal plates",
-     "sha256": "9ab979a59f618e60edeb6223364903ac91003a0a23f37f20ccc62d96ff182c34",
-     "note": "US Customs' rule. Knives, forks, cleavers, shears, scissors, pliers and their parts must carry the country of origin by one of those permanent methods; goods of a USMCA country (Canada, Mexico) may use any reasonable method that is legible, conspicuous and permanent."
+     "quote": "Registered numbers for use as the required identification in lieu of the name on textile fiber product labels",
+     "sha256": "14666bb580c57df78873f8a26681d5e7cf669eebcfda3a94c9fd265bf8970144",
+     "note": "Read from the eCFR's versioner API for 1 Nov 2026. The FTC issues RNs to US businesses through rn.ftc.gov; a number may be used only by the business it was issued to."
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2372056,
-     "sha256": "31a979be72a7ecd2816b544d8d712c0d4625753fc4081fdcab13a40a8b8837f4"
+     "bytes": 2527453,
+     "sha256": "9683b59e7286246ea6fa125dd7b1dc76674b94d9de90ecc377f585f84bc970a8"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 1993772,
-     "sha256": "55e63c65516aa7549e7eb272b0cd398ab5dacc6448b6690be41519f4e5cd8304"
+     "bytes": 2122787,
+     "sha256": "a7c020ea3cebbfa8ca6c9b1f9ba4f81adb0aca199b305dcbc920a0a98da06cf5"
     }
    }
   },
@@ -1397,25 +1397,32 @@
     "https://bgr.com/",
     "https://biz.maxell.com/en/primary_batteries/",
     "https://cacertappliances.energy.ca.gov/Pages/Search/AdvancedSearch.aspx",
+    "https://camberusa.com/",
     "https://carnewschina.com/",
     "https://caseknives.com/",
     "https://centralmilling.com/",
     "https://chinaevhome.com/",
+    "https://christydawn.com/",
     "https://clariosdigitallibrary.widencollective.com/",
     "https://clekinc.com/",
     "https://clusterindustrial.com.mx/",
     "https://community.qvc.com/",
+    "https://competition-bureau.canada.ca/",
     "https://corporate.aldi.us/",
     "https://corporate.pokemon.co.jp/en/",
     "https://costco.interstatebatteries.com/",
     "https://customerservice.costco.com/",
     "https://dailymed.nlm.nih.gov/dailymed/",
+    "https://darntough.com/",
     "https://data.energizer.com/",
     "https://data.energystar.gov/",
+    "https://dearborndenim.us/",
     "https://delcoline.com/wp-content/uploads/2016/08/ACDelco-battery-warranty-information.pdf",
     "https://delcoline.com/wp-content/uploads/2016/08/Motorcraft-Battery-Warranty-Information.pdf",
+    "https://detroitdenim.com/",
     "https://diamondpetcompany.com/",
     "https://disclosure2.edinet-fsa.go.jp/",
+    "https://duckworthco.com/",
     "https://duracell.com/",
     "https://en.wikipedia.org/",
     "https://engineoil.api.org/Directory/EolcsSearch",
@@ -1426,18 +1433,11 @@
     "https://foodlion.com/",
     "https://forests.org/",
     "https://fortune.com/",
-    "https://fsc.org/",
-    "https://gerbergear.com/",
-    "https://global.danner.com/",
-    "https://global.honda/en/newsroom/",
-    "https://global.nissannews.com/",
-    "https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/",
-    "https://gmauthority.com/",
-    "https://gov.georgia.gov/",
-    "https://gruppe.schwarz/en"
+    "https://freenotecloth.com/",
+    "https://fsc.org/"
    ],
-   "records": 380,
-   "updated": "2026-11-28",
+   "records": 430,
+   "updated": "2026-11-29",
    "fields": [
     {
      "name": "id",
@@ -1585,13 +1585,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 430637,
-     "sha256": "42e2468226d26fca425697087b64168f7a28a48cb155daac6e4be4c74fd3d80d"
+     "bytes": 478703,
+     "sha256": "b488768fd012cf74c6dd16f0c604d8cfbdb5bd83da7958abd422a8fe1e48a777"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
-     "bytes": 174524,
-     "sha256": "d0419e22029196b164fa8a7b9e0956a0495d5e1f749427de38c0c010b176994a"
+     "bytes": 194727,
+     "sha256": "265ab6cfde85b61e67fa84658a03a9da11c610ac7cdace6432897fdff09fac29"
     }
    }
   },
@@ -1756,8 +1756,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 121,
-   "updated": "2026-11-28",
+   "records": 126,
+   "updated": "2026-11-29",
    "fields": [
     {
      "name": "id",
@@ -1865,13 +1865,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 482242,
-     "sha256": "44dded3a5fdb0abe92f14795a48e170d16bccedb64ca41ef6eff21717259127c"
+     "bytes": 500491,
+     "sha256": "f3ba8814b643b215126c8d94e011beeb8e27c87c90d18db49d4823119ec6bef3"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 34403,
-     "sha256": "16d5bb14c26cf1069357a21636d5bf4669a55f09378e8b27c571d7a672d4f953"
+     "bytes": 36082,
+     "sha256": "611d42bcbee660e050377530b08e69500ec9e45aa3af6bd7be91b56c56979ee1"
     }
    }
   },
@@ -2524,8 +2524,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.json",
-     "bytes": 90741,
-     "sha256": "b99038fc402edd335934e6b5b51fd2a9e740e3ff89d49ec7982f27a9dd532895"
+     "bytes": 90987,
+     "sha256": "9a95af78353bdc1e35f5b6f018690d0c229dbc85167617a1c1da0150783705ac"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.csv",
@@ -2748,8 +2748,8 @@
    "based_on": [
     "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
    ],
-   "records": 984,
-   "updated": "2026-11-24",
+   "records": 1179,
+   "updated": "2026-11-29",
    "fields": [
     {
      "name": "model_year",
@@ -2907,13 +2907,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.json",
-     "bytes": 438834,
-     "sha256": "f1c1b9e8485e0246820a01f30cabe6994bbfc4c4c0d334f2e00bf372c7a4f5b7"
+     "bytes": 527986,
+     "sha256": "0acc3ba24123ad96e1034a8e4d47ef317ae6990195383581e697f26173e5a69b"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.csv",
-     "bytes": 139822,
-     "sha256": "19745f0f0cc1e15ebccf774c3ebca9504d1bad2ade062c3dee74b0e3906e3c01"
+     "bytes": 170377,
+     "sha256": "29b771bd8869cecd8c2197641b9d71b9d008d970f99cca2ffbf58dc40f1ea9f0"
     }
    }
   },

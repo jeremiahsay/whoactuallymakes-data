@@ -2,9 +2,9 @@
  "name": "whoactuallymakes-data",
  "id": "https://doi.org/10.5281/zenodo.23920936",
  "title": "Who Actually Makes open data",
- "description": "Who makes store-brand products, from public records. 22 datasets, 17,592 records: Who makes what: store-brand answers (Kirkland Signature); Companies behind store brands (maker pages); Which store labels each company is on record for; Tire plant codes (NHTSA); Tire brands: trademark owner, recall filers and factories; Tire age guidance from tire makers, carmakers and agencies; Evidence records: every quote behind our answers; Sources: the public records we use, and their limits; Corrections log; Update schedule: when each list is checked; Costco diaper prices: every size at every read; Kirkland vs name brands: every pair and its verdict; Car battery date code rules, by brand; USDA meat, poultry and egg plants (FSIS directory); Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on; Insignia model numbers on California's appliance register; Hart, Hyper Tough, Husky and Harbor Freight battery chargers on California's appliance register; Craftsman model numbers and the companies government records name for them; Onn TV model numbers and the manufacturers California's appliance register lists for them; Trader Joe's wine, beer and spirits label approvals (TTB); Who owns which brand: ownership links between brands, companies and their controlling holders; How old are the water heaters in US homes? Ages by state and fuel, 2020.",
+ "description": "Who makes store-brand products, from public records. 22 datasets, 18,040 records: Who makes what: store-brand answers (Kirkland Signature); Companies behind store brands (maker pages); Which store labels each company is on record for; Tire plant codes (NHTSA); Tire brands: trademark owner, recall filers and factories; Tire age guidance from tire makers, carmakers and agencies; Evidence records: every quote behind our answers; Sources: the public records we use, and their limits; Corrections log; Update schedule: when each list is checked; Costco diaper prices: every size at every read; Kirkland vs name brands: every pair and its verdict; Car battery date code rules, by brand; USDA meat, poultry and egg plants (FSIS directory); Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on; Insignia model numbers on California's appliance register; Hart, Hyper Tough, Husky and Harbor Freight battery chargers on California's appliance register; Craftsman model numbers and the companies government records name for them; Onn TV model numbers and the manufacturers California's appliance register lists for them; Trader Joe's wine, beer and spirits label approvals (TTB); Who owns which brand: ownership links between brands, companies and their controlling holders; How old are the water heaters in US homes? Ages by state and fuel, 2020.",
  "homepage": "https://whoactuallymakes.com/data/",
- "version": "2026-11-28",
+ "version": "2026-11-29",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -717,8 +717,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 1993772,
-   "hash": "sha256:55e63c65516aa7549e7eb272b0cd398ab5dacc6448b6690be41519f4e5cd8304",
+   "bytes": 2122787,
+   "hash": "sha256:a7c020ea3cebbfa8ca6c9b1f9ba4f81adb0aca199b305dcbc920a0a98da06cf5",
    "schema": {
     "fields": [
      {
@@ -996,8 +996,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 174524,
-   "hash": "sha256:d0419e22029196b164fa8a7b9e0956a0495d5e1f749427de38c0c010b176994a",
+   "bytes": 194727,
+   "hash": "sha256:265ab6cfde85b61e67fa84658a03a9da11c610ac7cdace6432897fdff09fac29",
    "schema": {
     "fields": [
      {
@@ -1119,6 +1119,10 @@
      "path": "https://cacertappliances.energy.ca.gov/Pages/Search/AdvancedSearch.aspx"
     },
     {
+     "title": "https://camberusa.com/",
+     "path": "https://camberusa.com/"
+    },
+    {
      "title": "https://carnewschina.com/",
      "path": "https://carnewschina.com/"
     },
@@ -1135,6 +1139,10 @@
      "path": "https://chinaevhome.com/"
     },
     {
+     "title": "https://christydawn.com/",
+     "path": "https://christydawn.com/"
+    },
+    {
      "title": "https://clariosdigitallibrary.widencollective.com/",
      "path": "https://clariosdigitallibrary.widencollective.com/"
     },
@@ -1149,6 +1157,10 @@
     {
      "title": "https://community.qvc.com/",
      "path": "https://community.qvc.com/"
+    },
+    {
+     "title": "https://competition-bureau.canada.ca/",
+     "path": "https://competition-bureau.canada.ca/"
     },
     {
      "title": "https://corporate.aldi.us/",
@@ -1171,12 +1183,20 @@
      "path": "https://dailymed.nlm.nih.gov/dailymed/"
     },
     {
+     "title": "https://darntough.com/",
+     "path": "https://darntough.com/"
+    },
+    {
      "title": "https://data.energizer.com/",
      "path": "https://data.energizer.com/"
     },
     {
      "title": "https://data.energystar.gov/",
      "path": "https://data.energystar.gov/"
+    },
+    {
+     "title": "https://dearborndenim.us/",
+     "path": "https://dearborndenim.us/"
     },
     {
      "title": "https://delcoline.com/wp-content/uploads/2016/08/ACDelco-battery-warranty-information.pdf",
@@ -1187,12 +1207,20 @@
      "path": "https://delcoline.com/wp-content/uploads/2016/08/Motorcraft-Battery-Warranty-Information.pdf"
     },
     {
+     "title": "https://detroitdenim.com/",
+     "path": "https://detroitdenim.com/"
+    },
+    {
      "title": "https://diamondpetcompany.com/",
      "path": "https://diamondpetcompany.com/"
     },
     {
      "title": "https://disclosure2.edinet-fsa.go.jp/",
      "path": "https://disclosure2.edinet-fsa.go.jp/"
+    },
+    {
+     "title": "https://duckworthco.com/",
+     "path": "https://duckworthco.com/"
     },
     {
      "title": "https://duracell.com/",
@@ -1235,40 +1263,12 @@
      "path": "https://fortune.com/"
     },
     {
+     "title": "https://freenotecloth.com/",
+     "path": "https://freenotecloth.com/"
+    },
+    {
      "title": "https://fsc.org/",
      "path": "https://fsc.org/"
-    },
-    {
-     "title": "https://gerbergear.com/",
-     "path": "https://gerbergear.com/"
-    },
-    {
-     "title": "https://global.danner.com/",
-     "path": "https://global.danner.com/"
-    },
-    {
-     "title": "https://global.honda/en/newsroom/",
-     "path": "https://global.honda/en/newsroom/"
-    },
-    {
-     "title": "https://global.nissannews.com/",
-     "path": "https://global.nissannews.com/"
-    },
-    {
-     "title": "https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/",
-     "path": "https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/"
-    },
-    {
-     "title": "https://gmauthority.com/",
-     "path": "https://gmauthority.com/"
-    },
-    {
-     "title": "https://gov.georgia.gov/",
-     "path": "https://gov.georgia.gov/"
-    },
-    {
-     "title": "https://gruppe.schwarz/en",
-     "path": "https://gruppe.schwarz/en"
     }
    ]
   },
@@ -1348,8 +1348,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 34403,
-   "hash": "sha256:16d5bb14c26cf1069357a21636d5bf4669a55f09378e8b27c571d7a672d4f953",
+   "bytes": 36082,
+   "hash": "sha256:611d42bcbee660e050377530b08e69500ec9e45aa3af6bd7be91b56c56979ee1",
    "schema": {
     "fields": [
      {
@@ -1845,8 +1845,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 139822,
-   "hash": "sha256:19745f0f0cc1e15ebccf774c3ebca9504d1bad2ade062c3dee74b0e3906e3c01",
+   "bytes": 170377,
+   "hash": "sha256:29b771bd8869cecd8c2197641b9d71b9d008d970f99cca2ffbf58dc40f1ea9f0",
    "schema": {
     "fields": [
      {
