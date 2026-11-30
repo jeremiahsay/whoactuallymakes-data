@@ -516,7 +516,7 @@ code,old_code,name,city,state,country,status
 16U,6U,Manufacture Francaise Des Pneumatiques MICHELIN,Clermont-Ferrand,Auvergne-Rhône-Alpes,France,Active
 16W,6W,"HWA FONG RUBBER (CHINA) CO., LTD.",Changshu Jiang Su,,China,Active
 16X,6X,GUANGZHOU BOLEX TYRE LTD.,Huada City,Guangdong,China,Active
-16Y,6Y,"CONTINENTAL MATADOR RUBBER, S.R.O.",Púchov,Trencin,Slovakia,Active
+16Y,6Y,"Continental Tires Slovakia, s.r.o.",Pochov,Trencin,Slovakia,Active
 170,70,"SHANDONG SANTAI RUBBER CO., LTD.",Dongying,Shandong,China,Active
 171,71,OLIVER RUBBER COMPANY,Athens,Ga,United States,Closed
 172,72,"LAIZHOU XIONGYING RUBBER IND., CO. LTD.",Laizhou,Shandong,China,Active
@@ -621,7 +621,7 @@ code,old_code,name,city,state,country,status
 1AC,AC,"SHANDONG HUASHENG RUBBER CO., LTD.",Dongying City,Shangdong Province,China,Active
 1AD,AD,"SHANDONG YONGFENG TYRES CO., LTD.",Linyi City,Shandong Province,China,Active
 1AE,AE,GENERAL FABRICA ESPANOIA DEL CAUCHO S.A.,Torrelavego,Santander,Spain,Active
-1AF,AF,Continental Mabor,Lousado,Porto,Portugal,Active
+1AF,AF,CONTINENTAL MABOR - INDUSTRIA DE PNEUS S.A.,Lousado,Porto,Portugal,Active
 1AG,,"Compañia Hulera Tornel, S.A. de C.V. (PLANT #5)",Ciudad de Mexico,Mexico,Mexico,Active
 1AH,AH,SUMITOMO RUBBER AKO LASTIK SANAYI TICARET A.S,Tuney,Cankiri,Turkey,Active
 1AJ,AJ,"SHANDONG NEW CONTINENT TIRE CO., LTD.",Yishui,Shandong,China,Active

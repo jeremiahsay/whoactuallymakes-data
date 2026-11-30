@@ -1,16 +1,16 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-24",
- "read": "2026-11-24",
- "next_read": "2027-02-22",
+ "generated": "2026-11-30",
+ "read": "2026-11-30",
+ "next_read": "2027-02-28",
  "recall_file": {
   "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
-  "retrieved": "2026-11-24",
-  "sha256": "ce12cfa419c81a29b00a4e1e45ab988e2b1433a4fcad0b6f2baaf2ee1eb6f3be"
+  "retrieved": "2026-11-30",
+  "sha256": "a615e6ac54c7230d5ba0e56332bb899125108d3cc99ebe09357e706475f02b9a"
  },
  "plant_list": {
   "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
-  "changed": "2026-11-24"
+  "changed": "2026-11-30"
  },
  "stats": {
   "campaigns": 203,
@@ -6922,11 +6922,15 @@
    1
   ],
   [
+   "Spain",
+   1
+  ],
+  [
    "Poland",
    1
   ],
   [
-   "Spain",
+   "Romania",
    1
   ],
   [
@@ -6935,10 +6939,6 @@
   ],
   [
    "Turkey",
-   1
-  ],
-  [
-   "Romania",
    1
   ],
   [
@@ -7299,7 +7299,7 @@
    "name": "TBC",
    "filers": [
     "Cooper Tire & Rubber Co.",
-    "Tbc Corporation"
+    "TBC Corporation"
    ],
    "recall_n": 5,
    "last": "2021"
@@ -7524,7 +7524,7 @@
    "id": "ev-sec-gt-10k-2025-brands",
    "title": "The Goodyear Tire & Rubber Company, Form 10-K for 2025, filed 10 Feb 2026: its tire brands",
    "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm",
-   "archive_url": null,
+   "archive_url": "https://web.archive.org/web/20261130001113/https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm",
    "gone_on": null,
    "quote": "We manufacture and sell tires under the Goodyear, Cooper, Kelly, Mastercraft, Roadmaster, Debica, Sava, Fulda, Mickey Thompson, Avon and Remington brands and various “house” brands, and the private-label brands of certain customers.",
    "read": "2026-11-22",
@@ -7608,7 +7608,7 @@
    "id": "ev-sec-gt-10k-2025-wingfoot",
    "title": "The Goodyear Tire & Rubber Company, Form 10-K for 2025, filed 10 Feb 2026, Exhibit 21: Wingfoot Brands LLC is a Goodyear subsidiary",
    "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/livecopygt-20251231xexx211.htm",
-   "archive_url": null,
+   "archive_url": "https://web.archive.org/web/20261130001201/https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/livecopygt-20251231xexx211.htm",
    "gone_on": null,
    "quote": "Wingfoot Brands LLC Delaware",
    "read": "2026-11-22",

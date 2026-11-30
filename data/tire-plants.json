@@ -1,12 +1,12 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-24",
+ "generated": "2026-11-30",
  "source": {
   "publisher": "NHTSA",
   "name": "vPIC tire plant codes",
   "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
-  "list_changed": "2026-11-24",
-  "raw_sha256": "3c8764efb22756f0ea4b0f5b9bca94140dd00004d9590171cff77f4f7229cada"
+  "list_changed": "2026-11-30",
+  "raw_sha256": "e11a41c3dc048980dc09b6dab1b583899671191bab95a4a885edd0255b4bf235"
  },
  "rule": {
   "cite": "49 CFR 574.5",
@@ -4679,8 +4679,8 @@
   [
    "16Y",
    "6Y",
-   "CONTINENTAL MATADOR RUBBER, S.R.O.",
-   "Púchov",
+   "Continental Tires Slovakia, s.r.o.",
+   "Pochov",
    "Trencin",
    "Slovakia",
    "Active"
@@ -5624,7 +5624,7 @@
   [
    "1AF",
    "AF",
-   "Continental Mabor",
+   "CONTINENTAL MABOR - INDUSTRIA DE PNEUS S.A.",
    "Lousado",
    "Porto",
    "Portugal",

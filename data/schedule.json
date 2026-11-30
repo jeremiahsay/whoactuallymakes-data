@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-29",
- "last_change": "2026-11-29",
+ "generated": "2026-11-30",
+ "last_change": "2026-11-30",
  "cadence_months": {
   "confirmed": 12,
   "documented": 6,
@@ -24,9 +24,9 @@
    "file_url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
    "hand_note": null,
    "once": false,
-   "last": "2026-11-24",
-   "due": "2026-12-01",
-   "result": "1,249 entries; no changes since the previous pull"
+   "last": "2026-11-30",
+   "due": "2026-12-07",
+   "result": "1,249 entries; 2 changes since the previous pull"
   },
   {
    "id": "nhtsa-tire-recalls",
@@ -43,9 +43,9 @@
    "file_url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
    "hand_note": null,
    "once": false,
-   "last": "2026-11-24",
-   "due": "2026-12-01",
-   "result": "203 entries; first pull"
+   "last": "2026-11-30",
+   "due": "2026-12-07",
+   "result": "203 entries; no changes since the previous pull"
   },
   {
    "id": "usda-establishments",
@@ -82,8 +82,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-11-24",
-   "due": "2026-12-01",
+   "last": "2026-11-30",
+   "due": "2026-12-07",
    "result": "18 recalls waiting for review"
   },
   {
@@ -101,8 +101,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-11-24",
-   "due": "2026-12-01",
+   "last": "2026-11-30",
+   "due": "2026-12-07",
    "result": "50 Costco labels; 0 to review"
   },
   {
@@ -387,7 +387,7 @@
    "hand_note": "Costco's search pages, read in a browser one at a time, for the shelf prices the comparison uses.",
    "once": false,
    "last": "2026-11-06",
-   "due": "2026-12-24",
+   "due": "2026-12-30",
    "result": "Four pairs read; OxiClean is warehouse-only with no price shown"
   },
   {
@@ -443,8 +443,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-11-24",
-   "due": "2026-12-01",
+   "last": "2026-11-30",
+   "due": "2026-12-07",
    "result": "Label files refreshed"
   },
   {
@@ -483,7 +483,7 @@
    "once": false,
    "last": "2026-11-06",
    "due": "2027-11-06",
-   "result": "46 rule texts on file"
+   "result": "47 rule texts on file"
   },
   {
    "id": "usda-legend-read",
@@ -1893,6 +1893,25 @@
    "result": "16 rule texts on file"
   },
   {
+   "id": "ao-smith-sheets",
+   "what": "Lochinvar's serial number sheet and history page, A. O. Smith's brands page, warranty checks, QR code FAQ and latest 10-K, Energy Trust's water heater serial guide, and CPSC recalls naming A. O. Smith family brands",
+   "gives": "The Lochinvar layouts and tables, the warranty lines, the brand table, and the recall lists on the A. O. Smith water heater age page",
+   "how": "hand",
+   "every_days": 182,
+   "source": {
+    "id": "maker-lochinvar",
+    "name": "Lochinvar: its own pages and parts and service sheets (lochinvar.com)",
+    "publisher": "Lochinvar, LLC (an A. O. Smith company)",
+    "url": "https://www.lochinvar.com/"
+   },
+   "file_url": null,
+   "hand_note": "Lochinvar's sheet, A. O. Smith's pages and the family's recalls are re-read twice a year.",
+   "once": false,
+   "last": "2026-11-30",
+   "due": "2027-05-31",
+   "result": "3 rule texts on file"
+  },
+  {
    "id": "isitdue-rules",
    "what": "The replace-by rules behind Is it due?: NFPA 72 Chapter 29 and NFPA 10 (NFPA's public committee reports), 49 CFR 180.205, 180.209 and 180.213, Kidde's and First Alert's alarm and extinguisher pages, and North Carolina's RIN/VIN page",
    "gives": "Every year count, maker row and worked example on the smoke alarm, fire extinguisher and propane tank pages",
@@ -2003,7 +2022,7 @@
    "hand_note": "Each brand's US trademark record is re-read at USPTO, and we search again for the brands whose tire trademark we haven't found yet.",
    "once": false,
    "last": null,
-   "due": "2027-02-22",
+   "due": "2027-02-28",
    "result": null
   },
   {
@@ -2404,6 +2423,139 @@
    "last": null,
    "due": "2026-12-29",
    "result": null
+  },
+  {
+   "id": "lotus-origin-reads",
+   "what": "Who makes Lotus: NHTSA report, Lotus Technology's SEC filings, Lotus Cars Ltd's accounts and the UK register",
+   "gives": "Any new Lotus rows in the AALA reports, Lotus Technology's holder table after the August 2026 share issue, Hethel's yearly output, and the UK register's owner, for /who-makes-lotus/",
+   "how": "hand",
+   "every_days": 30,
+   "source": {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR company filings",
+    "publisher": "U.S. Securities and Exchange Commission (filings written by the company)",
+    "url": "https://www.sec.gov/edgar/search/"
+   },
+   "file_url": null,
+   "hand_note": "NHTSA's report, Lotus Technology's SEC filings, Lotus Cars' accounts and the UK register. Has a new holder table been filed since the August 2026 purchase?",
+   "once": false,
+   "last": null,
+   "due": "2026-12-29",
+   "result": null
+  },
+  {
+   "id": "goodman-reads",
+   "what": "Goodman, Amana and Daikin: CPSC recalls, ENERGY STAR furnace and heat pump lists, Goodman's plant and warranty pages",
+   "gives": "New Goodman, Amana or Daikin recalls (serial ranges and models), changes to the twin tables and counts, and any change to the plants Goodman names, for /goodman-serial-number-lookup/",
+   "how": "hand",
+   "every_days": 30,
+   "source": {
+    "id": "cpsc-recalls",
+    "name": "CPSC recalls database (SaferProducts.gov recall API)",
+    "publisher": "US Consumer Product Safety Commission",
+    "url": "https://www.saferproducts.gov/"
+   },
+   "file_url": null,
+   "hand_note": "CPSC's recall list, ENERGY STAR's furnace and heat pump lists, and Goodman's own pages. Any new recall, and does anything say how long the Amana licence now runs?",
+   "once": false,
+   "last": null,
+   "due": "2026-12-29",
+   "result": null
+  },
+  {
+   "id": "cr2032-cpsc-recalls",
+   "what": "CPSC recalls naming CR2032, DL2032, ECR2032, BR2032 or KCR2032 cells",
+   "gives": "The recall table and pack counts on CR2032 battery equivalent",
+   "how": "hand",
+   "every_days": 30,
+   "source": {
+    "id": "cpsc-recalls",
+    "name": "CPSC recalls database (SaferProducts.gov recall API)",
+    "publisher": "US Consumer Product Safety Commission",
+    "url": "https://www.saferproducts.gov/"
+   },
+   "file_url": null,
+   "hand_note": "CPSC's recall database is searched again for CR2032, DL2032, ECR2032, BR2032 and KCR2032 every month.",
+   "once": false,
+   "last": "2026-11-30",
+   "due": "2027-02-28",
+   "result": "15 recalls name a CR2032 (8 Jan 2025 to 2 Jul 2026): 4 battery packs (about 505,700 units, EEMB's covering other sizes too) and 11 products (about 296,405 units)."
+  },
+  {
+   "id": "cr2032-sheets",
+   "what": "Duracell, Energizer, Murata/Maxell and Panasonic CR2032 sheets, Panasonic BR2032, Maxell ML page, EEMB LIR2032 spec, Apple's AirTag battery page",
+   "gives": "The capacity, load, cut-off and look-alike figures on CR2032 battery equivalent",
+   "how": "hand",
+   "every_days": 90,
+   "source": {
+    "id": "maker-energizer",
+    "name": "Energizer: product data sheets and handbooks",
+    "publisher": "Energizer Brands, LLC",
+    "url": "https://data.energizer.com/"
+   },
+   "file_url": null,
+   "hand_note": "The makers' data sheets and Apple's AirTag page are read again for changed figures.",
+   "once": false,
+   "last": "2026-11-30",
+   "due": "2027-02-28",
+   "result": "Duracell 265 mAh and Energizer 235 mAh (15K ohm to 2.0 V, both read from Wayback copies), Murata 220 mAh (2022 copy), Panasonic 225 mAh at 0.2 mA, BR2032 200 mAh, ML2032 65 mAh, LIR2032 3.7 V/45 mAh. Apple page dated 14 Oct 2026."
+  },
+  {
+   "id": "sr626sw-cpsc-recalls",
+   "what": "CPSC recalls naming SR626SW, SR626W, SR626, LR626, AG4, SR66, LR66, 377, 376 or 377A cells",
+   "gives": "The recall line on SR626SW battery equivalent",
+   "how": "hand",
+   "every_days": 30,
+   "source": {
+    "id": "cpsc-recalls",
+    "name": "CPSC recalls database (SaferProducts.gov recall API)",
+    "publisher": "US Consumer Product Safety Commission",
+    "url": "https://www.saferproducts.gov/"
+   },
+   "file_url": null,
+   "hand_note": "CPSC's recall database is searched again for SR626SW, 377, 376, AG4 and the cell's other names every month.",
+   "once": false,
+   "last": "2026-11-30",
+   "due": "2027-02-28",
+   "result": "No recall names the cell; the one hit (24161) is a boiler model called AG4."
+  },
+  {
+   "id": "sr626sw-sheets",
+   "what": "Energizer 377 and 377/376 sheets, Maxell Europe's silver oxide table, Seiko Instruments' silver oxide page and micro battery catalogue",
+   "gives": "The capacity, load, cut-off and drain-type figures on SR626SW battery equivalent",
+   "how": "hand",
+   "every_days": 90,
+   "source": {
+    "id": "maker-energizer",
+    "name": "Energizer: product data sheets and handbooks",
+    "publisher": "Energizer Brands, LLC",
+    "url": "https://data.energizer.com/"
+   },
+   "file_url": null,
+   "hand_note": "The makers' SR626SW and 377 sheets are read again every three months.",
+   "once": false,
+   "last": "2026-11-30",
+   "due": "2027-02-28",
+   "result": "Energizer 377 24 mAh (47K ohm) and 377/376 27 mAh (45K ohm); Maxell SR626SW 30 and 27 mAh at 30 µA, SR626W 28 at 50 µA; Seiko Instruments SR626SW 24/26/30 mAh at 30/40/40 µA, SR626W 28 at 50 µA (catalogue rev. 5, 2023). Renata and Murata 377 sheets not found online or in Wayback."
+  },
+  {
+   "id": "spark-plug-charts",
+   "what": "NGK's 2019 spark plug cross references and stock list, DENSO Europe's spark and glow plug catalogue, Bosch's spark plug catalogue, and DENSO's spark plug part numbering page",
+   "gives": "Every match, heat range step, agreement count and table on the spark plug cross reference",
+   "how": "hand",
+   "every_days": 182,
+   "source": {
+    "id": "ngk-spark-plugs",
+    "name": "NGK Spark Plugs (USA): Media Vault charts",
+    "publisher": "Niterra North America, Inc.",
+    "url": "https://ngksparkplugs.com/"
+   },
+   "file_url": null,
+   "hand_note": "The makers' charts are checked for newer editions twice a year; a new one replaces every match after the reader's checks pass.",
+   "once": false,
+   "last": "2026-11-30",
+   "due": "2027-05-30",
+   "result": "4 rule texts on file"
   }
  ],
  "terms": [
@@ -2421,6 +2573,14 @@
    "url": "https://www.425business.com/",
    "checked": "2026-11-07",
    "due": "2027-11-07",
+   "automated_read": "yes"
+  },
+  {
+   "source": "A. O. Smith and its brand sites (aosmith.com, hotwater.com, statewaterheaters.com, americanwaterheater.com, reliancewaterheaters.com)",
+   "publisher": "A. O. Smith Corporation",
+   "url": "https://www.aosmith.com/",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
    "automated_read": "yes"
   },
   {
@@ -2454,6 +2614,14 @@
    "checked": "2026-11-08",
    "due": "2027-11-08",
    "automated_read": "yes"
+  },
+  {
+   "source": "ACHR News (Air Conditioning, Heating & Refrigeration News)",
+   "publisher": "BNP Media",
+   "url": "https://www.achrnews.com/",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "ask"
   },
   {
    "source": "ALDI Nord (aldi-nord.de)",
@@ -2574,6 +2742,14 @@
    "checked": "2026-11-26",
    "due": "2027-11-26",
    "automated_read": "yes"
+  },
+  {
+   "source": "Apple Support articles",
+   "publisher": "Apple Inc.",
+   "url": "https://www.apple.com/legal/internet-services/terms/site.html",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "ask"
   },
   {
    "source": "AppliancePartsPros blog",
@@ -2733,6 +2909,14 @@
    "url": "https://web.archive.org/web/2012/http://www.gibson.com/Files/downloads/bluebook/GibsonSERIALNUMBERS.pdf",
    "checked": "2026-11-24",
    "due": "2027-11-24",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Bosch Automotive Aftermarket: spark plug catalogue",
+   "publisher": "Robert Bosch GmbH",
+   "url": "https://www.boschaftermarket.com/robots.txt",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
    "automated_read": "yes"
   },
   {
@@ -3088,6 +3272,22 @@
    "automated_read": "ask"
   },
   {
+   "source": "DENSO Auto Parts (US): spark plug pages",
+   "publisher": "DENSO Products and Services Americas, Inc.",
+   "url": "https://www.densoautoparts.com/robots.txt",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "yes"
+  },
+  {
+   "source": "DENSO Europe: spark and glow plug catalogue",
+   "publisher": "DENSO Europe B.V.",
+   "url": "https://assets.denso-am.eu/robots.txt",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "yes"
+  },
+  {
    "source": "DEWALT website (dewalt.com) and DEWALT press releases",
    "publisher": "DEWALT (Stanley Black & Decker)",
    "url": "https://www.dewalt.com/robots.txt",
@@ -3254,6 +3454,14 @@
    "checked": "2026-11-16",
    "due": "2027-11-16",
    "automated_read": "yes"
+  },
+  {
+   "source": "EEMB: battery specifications",
+   "publisher": "EEMB Co., Ltd.",
+   "url": "https://www.eemb.com/",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "ask"
   },
   {
    "source": "EIA Residential Energy Consumption Survey (RECS)",
@@ -3712,6 +3920,14 @@
    "automated_read": "yes"
   },
   {
+   "source": "Goodman and Daikin Comfort Technologies: goodmanmfg.com and daikincomfort.com",
+   "publisher": "Daikin Comfort Technologies North America, Inc.",
+   "url": "https://www.goodmanmfg.com/terms-of-use",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
+   "automated_read": "yes"
+  },
+  {
    "source": "Goodwear website",
    "publisher": "Goodwear USA",
    "url": "https://goodwear.com/robots.txt",
@@ -4008,6 +4224,14 @@
    "automated_read": "yes"
   },
   {
+   "source": "International Directory of Company Histories, on Encyclopedia.com",
+   "publisher": "Gale / Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "ask"
+  },
+  {
    "source": "Interstate Batteries website",
    "publisher": "Interstate Batteries",
    "url": "https://www.interstatebatteries.com/robots.txt",
@@ -4232,11 +4456,27 @@
    "automated_read": "ask"
   },
   {
+   "source": "Lochinvar: its own pages and parts and service sheets (lochinvar.com)",
+   "publisher": "Lochinvar, LLC (an A. O. Smith company)",
+   "url": "https://www.lochinvar.com/",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "yes"
+  },
+  {
    "source": "Los Angeles Apparel website",
    "publisher": "Los Angeles Apparel",
    "url": "https://losangelesapparel.net/robots.txt",
    "checked": "2026-11-28",
    "due": "2027-11-28",
+   "automated_read": "yes"
+  },
+  {
+   "source": "Lotus Cars: lotuscars.com model pages",
+   "publisher": "Lotus Cars",
+   "url": "https://www.lotuscars.com/en-US",
+   "checked": "2026-11-29",
+   "due": "2027-11-29",
    "automated_read": "yes"
   },
   {
@@ -4485,6 +4725,14 @@
    "url": "https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards/free-access",
    "checked": "2026-11-21",
    "due": "2027-11-21",
+   "automated_read": "yes"
+  },
+  {
+   "source": "NGK Spark Plugs (USA): Media Vault charts",
+   "publisher": "Niterra North America, Inc.",
+   "url": "https://ngksparkplugs.com/robots.txt",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
    "automated_read": "yes"
   },
   {
@@ -5056,6 +5304,14 @@
    "automated_read": "yes"
   },
   {
+   "source": "Seiko Instruments: micro battery pages and catalogue",
+   "publisher": "Seiko Instruments Inc.",
+   "url": "https://www.sii.co.jp/en/",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "ask"
+  },
+  {
    "source": "ServiceMag guides",
    "publisher": "ServiceMag",
    "url": "https://www.servicemag.org/",
@@ -5534,6 +5790,14 @@
    "checked": "2026-11-14",
    "due": "2027-11-14",
    "automated_read": "public-domain"
+  },
+  {
+   "source": "US public laws (GovInfo)",
+   "publisher": "US Government Publishing Office",
+   "url": "https://www.govinfo.gov/about/policies",
+   "checked": "2026-11-30",
+   "due": "2027-11-30",
+   "automated_read": "yes"
   },
   {
    "source": "USDA FSIS Meat, Poultry and Egg Product Inspection Directory",
@@ -13323,13 +13587,13 @@
  "pages": [
   {
    "path": "/tire-dot-code-lookup/",
-   "changed": "2026-11-24",
-   "next": "2026-12-01",
+   "changed": "2026-11-30",
+   "next": "2026-12-07",
    "tasks": [
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     },
     {
      "id": "federal-rule-texts",
@@ -13536,12 +13800,12 @@
   {
    "path": "/aldi/",
    "changed": "2026-11-09",
-   "next": "2026-12-01",
+   "next": "2026-12-07",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": 47,
@@ -13552,12 +13816,12 @@
   {
    "path": "/members-mark/",
    "changed": "2026-11-09",
-   "next": "2026-12-01",
+   "next": "2026-12-07",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     },
     {
      "id": "walmart-10k-sams-club",
@@ -13573,12 +13837,12 @@
   {
    "path": "/trader-joes/",
    "changed": "2026-11-11",
-   "next": "2026-12-01",
+   "next": "2026-12-07",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": 402,
@@ -13653,12 +13917,12 @@
   {
    "path": "/kirkland-signature/medicine/",
    "changed": "2026-11-07",
-   "next": "2026-12-01",
+   "next": "2026-12-07",
    "tasks": [
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": 40,
@@ -13830,18 +14094,18 @@
   },
   {
    "path": "/kirkland-vs-name-brands/",
-   "changed": "2026-11-24",
-   "next": "2026-12-01",
+   "changed": "2026-11-30",
+   "next": "2026-12-07",
    "tasks": [
     {
      "id": "kirkland-vs-prices",
      "what": "Kirkland vs name brands: Bounty, Kleenex, Tide and Dawn shelf prices at ZIP 98101",
-     "due": "2026-12-24"
+     "due": "2026-12-30"
     },
     {
      "id": "name-brand-labels",
      "what": "Name-brand labels compared with Kirkland",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": 0,
@@ -13963,7 +14227,7 @@
   {
    "path": "/makers/perrigo/",
    "changed": "2026-11-12",
-   "next": "2026-12-01",
+   "next": "2026-12-03",
    "tasks": [
     {
      "id": "maker-pages",
@@ -13973,7 +14237,7 @@
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": 39,
@@ -13984,7 +14248,7 @@
   {
    "path": "/makers/lnk-international/",
    "changed": "2026-11-12",
-   "next": "2026-12-01",
+   "next": "2026-12-03",
    "tasks": [
     {
      "id": "maker-pages",
@@ -13994,7 +14258,7 @@
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": 13,
@@ -14068,7 +14332,7 @@
   },
   {
    "path": "/how-we-know/",
-   "changed": "2026-11-29",
+   "changed": "2026-11-30",
    "next": "2026-12-08",
    "tasks": [],
    "claims": null,
@@ -14076,7 +14340,7 @@
   },
   {
    "path": "/sources/",
-   "changed": "2026-11-29",
+   "changed": "2026-11-30",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14084,7 +14348,7 @@
   },
   {
    "path": "/corrections/",
-   "changed": "2026-11-23",
+   "changed": "2026-11-30",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14092,7 +14356,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-11-29",
+   "changed": "2026-11-30",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14217,8 +14481,8 @@
   },
   {
    "path": "/home/",
-   "changed": "2026-11-29",
-   "next": "2026-12-01",
+   "changed": "2026-11-30",
+   "next": "2026-12-03",
    "tasks": [
     {
      "id": "maker-pages",
@@ -14228,7 +14492,7 @@
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": null,
@@ -14236,7 +14500,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-11-29",
+   "changed": "2026-11-30",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -14387,12 +14651,12 @@
   {
    "path": "/great-value/",
    "changed": "2026-11-09",
-   "next": "2026-12-01",
+   "next": "2026-12-07",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": 49,
@@ -15254,23 +15518,23 @@
   },
   {
    "path": "/who-makes-tire-brands/",
-   "changed": "2026-11-24",
-   "next": "2026-12-01",
+   "changed": "2026-11-30",
+   "next": "2026-12-07",
    "tasks": [
     {
      "id": "nhtsa-tire-recalls",
      "what": "NHTSA tire recalls and their Part 573 reports",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     },
     {
      "id": "tire-brands-owners",
      "what": "Tire brand trademark owners (USPTO)",
-     "due": "2027-02-22"
+     "due": "2027-02-28"
     },
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-01"
+     "due": "2026-12-07"
     }
    ],
    "claims": 0,
@@ -15382,7 +15646,7 @@
   },
   {
    "path": "/lr41-battery-equivalent/",
-   "changed": "2026-11-26",
+   "changed": "2026-11-30",
    "next": "2026-12-19",
    "tasks": [
     {
@@ -15411,7 +15675,7 @@
   },
   {
    "path": "/lr1130-battery-equivalent/",
-   "changed": "2026-11-26",
+   "changed": "2026-11-30",
    "next": "2026-12-19",
    "tasks": [
     {
@@ -15440,7 +15704,7 @@
   },
   {
    "path": "/lr44-battery-equivalent/",
-   "changed": "2026-11-26",
+   "changed": "2026-11-30",
    "next": "2026-12-19",
    "tasks": [
     {
@@ -15462,6 +15726,64 @@
      "id": "lr44-sheets",
      "what": "Energizer A76, 357/303, 357, 2L76 and A544 data sheets, Panasonic LR44 page, GP A76F manual",
      "due": "2027-02-24"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
+  },
+  {
+   "path": "/cr2032-battery-equivalent/",
+   "changed": "2026-11-30",
+   "next": "2026-12-19",
+   "tasks": [
+    {
+     "id": "button-batteries-charts",
+     "what": "The makers' button cell cross reference charts (Renata, Maxell, Murata, Duracell, Ansmann)",
+     "due": "2027-02-24"
+    },
+    {
+     "id": "button-batteries-ul4200a-rule",
+     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
+     "due": "2026-12-19"
+    },
+    {
+     "id": "cr2032-cpsc-recalls",
+     "what": "CPSC recalls naming CR2032, DL2032, ECR2032, BR2032 or KCR2032 cells",
+     "due": "2027-02-28"
+    },
+    {
+     "id": "cr2032-sheets",
+     "what": "Duracell, Energizer, Murata/Maxell and Panasonic CR2032 sheets, Panasonic BR2032, Maxell ML page, EEMB LIR2032 spec, Apple's AirTag battery page",
+     "due": "2027-02-28"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
+  },
+  {
+   "path": "/sr626sw-battery-equivalent/",
+   "changed": "2026-11-30",
+   "next": "2026-12-19",
+   "tasks": [
+    {
+     "id": "button-batteries-charts",
+     "what": "The makers' button cell cross reference charts (Renata, Maxell, Murata, Duracell, Ansmann)",
+     "due": "2027-02-24"
+    },
+    {
+     "id": "button-batteries-ul4200a-rule",
+     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
+     "due": "2026-12-19"
+    },
+    {
+     "id": "sr626sw-cpsc-recalls",
+     "what": "CPSC recalls naming SR626SW, SR626W, SR626, LR626, AG4, SR66, LR66, 377, 376 or 377A cells",
+     "due": "2027-02-28"
+    },
+    {
+     "id": "sr626sw-sheets",
+     "what": "Energizer 377 and 377/376 sheets, Maxell Europe's silver oxide table, Seiko Instruments' silver oxide page and micro battery catalogue",
+     "due": "2027-02-28"
     }
    ],
    "claims": 0,
@@ -15595,9 +15917,100 @@
    ],
    "claims": 0,
    "stamps": {}
+  },
+  {
+   "path": "/who-makes-lotus/",
+   "changed": "2026-11-29",
+   "next": "2026-12-29",
+   "tasks": [
+    {
+     "id": "lotus-origin-reads",
+     "what": "Who makes Lotus: NHTSA report, Lotus Technology's SEC filings, Lotus Cars Ltd's accounts and the UK register",
+     "due": "2026-12-29"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
+  },
+  {
+   "path": "/goodman-serial-number-lookup/",
+   "changed": "2026-11-30",
+   "next": "2026-12-29",
+   "tasks": [
+    {
+     "id": "goodman-reads",
+     "what": "Goodman, Amana and Daikin: CPSC recalls, ENERGY STAR furnace and heat pump lists, Goodman's plant and warranty pages",
+     "due": "2026-12-29"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
+  },
+  {
+   "path": "/ao-smith-water-heater-age/",
+   "changed": "2026-11-30",
+   "next": "2027-05-21",
+   "tasks": [
+    {
+     "id": "ao-smith-sheets",
+     "what": "Lochinvar's serial number sheet and history page, A. O. Smith's brands page, warranty checks, QR code FAQ and latest 10-K, Energy Trust's water heater serial guide, and CPSC recalls naming A. O. Smith family brands",
+     "due": "2027-05-31"
+    },
+    {
+     "id": "water-heater-rules",
+     "what": "Serial-date rules for water heaters (Bradford White's own pages, CPSC recall notices), DOE's water heater rules, and CPSC's water heater recall list",
+     "due": "2027-05-21"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
+  },
+  {
+   "path": "/spark-plug-cross-reference/",
+   "changed": "2026-11-30",
+   "next": "2027-05-30",
+   "tasks": [
+    {
+     "id": "spark-plug-charts",
+     "what": "NGK's 2019 spark plug cross references and stock list, DENSO Europe's spark and glow plug catalogue, Bosch's spark plug catalogue, and DENSO's spark plug part numbering page",
+     "due": "2027-05-30"
+    }
+   ],
+   "claims": 0,
+   "stamps": {}
   }
  ],
  "done": [
+  {
+   "on": "2026-11-30",
+   "task": "name-brand-labels",
+   "what": "Weekly read of the name-brand labels the Kirkland comparison uses",
+   "result": "Label files refreshed"
+  },
+  {
+   "on": "2026-11-30",
+   "task": "kirkland-medicine-labels",
+   "what": "Weekly read of Kirkland medicine labels and FDA approval holders",
+   "result": "50 Costco labels; 0 to review"
+  },
+  {
+   "on": "2026-11-30",
+   "task": "openfda-leads",
+   "what": "Weekly search of FDA recall records for store brands",
+   "result": "0 new recalls found; 18 waiting for review"
+  },
+  {
+   "on": "2026-11-30",
+   "task": "nhtsa-tire-recalls",
+   "what": "Weekly read of NHTSA tire recalls and their Part 573 reports",
+   "result": "203 tire recalls; 115 print a plant code; 0 new reports read"
+  },
+  {
+   "on": "2026-11-30",
+   "task": "nhtsa-tire-plants",
+   "what": "Weekly pull of NHTSA tire plant codes",
+   "result": "1,249 codes; 2 changed"
+  },
   {
    "on": "2026-11-28",
    "task": "wam-wayback-saves",

@@ -1,8 +1,8 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-29",
- "count": 430,
- "primary": 350,
+ "generated": "2026-11-30",
+ "count": 444,
+ "primary": 362,
  "by_hand": 67,
  "sources": [
   {
@@ -347,9 +347,9 @@
      "what": "NHTSA tire plant codes",
      "how": "script",
      "every_days": 7,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
-     "result": "1,249 entries; no changes since the previous pull",
+     "last": "2026-11-30",
+     "due": "2026-12-07",
+     "result": "1,249 entries; 2 changes since the previous pull",
      "edition": null,
      "file_url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
      "hand_note": null
@@ -629,7 +629,7 @@
      "how": "hand",
      "every_days": 90,
      "last": null,
-     "due": "2027-02-22",
+     "due": "2027-02-28",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -908,6 +908,39 @@
      "edition": null,
      "file_url": null,
      "hand_note": "CPSC's recall database is searched again for Milwaukee and DeWalt each month, and any new recall added with the country it names."
+    },
+    {
+     "what": "Goodman, Amana and Daikin: CPSC recalls, ENERGY STAR furnace and heat pump lists, Goodman's plant and warranty pages",
+     "how": "hand",
+     "every_days": 30,
+     "last": null,
+     "due": "2026-12-29",
+     "result": null,
+     "edition": null,
+     "file_url": null,
+     "hand_note": "CPSC's recall list, ENERGY STAR's furnace and heat pump lists, and Goodman's own pages. Any new recall, and does anything say how long the Amana licence now runs?"
+    },
+    {
+     "what": "CPSC recalls naming CR2032, DL2032, ECR2032, BR2032 or KCR2032 cells",
+     "how": "hand",
+     "every_days": 30,
+     "last": "2026-11-30",
+     "due": "2027-02-28",
+     "result": "15 recalls name a CR2032 (8 Jan 2025 to 2 Jul 2026): 4 battery packs (about 505,700 units, EEMB's covering other sizes too) and 11 products (about 296,405 units).",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "CPSC's recall database is searched again for CR2032, DL2032, ECR2032, BR2032 and KCR2032 every month."
+    },
+    {
+     "what": "CPSC recalls naming SR626SW, SR626W, SR626, LR626, AG4, SR66, LR66, 377, 376 or 377A cells",
+     "how": "hand",
+     "every_days": 30,
+     "last": "2026-11-30",
+     "due": "2027-02-28",
+     "result": "No recall names the cell; the one hit (24161) is a boiler model called AG4.",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "CPSC's recall database is searched again for SR626SW, 377, 376, AG4 and the cell's other names every month."
     }
    ]
   },
@@ -1480,8 +1513,8 @@
      "what": "Kirkland medicine labels and FDA approval holders",
      "how": "script",
      "every_days": 7,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
+     "last": "2026-11-30",
+     "due": "2026-12-07",
      "result": "50 Costco labels; 0 to review",
      "edition": null,
      "file_url": null,
@@ -1491,8 +1524,8 @@
      "what": "Name-brand labels compared with Kirkland",
      "how": "script",
      "every_days": 7,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
+     "last": "2026-11-30",
+     "due": "2026-12-07",
      "result": "Label files refreshed",
      "edition": null,
      "file_url": null,
@@ -1672,7 +1705,7 @@
      "every_days": 365,
      "last": "2026-11-06",
      "due": "2027-11-06",
-     "result": "46 rule texts on file",
+     "result": "47 rule texts on file",
      "edition": null,
      "file_url": null,
      "hand_note": "Re-read each rule on the eCFR, check our short quote still stands, and log any change on the corrections page."
@@ -1742,6 +1775,28 @@
      "edition": null,
      "file_url": null,
      "hand_note": "The makers' data sheets are read again for changed figures."
+    },
+    {
+     "what": "Duracell, Energizer, Murata/Maxell and Panasonic CR2032 sheets, Panasonic BR2032, Maxell ML page, EEMB LIR2032 spec, Apple's AirTag battery page",
+     "how": "hand",
+     "every_days": 90,
+     "last": "2026-11-30",
+     "due": "2027-02-28",
+     "result": "Duracell 265 mAh and Energizer 235 mAh (15K ohm to 2.0 V, both read from Wayback copies), Murata 220 mAh (2022 copy), Panasonic 225 mAh at 0.2 mA, BR2032 200 mAh, ML2032 65 mAh, LIR2032 3.7 V/45 mAh. Apple page dated 14 Oct 2026.",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The makers' data sheets and Apple's AirTag page are read again for changed figures."
+    },
+    {
+     "what": "Energizer 377 and 377/376 sheets, Maxell Europe's silver oxide table, Seiko Instruments' silver oxide page and micro battery catalogue",
+     "how": "hand",
+     "every_days": 90,
+     "last": "2026-11-30",
+     "due": "2027-02-28",
+     "result": "Energizer 377 24 mAh (47K ohm) and 377/376 27 mAh (45K ohm); Maxell SR626SW 30 and 27 mAh at 30 µA, SR626W 28 at 50 µA; Seiko Instruments SR626SW 24/26/30 mAh at 30/40/40 µA, SR626W 28 at 50 µA (catalogue rev. 5, 2023). Renata and Murata 377 sheets not found online or in Wayback.",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The makers' SR626SW and 377 sheets are read again every three months."
     }
    ]
   },
@@ -2133,6 +2188,39 @@
    ]
   },
   {
+   "id": "maker-lochinvar",
+   "name": "Lochinvar: its own pages and parts and service sheets (lochinvar.com)",
+   "short": "Lochinvar",
+   "publisher": "Lochinvar, LLC (an A. O. Smith company)",
+   "url": "https://www.lochinvar.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "How Lochinvar says its serial numbers carry the build date and how its warranty outline counts from it, and its own history.",
+   "cannot_prove": "When one particular heater was installed, or how long it will last.",
+   "terms": {
+    "url": "https://www.lochinvar.com/",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": [
+    {
+     "what": "Lochinvar's serial number sheet and history page, A. O. Smith's brands page, warranty checks, QR code FAQ and latest 10-K, Energy Trust's water heater serial guide, and CPSC recalls naming A. O. Smith family brands",
+     "how": "hand",
+     "every_days": 182,
+     "last": "2026-11-30",
+     "due": "2027-05-31",
+     "result": "3 rule texts on file",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "Lochinvar's sheet, A. O. Smith's pages and the family's recalls are re-read twice a year."
+    }
+   ]
+  },
+  {
    "id": "louis-vuitton-com",
    "name": "Louis Vuitton client-service FAQ",
    "short": "Louis Vuitton FAQ",
@@ -2245,6 +2333,45 @@
      "edition": null,
      "file_url": null,
      "hand_note": "The fire codes, federal cylinder rules and makers' pages behind these pages are re-read every three months."
+    }
+   ]
+  },
+  {
+   "id": "ngk-spark-plugs",
+   "name": "NGK Spark Plugs (USA): Media Vault charts",
+   "short": "NGK",
+   "publisher": "Niterra North America, Inc.",
+   "url": "https://ngksparkplugs.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which NGK plug NGK lists in place of another maker's number, and which part each NGK stock number stands for.",
+   "cannot_prove": "That another maker's plug is the same as NGK's, or that a cross suits an engine: NGK calls its charts a guide only.",
+   "terms": {
+    "url": "https://ngksparkplugs.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Spark plug cross reference",
+     "url": "/spark-plug-cross-reference/",
+     "note": "the makers' own cross reference charts"
+    }
+   ],
+   "pulls": [
+    {
+     "what": "NGK's 2019 spark plug cross references and stock list, DENSO Europe's spark and glow plug catalogue, Bosch's spark plug catalogue, and DENSO's spark plug part numbering page",
+     "how": "hand",
+     "every_days": 182,
+     "last": "2026-11-30",
+     "due": "2027-05-30",
+     "result": "4 rule texts on file",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The makers' charts are checked for newer editions twice a year; a new one replaces every match after the reader's checks pass."
     }
    ]
   },
@@ -2492,9 +2619,9 @@
      "what": "NHTSA tire recalls and their Part 573 reports",
      "how": "script",
      "every_days": 7,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
-     "result": "203 entries; first pull",
+     "last": "2026-11-30",
+     "due": "2026-12-07",
+     "result": "203 entries; no changes since the previous pull",
      "edition": null,
      "file_url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
      "hand_note": null
@@ -2950,6 +3077,17 @@
      "edition": null,
      "file_url": null,
      "hand_note": "Each spring, after Walmart files its annual report, a person re-reads the segment description and updates the club count and sales figures."
+    },
+    {
+     "what": "Who makes Lotus: NHTSA report, Lotus Technology's SEC filings, Lotus Cars Ltd's accounts and the UK register",
+     "how": "hand",
+     "every_days": 30,
+     "last": null,
+     "due": "2026-12-29",
+     "result": null,
+     "edition": null,
+     "file_url": null,
+     "hand_note": "NHTSA's report, Lotus Technology's SEC filings, Lotus Cars' accounts and the UK register. Has a new holder table been filed since the August 2026 purchase?"
     }
    ]
   },
@@ -3518,8 +3656,8 @@
      "what": "FDA recall records that mention store brands",
      "how": "script",
      "every_days": 7,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
+     "last": "2026-11-30",
+     "due": "2026-12-07",
      "result": "18 recalls waiting for review",
      "edition": null,
      "file_url": null,
@@ -3695,6 +3833,27 @@
    "pulls": []
   },
   {
+   "id": "maker-aosmith",
+   "name": "A. O. Smith and its brand sites (aosmith.com, hotwater.com, statewaterheaters.com, americanwaterheater.com, reliancewaterheaters.com)",
+   "short": "A. O. Smith",
+   "publisher": "A. O. Smith Corporation",
+   "url": "https://www.aosmith.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands A. O. Smith lists as its own, and what its warranty checks and plate QR codes offer, in its own words.",
+   "cannot_prove": "How A. O. Smith's serial numbers carry the date: none of these pages explains it.",
+   "terms": {
+    "url": "https://www.aosmith.com/",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
    "id": "aaa",
    "name": "AAA automotive articles",
    "short": "AAA",
@@ -3800,6 +3959,27 @@
      "note": "ACDelco's date code rule"
     }
    ],
+   "pulls": []
+  },
+  {
+   "id": "achr-news",
+   "name": "ACHR News (Air Conditioning, Heating & Refrigeration News)",
+   "short": "ACHR News",
+   "publisher": "BNP Media",
+   "url": "https://www.achrnews.com/",
+   "kind": "Press",
+   "primary": false,
+   "proves": "What the HVAC trade press reported a company announced, on the date it was published.",
+   "cannot_prove": "Whether a plan it reports was carried out.",
+   "terms": {
+    "url": "https://www.achrnews.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [],
    "pulls": []
   },
   {
@@ -4145,6 +4325,27 @@
     "automated": true,
     "checked": "2026-11-26",
     "due": "2027-11-26"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "apple-support",
+   "name": "Apple Support articles",
+   "short": "Apple Support",
+   "publisher": "Apple Inc.",
+   "url": "https://support.apple.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "What Apple tells owners about its own products, as of the article's published date.",
+   "cannot_prove": "How other makers' parts behave in Apple products beyond what Apple names.",
+   "terms": {
+    "url": "https://www.apple.com/legal/internet-services/terms/site.html",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
    },
    "credit": null,
    "used_for": [],
@@ -4651,6 +4852,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "bosch-aftermarket",
+   "name": "Bosch Automotive Aftermarket: spark plug catalogue",
+   "short": "Bosch",
+   "publisher": "Robert Bosch GmbH",
+   "url": "https://www.boschaftermarket.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which Bosch plug Bosch lists in place of another maker's number (in its European numbering).",
+   "cannot_prove": "Bosch's US numbering, or that two plugs are the same: Bosch calls its crosses merely indicative.",
+   "terms": {
+    "url": "https://www.boschaftermarket.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Spark plug cross reference",
+     "url": "/spark-plug-cross-reference/",
+     "note": "the makers' own cross reference charts"
+    }
+   ],
    "pulls": []
   },
   {
@@ -5616,6 +5844,60 @@
    "pulls": []
   },
   {
+   "id": "denso-auto-parts",
+   "name": "DENSO Auto Parts (US): spark plug pages",
+   "short": "DENSO",
+   "publisher": "DENSO Products and Services Americas, Inc.",
+   "url": "https://www.densoautoparts.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "How DENSO reads its own plug numbers, and its heat range table against NGK, Champion and Bosch.",
+   "cannot_prove": "That plugs on the same rung of the table are interchangeable.",
+   "terms": {
+    "url": "https://www.densoautoparts.com/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Spark plug cross reference",
+     "url": "/spark-plug-cross-reference/",
+     "note": "the makers' own cross reference charts"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "denso-europe",
+   "name": "DENSO Europe: spark and glow plug catalogue",
+   "short": "DENSO Europe",
+   "publisher": "DENSO Europe B.V.",
+   "url": "https://www.denso-am.eu/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which DENSO plug DENSO Europe lists in place of another maker's number.",
+   "cannot_prove": "US availability, or that two plugs are the same.",
+   "terms": {
+    "url": "https://assets.denso-am.eu/robots.txt",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Spark plug cross reference",
+     "url": "/spark-plug-cross-reference/",
+     "note": "the makers' own cross reference charts"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "doe-ccd",
    "name": "DOE Compliance Certification Database",
    "short": "DOE certification database",
@@ -6066,6 +6348,27 @@
      "note": "Where Duracell says its US AA and AAA cells are assembled"
     }
    ],
+   "pulls": []
+  },
+  {
+   "id": "maker-eemb",
+   "name": "EEMB: battery specifications",
+   "short": "EEMB",
+   "publisher": "EEMB Co., Ltd.",
+   "url": "https://www.eemb.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "What EEMB states about its own cells: chemistry, voltage, capacity and charging limits.",
+   "cannot_prove": "How other brands' cells of the same name behave.",
+   "terms": {
+    "url": "https://www.eemb.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [],
    "pulls": []
   },
   {
@@ -7268,6 +7571,27 @@
    "pulls": []
   },
   {
+   "id": "goodman-web",
+   "name": "Goodman and Daikin Comfort Technologies: goodmanmfg.com and daikincomfort.com",
+   "short": "Goodman / Daikin Comfort",
+   "publisher": "Daikin Comfort Technologies North America, Inc.",
+   "url": "https://www.goodmanmfg.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "What Goodman and Daikin Comfort Technologies say about their own plants, history and warranty tools.",
+   "cannot_prove": "Which plant built a particular unit, or what its warranty covers: only its serial number and the warranty lookup say that.",
+   "terms": {
+    "url": "https://www.goodmanmfg.com/terms-of-use",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
    "id": "maker-goodwear",
    "name": "Goodwear website",
    "short": "Goodwear",
@@ -8185,6 +8509,27 @@
    "pulls": []
   },
   {
+   "id": "idch-encyclopedia",
+   "name": "International Directory of Company Histories, on Encyclopedia.com",
+   "short": "Int'l Directory of Company Histories",
+   "publisher": "Gale / Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/",
+   "kind": "Press",
+   "primary": false,
+   "proves": "A published company history: what a reference editor found in filings and press when the entry was written.",
+   "cannot_prove": "Anything after the entry was written, or details it doesn't cite.",
+   "terms": {
+    "url": "https://www.encyclopedia.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
    "id": "it-still-runs",
    "name": "It Still Runs how-to articles",
    "short": "It Still Runs",
@@ -8871,6 +9216,27 @@
      "note": "What the maker says about where it makes its clothes"
     }
    ],
+   "pulls": []
+  },
+  {
+   "id": "lotus-cars-web",
+   "name": "Lotus Cars: lotuscars.com model pages",
+   "short": "Lotus Cars",
+   "publisher": "Lotus Cars",
+   "url": "https://www.lotuscars.com/en-US",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "What Lotus itself says about its cars: the engines, gearboxes and versions it sells.",
+   "cannot_prove": "Where one car was built: that is in its VIN.",
+   "terms": {
+    "url": "https://www.lotuscars.com/en-US",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-29",
+    "due": "2027-11-29"
+   },
+   "credit": null,
+   "used_for": [],
    "pulls": []
   },
   {
@@ -11127,6 +11493,27 @@
    "pulls": []
   },
   {
+   "id": "maker-sii",
+   "name": "Seiko Instruments: micro battery pages and catalogue",
+   "short": "Seiko Instruments",
+   "publisher": "Seiko Instruments Inc.",
+   "url": "https://www.sii.co.jp/en/me/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "What Seiko Instruments states about its own SEIZAIKEN cells: type, drain class, size, weight and standard capacity.",
+   "cannot_prove": "How other brands' cells of the same size perform, or how long a cell lasts in a given watch.",
+   "terms": {
+    "url": "https://www.sii.co.jp/en/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
    "id": "servicemag",
    "name": "ServiceMag guides",
    "short": "ServiceMag",
@@ -12482,6 +12869,27 @@
     "automated": true,
     "checked": "2026-11-14",
     "due": "2027-11-14"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "govinfo-plaw",
+   "name": "US public laws (GovInfo)",
+   "short": "GovInfo",
+   "publisher": "US Government Publishing Office",
+   "url": "https://www.govinfo.gov/",
+   "kind": "Regulator",
+   "primary": true,
+   "proves": "The text of a US law as enacted.",
+   "cannot_prove": "How an agency has applied it since, or whether a product complies.",
+   "terms": {
+    "url": "https://www.govinfo.gov/about/policies",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
    },
    "credit": null,
    "used_for": [],

@@ -582,6 +582,12 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2026,Toyota,Lexus,TX 500h,MPV,50,40,J,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
 2026,Toyota,Lexus,TX 550h+,MPV,30,60,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
 2026,Toyota,Lexus,UX 300h,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2020,Lotus Cars Ltd.,Lotus,Evora,PC,0,,,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
+2024,Lotus Cars Ltd.,Lotus,Emira,PC,10,35,UK,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
+2025,Lotus Cars Ltd.,Lotus,Emira,PC,5,35,UK,25,G,UK,G,G,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2025,Lotus Cars Ltd.,Lotus,Emira V6,PC,10,35,UK,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
+2026,Lotus Cars Ltd.,Lotus,Emira,PC,5,35,UK,25,G,UK,G,G,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,Lotus Cars Ltd.,Lotus,Emira V6,PC,10,35,UK,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
 2018,Mazda Motor Corporation,Mazda,CX-3,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Mazda Motor Corporation,Mazda,CX-5,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Mazda Motor Corporation,Mazda,CX-9,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf

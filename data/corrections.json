@@ -1,13 +1,31 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "started": "2026-11-02",
  "count": {
-  "correction": 26,
+  "correction": 27,
   "update": 26,
   "clarification": 11
  },
  "items": [
+  {
+   "id": "c-2026-11-30-goodman-janitrol-1982",
+   "on": "2026-11-30",
+   "kind": "correction",
+   "page": "/goodman-serial-number-lookup/",
+   "what": "Which Janitrol units use the Goodman date code",
+   "was": "The page said older Janitrol furnaces use the Goodman serial code, and described Janitrol only as a Goodman furnace name.",
+   "now": "Only Janitrol units Goodman built do. Goodman bought the Janitrol name in 1982 from another maker in Ohio, so a Janitrol built before then wasn't Goodman's and doesn't use this code. The page's decoder note, brand card and timeline say so, and so does the HVAC serial number lookup.",
+   "why": "Found while reading a published company history (International Directory of Company Histories) for the page's update. The page had it wrong since it went live on 29 November.",
+   "flagged_by": "Our own re-check",
+   "event": "we-were-wrong",
+   "evidence": [
+    {
+     "title": "International Directory of Company Histories: Goodman Holding Company (on Encyclopedia.com)",
+     "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/goodman-holding-company"
+    }
+   ]
+  },
   {
    "id": "c-2026-11-23-tire-brands-cooper-texarkana",
    "on": "2026-11-23",

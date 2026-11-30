@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18040,
+ "records": 18186,
  "datasets": [
   {
    "id": "claims",
@@ -637,7 +637,7 @@
     "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-574/section-574.5"
    ],
    "records": 1249,
-   "updated": "2026-11-24",
+   "updated": "2026-11-30",
    "fields": [
     {
      "name": "code",
@@ -725,13 +725,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-plants.json",
-     "bytes": 153427,
-     "sha256": "2a3b3038834bf276c48de70120063bb75062a84b69efac6466c5c07ace2a141a"
+     "bytes": 153452,
+     "sha256": "01e1833615b0171f12678ad9fdcad49ba8cea6359d83a63e8c3cc15baaa1ab13"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-plants.csv",
-     "bytes": 91826,
-     "sha256": "5798d756ae4b5d1f1cc5d58efcd0b5a78a321b8aa27bcf78f3ffea91b44aa0c9"
+     "bytes": 91851,
+     "sha256": "bba72f46eb768ee29417c669964e7eca0fcd2a247fe43dada601d9257199361c"
     }
    }
   },
@@ -759,7 +759,7 @@
     "https://tsdr.uspto.gov/"
    ],
    "records": 67,
-   "updated": "2026-11-24",
+   "updated": "2026-11-30",
    "fields": [
     {
      "name": "brand",
@@ -927,8 +927,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-brands.json",
-     "bytes": 236109,
-     "sha256": "d5c45ea52f7644da066054e46c8d13703d4aab83414e60d08ee11ac75a6decbc"
+     "bytes": 236366,
+     "sha256": "d9693461be31193989696ac4b5cd2db7e823ae01620a1455aaee3039ff89ef63"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-brands.csv",
@@ -1140,13 +1140,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-age.json",
-     "bytes": 36822,
-     "sha256": "2a955b4fb0087ccb9f997831e43d6f5352f5d928df669ab30a2a7787fadf3785"
+     "bytes": 37174,
+     "sha256": "4c9b25608a3b625f75d830b249e0ab559af3541cb332d5c897d5fa77a137c1c6"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-age.csv",
-     "bytes": 21172,
-     "sha256": "e52bd75ef2db6cfb8e74bfd35bfaeac8255589a89746a061eca59b25f7c1165a"
+     "bytes": 21530,
+     "sha256": "b8dfb8253cb4dc07ef419a6505d6d65856de7c648df9505c410ac50f7c79f4ac"
     }
    }
   },
@@ -1219,8 +1219,8 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2858-2015%22"
    ],
-   "records": 3041,
-   "updated": "2026-11-29",
+   "records": 3158,
+   "updated": "2026-11-30",
    "fields": [
     {
      "name": "id",
@@ -1358,13 +1358,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2527453,
-     "sha256": "9683b59e7286246ea6fa125dd7b1dc76674b94d9de90ecc377f585f84bc970a8"
+     "bytes": 2659647,
+     "sha256": "25ef7fcbcbe7bbbeeeb081263eeb33f930d825ae8c0fb228ad43272a9409d6a1"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2122787,
-     "sha256": "a7c020ea3cebbfa8ca6c9b1f9ba4f81adb0aca199b305dcbc920a0a98da06cf5"
+     "bytes": 2239852,
+     "sha256": "cab374fb083033b787905b38eb70029da5df05e096199ed59def9f0a9de5d4f9"
     }
    }
   },
@@ -1436,8 +1436,8 @@
     "https://freenotecloth.com/",
     "https://fsc.org/"
    ],
-   "records": 430,
-   "updated": "2026-11-29",
+   "records": 444,
+   "updated": "2026-11-30",
    "fields": [
     {
      "name": "id",
@@ -1585,13 +1585,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 478703,
-     "sha256": "b488768fd012cf74c6dd16f0c604d8cfbdb5bd83da7958abd422a8fe1e48a777"
+     "bytes": 494285,
+     "sha256": "03777784178d0e6558e480748b67cc82a0f50891fb9470423d332024216ed397"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
-     "bytes": 194727,
-     "sha256": "265ab6cfde85b61e67fa84658a03a9da11c610ac7cdace6432897fdff09fac29"
+     "bytes": 201090,
+     "sha256": "ed8256529c8b7aa123b8cc2de78527ff92623c40d34447c10ec76ce99673538f"
     }
    }
   },
@@ -1611,8 +1611,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 63,
-   "updated": "2026-11-23",
+   "records": 64,
+   "updated": "2026-11-30",
    "fields": [
     {
      "name": "id",
@@ -1667,6 +1667,18 @@
    ],
    "preview": [
     {
+     "id": "c-2026-11-30-goodman-janitrol-1982",
+     "on": "2026-11-30",
+     "kind": "correction",
+     "page": "/goodman-serial-number-lookup/",
+     "what": "Which Janitrol units use the Goodman date code",
+     "was": "The page said older Janitrol furnaces use the Goodman serial code, and described Janitrol only as a Goodman furnace name.",
+     "now": "Only Janitrol units Goodman built do. Goodman bought the Janitrol name in 1982 from another maker in Ohio, so a Janitrol built before then wasn't Goodman's and doesn't use this code. The page's decoder note, brand card and timeline say so, and so does the HVAC serial number lookup.",
+     "why": "Found while reading a published company history (International Directory of Company Histories) for the page's update. The page had it wrong since it went live on 29 November.",
+     "flagged_by": "Our own re-check",
+     "evidence": "https://www.encyclopedia.com/books/politics-and-business-magazines/goodman-holding-company"
+    },
+    {
      "id": "c-2026-11-23-tire-brands-cooper-texarkana",
      "on": "2026-11-23",
      "kind": "correction",
@@ -1713,30 +1725,18 @@
      "why": "We re-read both listings at ZIP 98101 the day after the Pillow Top offer ended, as the page's schedule says, and hashed the tag PDF to see if it had changed.",
      "flagged_by": "Our own re-check",
      "evidence": ""
-    },
-    {
-     "id": "c-2026-11-16-kirkland-aa-duracell-offer",
-     "on": "2026-11-16",
-     "kind": "update",
-     "page": "/kirkland-signature/batteries/",
-     "what": "Kirkland AA back to $16.99; Duracell Coppertop now on offer",
-     "was": "Kirkland's 48-pack of AA was $14.99 with $2 off until November 15, 2026, and Duracell's 40-pack was $20.99.",
-     "now": "Kirkland's 48-pack is $16.99, about 35 cents a battery, with no new offer. Duracell's 40-pack is $18.49 until December 20, 2026, about 46 cents a battery, so the price chart and the calculator now show Duracell's offer instead of Kirkland's.",
-     "why": "Costco's listing still prints the ended $2 OFF note, so we read the price itself, on both listings, the day after the offer ended.",
-     "flagged_by": "Our own re-check",
-     "evidence": ""
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/corrections.json",
-     "bytes": 55040,
-     "sha256": "289f68d2b18e74417d9bb563345ec0465a973084849f07aba0af60dfe75866fa"
+     "bytes": 56183,
+     "sha256": "9f977b1be3f1d0f41051e6bc4052a5db63cbca0ce9d32e0c9715caca6c8c2e96"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/corrections.csv",
-     "bytes": 40731,
-     "sha256": "059a4efc0e1ed6460578009e6492eed8bbb4f780726850f1e62dac29ad295b29"
+     "bytes": 41558,
+     "sha256": "dada2ec223cfcbac07f026ba131b7123bdb0ea41b6bc384f426047953e263d7d"
     }
    }
   },
@@ -1756,8 +1756,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 126,
-   "updated": "2026-11-29",
+   "records": 134,
+   "updated": "2026-11-30",
    "fields": [
     {
      "name": "id",
@@ -1813,9 +1813,9 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
-     "result": "1,249 entries; no changes since the previous pull"
+     "last": "2026-11-30",
+     "due": "2026-12-07",
+     "result": "1,249 entries; 2 changes since the previous pull"
     },
     {
      "id": "nhtsa-tire-recalls",
@@ -1824,9 +1824,9 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
-     "result": "203 entries; first pull"
+     "last": "2026-11-30",
+     "due": "2026-12-07",
+     "result": "203 entries; no changes since the previous pull"
     },
     {
      "id": "usda-establishments",
@@ -1846,8 +1846,8 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
+     "last": "2026-11-30",
+     "due": "2026-12-07",
      "result": "18 recalls waiting for review"
     },
     {
@@ -1857,21 +1857,21 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-11-24",
-     "due": "2026-12-01",
+     "last": "2026-11-30",
+     "due": "2026-12-07",
      "result": "50 Costco labels; 0 to review"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 500491,
-     "sha256": "f3ba8814b643b215126c8d94e011beeb8e27c87c90d18db49d4823119ec6bef3"
+     "bytes": 515706,
+     "sha256": "6b745a7cff528945d8235256057a3e916d1e04e607bad32b08d8a8c4f27bc566"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 36082,
-     "sha256": "611d42bcbee660e050377530b08e69500ec9e45aa3af6bd7be91b56c56979ee1"
+     "bytes": 38774,
+     "sha256": "d1cb093ef206b07fc4ddec25fbf7c644817332aa8ed12694fa7bd7ed21827103"
     }
    }
   },
@@ -2060,7 +2060,7 @@
    "rights": "CC BY covers our table. Product names belong to their owners.",
    "based_on": [],
    "records": 22,
-   "updated": "2026-11-24",
+   "updated": "2026-11-30",
    "fields": [
     {
      "name": "pair",
@@ -2238,7 +2238,7 @@
      "price_read_on": "2026-11-16",
      "evidence": "ev-wsbtv-ks-batteries-2016",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/batteries/#vs",
-     "read_on": "2026-11-24"
+     "read_on": "2026-11-30"
     },
     {
      "pair": "starbucks",
@@ -2269,7 +2269,7 @@
      "price_read_on": "",
      "evidence": "ev-costco-ks-decaf-house-blend",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/coffee/",
-     "read_on": "2026-11-24"
+     "read_on": "2026-11-30"
     },
     {
      "pair": "buffalo-trace",
@@ -2300,7 +2300,7 @@
      "price_read_on": "",
      "evidence": "ev-ttb-ks-bourbon-small-batch-2026 | ev-ttb-ks-bourbon-bib-2026",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/bourbon/",
-     "read_on": "2026-11-24"
+     "read_on": "2026-11-30"
     },
     {
      "pair": "kleenex",
@@ -2331,7 +2331,7 @@
      "price_read_on": "2026-11-06",
      "evidence": "ev-costco-ks-facial-tissue-pack-fsc | ev-fsc-c068161-kimberly-clark | ev-fsc-std-50-001-labelling | ev-kmb-10k-2025-brands",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/toilet-paper/",
-     "read_on": "2026-11-24"
+     "read_on": "2026-11-30"
     },
     {
      "pair": "ocean-spray",
@@ -2362,19 +2362,19 @@
      "price_read_on": "",
      "evidence": "ev-costco-ocean-spray-bottle",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/rumors/#cranberry",
-     "read_on": "2026-11-24"
+     "read_on": "2026-11-30"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.json",
      "bytes": 21461,
-     "sha256": "a2c0c04b19c8eb79d3a7c6a1da1653daa622143519ca294e9579b0a58ba08079"
+     "sha256": "18fa281e94633b14db2eb2f3cd4950c60ccd7491456808b2437b491bf5a61069"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.csv",
      "bytes": 7931,
-     "sha256": "884d616f211df9a5d1347ecdd26f3cb0d32cc8f64e9f1b97a53f04914fa3deb7"
+     "sha256": "a77c2c077adf5bce2defd6731f5232d2c37ad95b7b6384fd1c9b6656375fce9d"
     }
    }
   },
@@ -2524,8 +2524,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.json",
-     "bytes": 90987,
-     "sha256": "9a95af78353bdc1e35f5b6f018690d0c229dbc85167617a1c1da0150783705ac"
+     "bytes": 91411,
+     "sha256": "60d376a85e4498354a6abac966379acc6d4627360e8d960acb3ce5c9fdba83fe"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.csv",
@@ -2748,7 +2748,7 @@
    "based_on": [
     "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
    ],
-   "records": 1179,
+   "records": 1185,
    "updated": "2026-11-29",
    "fields": [
     {
@@ -2907,13 +2907,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.json",
-     "bytes": 527986,
-     "sha256": "0acc3ba24123ad96e1034a8e4d47ef317ae6990195383581e697f26173e5a69b"
+     "bytes": 530669,
+     "sha256": "32f5e2f04dce14ac36eb7afe81a13d467257932665fe66a3bc621c136486db27"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.csv",
-     "bytes": 170377,
-     "sha256": "29b771bd8869cecd8c2197641b9d71b9d008d970f99cca2ffbf58dc40f1ea9f0"
+     "bytes": 171240,
+     "sha256": "681294030d0485c58bb4d33ad2f7ab9e7c2fbe8a85a54f5b4b6144504875c152"
     }
    }
   },
