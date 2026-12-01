@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-20",
+ "generated": "2026-12-01",
  "count": 14,
  "rows": [
   {
@@ -12,12 +12,12 @@
    "about": "Dry pet food maker in Meta, Missouri; family-owned since 1970",
    "kirkland_claims": 5,
    "kirkland_products": 3,
-   "register_other_companies": 13,
+   "register_other_companies": 12,
    "fda_recalls": "",
    "fda_recall_store_names": "",
    "plants": 6,
    "page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-01",
    "next_check": "2027-05-03"
   },
   {
@@ -34,7 +34,7 @@
    "fda_recall_store_names": "",
    "plants": 2,
    "page": "https://whoactuallymakes.com/makers/duracell/",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-01",
    "next_check": "2027-05-04"
   },
   {
@@ -94,15 +94,15 @@
    "legal_names": "Kimberly-Clark Corporation",
    "website": "https://www.kimberly-clark.com/",
    "category": "Paper and baby care",
-   "about": "The Huggies maker that left Kirkland diapers in 2025 and holds the FSC label on Kirkland facial tissue",
+   "about": "The Huggies maker reported to have made Kirkland diapers until 2025; it holds the FSC label on Kirkland facial tissue",
    "kirkland_claims": 2,
    "kirkland_products": 2,
    "register_other_companies": "",
    "fda_recalls": "",
    "fda_recall_store_names": "",
-   "plants": 5,
+   "plants": 6,
    "page": "https://whoactuallymakes.com/makers/kimberly-clark/",
-   "last_checked": "2026-11-08",
+   "last_checked": "2026-12-01",
    "next_check": "2027-02-05"
   },
   {
@@ -153,7 +153,7 @@
    "fda_recall_store_names": "",
    "plants": 0,
    "page": "https://whoactuallymakes.com/makers/misa-imports/",
-   "last_checked": "2026-11-20",
+   "last_checked": "2026-12-01",
    "next_check": "2027-02-08"
   },
   {
@@ -170,7 +170,7 @@
    "fda_recall_store_names": 32,
    "plants": 1,
    "page": "https://whoactuallymakes.com/makers/perrigo/",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-01",
    "next_check": "2027-05-03"
   },
   {

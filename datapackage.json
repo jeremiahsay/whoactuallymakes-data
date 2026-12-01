@@ -2,9 +2,9 @@
  "name": "whoactuallymakes-data",
  "id": "https://doi.org/10.5281/zenodo.23920936",
  "title": "Who Actually Makes open data",
- "description": "Who makes store-brand products, from public records. 22 datasets, 18,186 records: Who makes what: store-brand answers (Kirkland Signature); Companies behind store brands (maker pages); Which store labels each company is on record for; Tire plant codes (NHTSA); Tire brands: trademark owner, recall filers and factories; Tire age guidance from tire makers, carmakers and agencies; Evidence records: every quote behind our answers; Sources: the public records we use, and their limits; Corrections log; Update schedule: when each list is checked; Costco diaper prices: every size at every read; Kirkland vs name brands: every pair and its verdict; Car battery date code rules, by brand; USDA meat, poultry and egg plants (FSIS directory); Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on; Insignia model numbers on California's appliance register; Hart, Hyper Tough, Husky and Harbor Freight battery chargers on California's appliance register; Craftsman model numbers and the companies government records name for them; Onn TV model numbers and the manufacturers California's appliance register lists for them; Trader Joe's wine, beer and spirits label approvals (TTB); Who owns which brand: ownership links between brands, companies and their controlling holders; How old are the water heaters in US homes? Ages by state and fuel, 2020.",
+ "description": "Who makes store-brand products, from public records. 22 datasets, 18,456 records: Who makes what: store-brand answers (Kirkland, Member’s Mark, Great Value, Aldi, Trader Joe’s); Companies behind store brands (maker pages); Which store labels each company is on record for; Tire plant codes (NHTSA); Tire brands: trademark owner, recall filers and factories; Tire age guidance from tire makers, carmakers and agencies; Evidence records: every quote behind our answers; Sources: the public records we use, and their limits; Corrections log; Update schedule: when each list is checked; Costco diaper prices: every size at every read; Kirkland vs name brands: every pair and its verdict; Car battery date code rules, by brand; USDA meat, poultry and egg plants (FSIS directory); Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on; Insignia model numbers on California's appliance register; Hart, Hyper Tough, Husky and Harbor Freight battery chargers on California's appliance register; Craftsman model numbers and the companies government records name for them; Onn TV model numbers and the manufacturers California's appliance register lists for them; Trader Joe's wine, beer and spirits label approvals (TTB); Who owns which brand: ownership links between brands, companies and their controlling holders; How old are the water heaters in US homes? Ages by state and fuel, 2020.",
  "homepage": "https://whoactuallymakes.com/data/",
- "version": "2026-11-30",
+ "version": "2026-12-01",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -54,13 +54,13 @@
   {
    "name": "claims",
    "path": "data/claims.csv",
-   "title": "Who makes what: store-brand answers (Kirkland Signature)",
+   "title": "Who makes what: store-brand answers (Kirkland, Member’s Mark, Great Value, Aldi, Trader Joe’s)",
    "description": "Every store-brand product we can answer from a public record, one row per company the record names: the product, the company, what the record says it did (made, bottled, imported, recalled), the stamp, the dates and lots it covers, the words to look for on the label, and links to the records.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 416628,
-   "hash": "sha256:df573197ca7f978ef5e143292fd52e2ef03a6af7f73c67422073f79f00336009",
+   "bytes": 416714,
+   "hash": "sha256:972931a61ffe7e3b0c86dfb8ccb5aee01459f934cde33ddf0de4c7daac11cbec",
    "schema": {
     "fields": [
      {
@@ -172,8 +172,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 3822,
-   "hash": "sha256:19d15a051e05ac559d2e6be0c67b92e9859baa9055e04984296a3099d40c6ab0",
+   "bytes": 3837,
+   "hash": "sha256:594e13db11e0519dd145c01ae83250a3ae61fa26365c9c75e47c903d3ea54749",
    "schema": {
     "fields": [
      {
@@ -278,8 +278,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 71197,
-   "hash": "sha256:08f3476b6692d0974ffb6f1ddb63e0cf872072335862cd33b63a35706c22a73e",
+   "bytes": 75223,
+   "hash": "sha256:eb46f41a956177f5aee7dddf971ded18b63e633336fe866640118f18b683bfe7",
    "schema": {
     "fields": [
      {
@@ -296,6 +296,11 @@
       "name": "label",
       "type": "string",
       "description": "The store brand or retailer, as we name it."
+     },
+     {
+      "name": "label_group",
+      "type": "string",
+      "description": "The label this row counts toward: the same as label, except that spellings of one label go together (Kirkland with Kirkland Signature, Costco’s store name with its Kirkland Signature label, Members Mark and Sam’s West with Member’s Mark)."
      },
      {
       "name": "link_kind",
@@ -338,6 +343,11 @@
       "type": "string",
       "format": "uri",
       "description": "Our company page."
+     },
+     {
+      "name": "live",
+      "type": "boolean",
+      "description": "false only for a register name whose products have all lapsed; the counts on /makers/ leave those out."
      }
     ]
    },
@@ -528,8 +538,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 21530,
-   "hash": "sha256:b8dfb8253cb4dc07ef419a6505d6d65856de7c648df9505c410ac50f7c79f4ac",
+   "bytes": 21750,
+   "hash": "sha256:225d54b610e7f0c99e1cb67a4305dff5ce5a775e034ae2a1573f521c63ce91d6",
    "schema": {
     "fields": [
      {
@@ -717,8 +727,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 2239852,
-   "hash": "sha256:cab374fb083033b787905b38eb70029da5df05e096199ed59def9f0a9de5d4f9",
+   "bytes": 2324952,
+   "hash": "sha256:21259ebcd79633ecbb9db6090ad263f81e78a4ad3c925362a0607ce296a5eb95",
    "schema": {
     "fields": [
      {
@@ -903,6 +913,10 @@
      "path": "https://api.fda.gov/food/enforcement.json?search=product_description%3A%22lidl%22"
     },
     {
+     "title": "https://api.fda.gov/food/enforcement.json?search=product_description:%22snickers%22&limit=100",
+     "path": "https://api.fda.gov/food/enforcement.json?search=product_description:%22snickers%22&limit=100"
+    },
+    {
      "title": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-0011-2020%22",
      "path": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-0011-2020%22"
     },
@@ -981,10 +995,6 @@
     {
      "title": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22",
      "path": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22"
-    },
-    {
-     "title": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2858-2015%22",
-     "path": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2858-2015%22"
     }
    ]
   },
@@ -996,8 +1006,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 201090,
-   "hash": "sha256:ed8256529c8b7aa123b8cc2de78527ff92623c40d34447c10ec76ce99673538f",
+   "bytes": 207730,
+   "hash": "sha256:40c865bcdc2f21a9f0fc27f1f345d5546c2a3808c373e211b625a0c13188811e",
    "schema": {
     "fields": [
      {
@@ -1280,8 +1290,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 41558,
-   "hash": "sha256:dada2ec223cfcbac07f026ba131b7123bdb0ea41b6bc384f426047953e263d7d",
+   "bytes": 96324,
+   "hash": "sha256:1a8f832fcd583faaff4c609f5f39d6e57b547c99bf0825e0c7b175a85caf5bda",
    "schema": {
     "fields": [
      {
@@ -1348,8 +1358,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 38774,
-   "hash": "sha256:d1cb093ef206b07fc4ddec25fbf7c644817332aa8ed12694fa7bd7ed21827103",
+   "bytes": 41016,
+   "hash": "sha256:fcdf777e74c1bfe331caacd15468e3b477346b50bf420a7a39e77bf1bbff9d1a",
    "schema": {
     "fields": [
      {
@@ -1518,8 +1528,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 7931,
-   "hash": "sha256:a77c2c077adf5bce2defd6731f5232d2c37ad95b7b6384fd1c9b6656375fce9d",
+   "bytes": 28393,
+   "hash": "sha256:b08f6535d462d6ff0e281842188d3b47340b15ded8a27de8af43a3d1afa1cf9a",
    "schema": {
     "fields": [
      {
@@ -1754,8 +1764,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 1477653,
-   "hash": "sha256:f864d55a0cdc19da9b21bef08ae26745f897c9a5b524783b875763a01e653681",
+   "bytes": 1489735,
+   "hash": "sha256:4b8c21e2557c889949f4c181b4061b2bb43aa53c595b3f538407082f166fdbd2",
    "schema": {
     "fields": [
      {
@@ -1845,8 +1855,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 171240,
-   "hash": "sha256:681294030d0485c58bb4d33ad2f7ab9e7c2fbe8a85a54f5b4b6144504875c152",
+   "bytes": 171832,
+   "hash": "sha256:053a94f24acfe419e3d4ef2def0028ae1ebd7453fc96d1ed41609b1687fecb01",
    "schema": {
     "fields": [
      {
@@ -2350,8 +2360,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 29367,
-   "hash": "sha256:82726c56df70087b5ac47a52969abf585480f57f2c3be1b13c2ef21136645dd5",
+   "bytes": 29585,
+   "hash": "sha256:f3d1cab6dfe5f6db67f2148f392b3b7a13798740b8d4fd0dad945441253178e6",
    "schema": {
     "fields": [
      {

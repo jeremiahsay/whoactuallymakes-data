@@ -1,9 +1,9 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-30",
- "count": 444,
- "primary": 362,
- "by_hand": 67,
+ "generated": "2026-12-01",
+ "count": 457,
+ "primary": 374,
+ "by_hand": 68,
  "sources": [
   {
    "id": "api-eolcs",
@@ -46,7 +46,7 @@
      "how": "hand",
      "every_days": 150,
      "last": "2026-11-03",
-     "due": "2027-04-05",
+     "due": "2027-04-02",
      "result": "14 brands from 431 listings; 6 held by the store, 8 by Highline Warren",
      "edition": null,
      "file_url": null,
@@ -104,7 +104,7 @@
      "what": "Are Aldi and Lidl the same company: each chain's newest US court disclosure of its parents and its UK company's newest annual accounts",
      "how": "hand",
      "every_days": 182,
-     "last": null,
+     "last": "2026-11-15",
      "due": "2027-05-15",
      "result": null,
      "edition": null,
@@ -396,18 +396,18 @@
      "result": "14 company pages; 2 pet food register searches, 2 recall pulls",
      "edition": null,
      "file_url": null,
-     "hand_note": "Once a month our script re-reads North Dakota's pet food register and FDA's recall records for every company. A person re-reads the companies' own pages each time a claim is checked."
+     "hand_note": "Every week our script re-reads North Dakota's pet food register, so a registration that lapses shows within days; once a month it also re-reads FDA's recall records for every company. The companies' own pages are re-read each time a claim is checked."
     },
     {
      "what": "North Dakota pet food register: registrations under PetSmart, Authority, Simply Nourish, Petco, International Pet Supplies, Costco Wholesale and Tractor Supply",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-05-15",
+     "last": "2026-11-15",
+     "due": "2026-12-15",
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Both chains’ own-brand food registrations, every month. A new shared firm shows up after a person has read it."
+     "hand_note": "Both chains’ own-brand food registrations, every month. A new shared firm shows up after it has been checked."
     }
    ]
   },
@@ -484,12 +484,12 @@
      "what": "USDA meat, poultry and egg plant directory",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-02",
-     "due": "2026-12-02",
-     "result": "7,257 entries; first pull",
-     "edition": "2026-10-26",
+     "last": "2026-12-01",
+     "due": "2026-12-31",
+     "result": "7,264 entries; 188 changes since the previous pull",
+     "edition": "2026-11-23",
      "file_url": "https://www.fsis.usda.gov/sites/default/files/media_file/documents/MPI_Directory_by_Establishment_Number.csv",
-     "hand_note": "USDA's site turns away automated readers, so a person downloads the directory in a browser. The plant lookup, charts and CSV update at the next build."
+     "hand_note": "USDA's site turns away automated readers, so the directory file is downloaded in a normal browser. The plant lookup, charts and CSV update at the next build."
     },
     {
      "what": "USDA's letter legend and size bands",
@@ -617,7 +617,7 @@
      "what": "Are Dove chocolate and Dove soap the same company: Mars's DOVE Chocolate, Galaxy and history pages, Unilever's Dove pages and 20-F, the USPTO DOVE marks",
      "how": "hand",
      "every_days": 182,
-     "last": null,
+     "last": "2026-11-14",
      "due": "2027-05-14",
      "result": null,
      "edition": null,
@@ -628,7 +628,7 @@
      "what": "Tire brand trademark owners (USPTO)",
      "how": "hand",
      "every_days": 90,
-     "last": null,
+     "last": "2026-11-30",
      "due": "2027-02-28",
      "result": null,
      "edition": null,
@@ -651,15 +651,15 @@
     "url": "https://www.bls.gov/bls/linksite.htm",
     "read": "Public domain (US government work). We read it with a script.",
     "automated": true,
-    "checked": "2026-11-21",
-    "due": "2027-11-21"
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
    },
    "credit": null,
    "used_for": [
     {
      "label": "Shoes made in the USA",
      "url": "/shoes-made-in-usa/",
-     "note": "2024 footwear manufacturing (NAICS 316210) jobs and establishments by state"
+     "note": "2025 footwear manufacturing (NAICS 316210) jobs and establishments by state"
     },
     {
      "label": "Clothing made in the USA",
@@ -815,7 +815,7 @@
      "how": "script",
      "every_days": 90,
      "last": "2026-11-12",
-     "due": "2027-02-12",
+     "due": "2027-02-10",
      "result": "22 notices (20 recalls, 1988-2021), all fire or overheating; eCFR as of Nov 9, 2026 keeps the 2027 limits (223 kWh, 3.3 gal)",
      "edition": null,
      "file_url": null,
@@ -826,7 +826,7 @@
      "how": "script",
      "every_days": 90,
      "last": "2026-11-12",
-     "due": "2027-02-12",
+     "due": "2027-02-10",
      "result": "35 household recalls (24 fridge, 5 freezer, 6 minifridge, 1977-2026) plus 2 CPSC old-appliance warnings; eCFR as of Nov 9, 2026 keeps the 2029/2030 dates",
      "edition": null,
      "file_url": null,
@@ -836,8 +836,8 @@
      "what": "CPSC recall database: recalls whose sold-at list names Home Depot, Lowe’s or both",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-05-15",
+     "last": "2026-11-15",
+     "due": "2026-12-15",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -847,8 +847,8 @@
      "what": "CPSC recall database: recalls whose sold-at list names TJ Maxx, Marshalls, both, HomeGoods, Ross or Burlington",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-02-16",
+     "last": "2026-11-16",
+     "due": "2026-12-16",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -870,7 +870,7 @@
      "how": "hand",
      "every_days": 30,
      "last": "2026-11-26",
-     "due": "2027-02-24",
+     "due": "2026-12-26",
      "result": "4 recalls name LR41 or AG3 cells (22024, 26274, 26305, 26424); recall 24161 matched AG3 only in a boiler model list and was left out.",
      "edition": null,
      "file_url": null,
@@ -881,7 +881,7 @@
      "how": "hand",
      "every_days": 30,
      "last": "2026-11-26",
-     "due": "2027-02-24",
+     "due": "2026-12-26",
      "result": "No recall names any of the six (18 queries: description, title and product name; control query LR41 returned 3).",
      "edition": null,
      "file_url": null,
@@ -892,7 +892,7 @@
      "how": "hand",
      "every_days": 30,
      "last": "2026-11-26",
-     "due": "2027-02-24",
+     "due": "2026-12-26",
      "result": "2 recalls name LR44: 26089 (Great Lakes Select battery packs, 2025) and 17166 (Hobby Lobby spinner toys, 2017).",
      "edition": null,
      "file_url": null,
@@ -913,7 +913,7 @@
      "what": "Goodman, Amana and Daikin: CPSC recalls, ENERGY STAR furnace and heat pump lists, Goodman's plant and warranty pages",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-29",
      "due": "2026-12-29",
      "result": null,
      "edition": null,
@@ -925,7 +925,7 @@
      "how": "hand",
      "every_days": 30,
      "last": "2026-11-30",
-     "due": "2027-02-28",
+     "due": "2026-12-30",
      "result": "15 recalls name a CR2032 (8 Jan 2025 to 2 Jul 2026): 4 battery packs (about 505,700 units, EEMB's covering other sizes too) and 11 products (about 296,405 units).",
      "edition": null,
      "file_url": null,
@@ -936,7 +936,7 @@
      "how": "hand",
      "every_days": 30,
      "last": "2026-11-30",
-     "due": "2027-02-28",
+     "due": "2026-12-30",
      "result": "No recall names the cell; the one hit (24161) is a boiler model called AG4.",
      "edition": null,
      "file_url": null,
@@ -1093,12 +1093,12 @@
      "what": "California appliance register: approved battery chargers filed under Kobalt, Husky, Hart, Hyper Tough and Craftsman",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-05-15",
+     "last": "2026-11-15",
+     "due": "2026-12-15",
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Every Kobalt and Husky charger filing, every month. A new shared maker shows up after a person has read it."
+     "hand_note": "Every Kobalt and Husky charger filing, every month. A new shared maker shows up after it has been checked."
     },
     {
      "what": "California appliance register: DeWalt and Milwaukee battery chargers",
@@ -1148,7 +1148,7 @@
      "result": "Standard $114.99-$129.99, AGM $179.99-$184.99, $15 core charge; same at ZIPs 75254, 98101, 10001",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so a person looks up the same cars in Costco's battery finder in a browser, so prices compare like for like."
+     "hand_note": "Costco blocks automated readers, so the same cars are looked up in Costco's battery finder, one page at a time in a normal browser, so prices compare like for like."
     }
    ]
   },
@@ -1212,7 +1212,7 @@
      "result": "Kirkland AA 48 $16.99 (its offer ended Nov 15, none since); Duracell Coppertop AA 40 $20.99, $18.49 on offer to Dec 20",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so a person reads both listings in a browser. The page's prices update from that read."
+     "hand_note": "Costco blocks automated readers, so both listings are read one page at a time in a normal browser. The page's prices update from that read."
     },
     {
      "what": "Kirkland, Huggies and Pampers diaper prices at Costco",
@@ -1223,7 +1223,7 @@
      "result": "Kirkland 16 to 32 cents a diaper at regular prices; 13 to 26 cents on the offer to Nov 8",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so a person reads each size in a browser, re-checks the page's \"16 to 32 cents\" and $39.99 lines, and notes the dates of any new offer."
+     "hand_note": "Costco blocks automated readers, so each size is read one page at a time in a normal browser. The same read re-checks the page's \"16 to 32 cents\" and $39.99 lines, and notes the dates of any new offer."
     },
     {
      "what": "Kirkland, Charmin and Bounty paper prices at Costco",
@@ -1234,7 +1234,7 @@
      "result": "Kirkland bath tissue $1.47 to $2.12 per 100 sq ft in the warehouse, $1.75 to $2.40 online; Charmin $3.87; Kirkland towels $2.34; Bounty $4.93",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so a person reads each listing in a browser, along with the Charmin and Bounty sections that repeat these prices. If the Seattle warehouse shows no price, we use another warehouse."
+     "hand_note": "Costco blocks automated readers, so each listing is read one page at a time in a normal browser, along with the Charmin and Bounty sections that repeat these prices. If the Seattle warehouse shows no price, we use another warehouse."
     },
     {
      "what": "Every toilet paper pack at Costco, plus the Sam's Club comparison",
@@ -1245,7 +1245,7 @@
      "result": "10 packs; cheapest by paper Marathon $1.20 per 100 sq ft in the warehouse; Kirkland $20.99 warehouse, $24.99 online; Charmin $29.99 warehouse; no offers",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so a person reads each pack's listing in a browser, switching warehouse when one shows no price. The page won't publish a dollar figure the read doesn't back. Sam's Club offers end Nov 18 and Nov 29."
+     "hand_note": "Costco blocks automated readers, so each pack's listing is read one page at a time in a normal browser, switching warehouse when one shows no price. The page won't publish a dollar figure the read doesn't back. Sam's Club offers end Nov 18 and Nov 29."
     },
     {
      "what": "The eight Kirkland rumors: Lakeridge tag, cranberry bottle, foil box and prices, jelly beans in the US and UK, chocolate bags, plastic wrap, honey, flour",
@@ -1285,7 +1285,7 @@
      "how": "hand",
      "every_days": 30,
      "last": "2026-11-06",
-     "due": "2026-12-24",
+     "due": "2026-12-06",
      "result": "Four pairs read; OxiClean is warehouse-only with no price shown",
      "edition": null,
      "file_url": null,
@@ -1361,7 +1361,7 @@
      "what": "Are Trader Joe's and Aldi the same company: both companies' federal-court disclosure statements, ALDI Nord's group and chronicle pages, ALDI SÜD's country list, Aldi US's history page",
      "how": "hand",
      "every_days": 182,
-     "last": null,
+     "last": "2026-11-15",
      "due": "2027-05-15",
      "result": null,
      "edition": null,
@@ -1378,6 +1378,17 @@
      "edition": null,
      "file_url": null,
      "hand_note": "The court docket of the glove lawsuit is read again each month for a decision on the appeal."
+    },
+    {
+     "what": "Salisbury v. Costco: the Ninth Circuit appeal over Kirkland tequila (No. 26-7064)",
+     "how": "hand",
+     "every_days": 30,
+     "last": "2026-12-01",
+     "due": "2026-12-31",
+     "result": "Appeal open; schedule of 22 Oct 2026: shoppers' opening brief due 1 Dec 2026, Costco's answering brief 31 Dec 2026",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The appeal in the Kirkland tequila lawsuit is read again each month for new filings or a decision."
     }
    ]
   },
@@ -1464,7 +1475,7 @@
      "how": "hand",
      "every_days": 180,
      "last": "2026-11-12",
-     "due": "2027-05-12",
+     "due": "2027-05-11",
      "result": "DOE lifetimes 10.78 (microwave) to 18.4 (freezer) yrs from 2023-24 rules; GE chart is GE's; Whirlpool manual covers 2019-2022; LG, Frigidaire, Bosch third-party; Samsung no rule",
      "edition": null,
      "file_url": null,
@@ -1569,7 +1580,7 @@
      "how": "hand",
      "every_days": 90,
      "last": "2026-11-24",
-     "due": "2027-02-24",
+     "due": "2027-02-22",
      "result": "72 AOC models, all certified by Top Victory Electronics (Taiwan); 305 Philips displays, all by MMD. Lookup checked against every model: 1,145 checks.",
      "edition": null,
      "file_url": null,
@@ -1931,7 +1942,7 @@
      "how": "hand",
      "every_days": 90,
      "last": "2026-11-16",
-     "due": "2027-02-16",
+     "due": "2027-02-14",
      "result": "Five country charts, the odd-serial list and the serial-location article read from Fender's support feed; Fender's lookup notice and Fender Japan's support pages read in a browser. 162 rules, 139 chart rows, each checked against its saved article.",
      "edition": null,
      "file_url": null,
@@ -1975,7 +1986,7 @@
      "how": "hand",
      "every_days": 90,
      "last": "2026-11-24",
-     "due": "2027-02-24",
+     "due": "2027-02-22",
      "result": "Gibson's serial guide read as it stands and in five Internet Archive copies (2012-2021); the Blue Book chapter Gibson hosted for pre-1975 numbers. 22 schemes, 106 1960s ranges, each line checked against its saved copy; 168 decoder checks.",
      "edition": null,
      "file_url": null,
@@ -2091,7 +2102,7 @@
      "how": "hand",
      "every_days": 180,
      "last": "2026-11-07",
-     "due": "2027-05-07",
+     "due": "2027-05-06",
      "result": "Ten maker rules and three third-party rules read, with Ford and ACDelco added 7 Nov. Newer ODYSSEY sheets and Interstate's March 2025 warranty PDF refused our read",
      "edition": null,
      "file_url": null,
@@ -2139,8 +2150,8 @@
      "what": "Are Hyundai and Kia the same company: Kia, Hyundai and Hyundai Mobis shareholder pages, NHTSA report",
      "how": "hand",
      "every_days": 120,
-     "last": null,
-     "due": "2027-03-31",
+     "last": "2026-11-14",
+     "due": "2027-03-14",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -2283,8 +2294,8 @@
      "what": "Lowe’s Lowest Price Guarantee page and Home Depot’s price-match page",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-05-15",
+     "last": "2026-11-15",
+     "due": "2026-12-15",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -2465,7 +2476,7 @@
      "what": "Where Subarus are made: NHTSA report and Subaru releases",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-07",
      "due": "2026-12-07",
      "result": null,
      "edition": null,
@@ -2476,7 +2487,7 @@
      "what": "Where Kias are made: NHTSA report and Kia releases",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-08",
      "due": "2026-12-08",
      "result": null,
      "edition": null,
@@ -2487,7 +2498,7 @@
      "what": "Where Toyotas are made: NHTSA report and Toyota plant lists",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-09",
      "due": "2026-12-09",
      "result": null,
      "edition": null,
@@ -2498,7 +2509,7 @@
      "what": "Who makes Lexus: NHTSA report and Toyota plant lists",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-13",
      "due": "2026-12-13",
      "result": null,
      "edition": null,
@@ -2509,7 +2520,7 @@
      "what": "Who makes Acura: NHTSA report and Honda plant lists",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-13",
      "due": "2026-12-13",
      "result": null,
      "edition": null,
@@ -2520,7 +2531,7 @@
      "what": "Who makes Infiniti: NHTSA report and Nissan releases",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-13",
      "due": "2026-12-13",
      "result": null,
      "edition": null,
@@ -2531,7 +2542,7 @@
      "what": "Who makes Genesis: NHTSA report, Hyundai Alabama and Hyundai IR",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-13",
      "due": "2026-12-13",
      "result": null,
      "edition": null,
@@ -2542,7 +2553,7 @@
      "what": "Who owns Jeep, Dodge and Ram: NHTSA report and Stellantis's annual 20-F",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-18",
      "due": "2026-12-18",
      "result": null,
      "edition": null,
@@ -2553,7 +2564,7 @@
      "what": "Who makes Cadillac, Buick and GMC: NHTSA report, GM's 10-K and GM's plant statements",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-22",
      "due": "2026-12-22",
      "result": null,
      "edition": null,
@@ -2564,7 +2575,7 @@
      "what": "Who makes Mazda: NHTSA report, Mazda releases and shareholder list",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-24",
      "due": "2026-12-24",
      "result": null,
      "edition": null,
@@ -2575,12 +2586,34 @@
      "what": "Where is Volvo made: NHTSA report, Volvo reports and releases, Polestar's 20-F",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-29",
      "due": "2026-12-29",
      "result": null,
      "edition": null,
      "file_url": null,
      "hand_note": "The same NHTSA report, plus Volvo's own reports and Polestar's SEC filing. Has the XC60 started in South Carolina yet?"
+    },
+    {
+     "what": "Who makes Range Rover, Land Rover and Jaguar: NHTSA report, JLR's UK accounts and Jaguar's releases",
+     "how": "hand",
+     "every_days": 30,
+     "last": "2026-11-23",
+     "due": "2026-12-23",
+     "result": null,
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The same NHTSA report as the other car pages, JLR's yearly accounts and Jaguar's own releases. When can the new Jaguar Type 01 be ordered, and where is it built?"
+    },
+    {
+     "what": "Who makes Audi, Porsche, Bentley and Lamborghini: NHTSA report and the companies' reports",
+     "how": "hand",
+     "every_days": 30,
+     "last": "2026-11-23",
+     "due": "2026-12-23",
+     "result": null,
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The same NHTSA report as the other car pages, and the Volkswagen, Porsche and Audi annual reports each spring."
     }
    ]
   },
@@ -2674,7 +2707,7 @@
      "result": "10 rows and 12 carmakers from 25 documents",
      "edition": null,
      "file_url": null,
-     "hand_note": "A person re-reads each maker's and agency's page, checks the quote still stands, keeps a new dated copy, and logs any change on the corrections page."
+     "hand_note": "We re-read each maker's and agency's page, check the quote still stands, keep a new dated copy, and log any change on the corrections page."
     }
    ]
   },
@@ -2741,8 +2774,8 @@
      "what": "PetSmart’s Price Match Promise page and Petco’s help menu",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-05-15",
+     "last": "2026-11-15",
+     "due": "2026-12-15",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -2921,9 +2954,25 @@
      "label": "Clothing made in the USA",
      "url": "/clothing-made-in-usa/",
      "note": "Levi Strauss and Kontoor Brands (Wrangler, Lee) on where they make and source clothing; Ralph Lauren, Gap, Nike, Under Armour, Gildan, Hanesbrands, Carter's and VF on where they make clothing"
+    },
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
     }
    ],
    "pulls": [
+    {
+     "what": "SEC deal filings by the companies we cite",
+     "how": "script",
+     "every_days": 7,
+     "last": "2026-12-01",
+     "due": "2026-12-08",
+     "result": "0 filings waiting for review",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "Every week our script checks SEC filings from every company our records cite for a completed purchase or sale, a change of control, a merger or a delisting. Foreign companies' reports carry no item numbers, so for them only the merger, tender and delisting forms count."
+    },
     {
      "what": "Kimberly-Clark quarterly results on SEC EDGAR",
      "how": "hand",
@@ -2939,7 +2988,7 @@
      "what": "Carmakers' annual filings and shareholder pages (SEC 10-K and 20-F, Volkswagen, BMW, JLR, Volvo Cars, Nissan, Mitsubishi Motors, Mazda, Subaru, Kia) and NHTSA's newest AALA report",
      "how": "hand",
      "every_days": 182,
-     "last": null,
+     "last": "2026-11-13",
      "due": "2027-05-13",
      "result": null,
      "edition": null,
@@ -2950,7 +2999,7 @@
      "what": "Soda companies' annual filings and releases (Coca-Cola, PepsiCo, Keurig Dr Pepper, National Beverage, Coca-Cola Consolidated and Celsius 10-Ks; KDP 8-Ks) and the Coca-Cola US and KDP brand pages",
      "how": "hand",
      "every_days": 106,
-     "last": null,
+     "last": "2026-11-13",
      "due": "2027-02-27",
      "result": null,
      "edition": null,
@@ -2961,8 +3010,8 @@
      "what": "Keurig Dr Pepper's newest 8-Ks and 10-Q (EDGAR, CIK 1418135)",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-02-27",
+     "last": "2026-11-13",
+     "due": "2026-12-13",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -2972,8 +3021,8 @@
      "what": "The annual filings and pages behind the same-company check that the car and soda hubs don't hold: Whirlpool, TJX, AB InBev, Constellation, UPS, CVS, Lowe's, Home Depot, Petco, Chewy and Unilever filings, Walgreens' merger 8-K, 39 USC 201, the DOVE chocolate, ALDI SÜD, aldi.com and Schwarz Group pages",
      "how": "hand",
      "every_days": 106,
-     "last": null,
-     "due": "2027-03-31",
+     "last": "2026-11-13",
+     "due": "2027-02-27",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -2983,7 +3032,7 @@
      "what": "Are USPS and UPS the same company: UPS and USPS annual reports, UPS service pages, USPS Publication 199",
      "how": "hand",
      "every_days": 120,
-     "last": null,
+     "last": "2026-11-14",
      "due": "2027-02-28",
      "result": null,
      "edition": null,
@@ -2994,8 +3043,8 @@
      "what": "Are Pepsi and Coca-Cola the same company: both annual reports and proxy statements, PepsiCo's history story, the Justice Department releases",
      "how": "hand",
      "every_days": 150,
-     "last": null,
-     "due": "2027-04-15",
+     "last": "2026-11-14",
+     "due": "2027-04-13",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -3005,7 +3054,7 @@
      "what": "Are CVS and Walgreens the same company: CVS Health's 10-K, exhibit 21 and proxy statement; Walgreen Co.'s newest federal-court disclosure of its owners",
      "how": "hand",
      "every_days": 182,
-     "last": null,
+     "last": "2026-11-15",
      "due": "2027-05-15",
      "result": null,
      "edition": null,
@@ -3016,7 +3065,7 @@
      "what": "Are Lowe’s and Home Depot the same company: each company’s newest 10-K and proxy statement (holders over 5%, director nominees, pay peers), Stanley Black & Decker’s 10-K and TTI’s annual report",
      "how": "hand",
      "every_days": 182,
-     "last": null,
+     "last": "2026-11-15",
      "due": "2027-05-15",
      "result": null,
      "edition": null,
@@ -3027,7 +3076,7 @@
      "what": "Are Petco and PetSmart the same company: Petco’s newest 10-K and proxy statement (controller, voting power, pay peers) and Chewy’s newest 10-K and proxy (BC Partners’ stake, directors on PetSmart’s board, PetSmart dealings)",
      "how": "hand",
      "every_days": 182,
-     "last": null,
+     "last": "2026-11-15",
      "due": "2027-05-15",
      "result": null,
      "edition": null,
@@ -3038,7 +3087,7 @@
      "what": "Are TJ Maxx and Marshalls the same company: TJX’s newest 10-K and proxy statement, Ross Stores’ and Burlington Stores’ newest 10-Ks",
      "how": "hand",
      "every_days": 182,
-     "last": null,
+     "last": "2026-11-16",
      "due": "2027-02-16",
      "result": null,
      "edition": null,
@@ -3076,18 +3125,51 @@
      "result": "Three segments incl. Sam's Club U.S.; 601 clubs; $93.0 billion, 13% of fiscal 2026 net sales",
      "edition": null,
      "file_url": null,
-     "hand_note": "Each spring, after Walmart files its annual report, a person re-reads the segment description and updates the club count and sales figures."
+     "hand_note": "Each spring, after Walmart files its annual report, we re-read the segment description and update the club count and sales figures."
     },
     {
      "what": "Who makes Lotus: NHTSA report, Lotus Technology's SEC filings, Lotus Cars Ltd's accounts and the UK register",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-29",
      "due": "2026-12-29",
      "result": null,
      "edition": null,
      "file_url": null,
      "hand_note": "NHTSA's report, Lotus Technology's SEC filings, Lotus Cars' accounts and the UK register. Has a new holder table been filed since the August 2026 purchase?"
+    },
+    {
+     "what": "Candy makers' records: Hershey, Tootsie Roll and Mondelēz 10-Ks (Hershey's licensing table and exhibits, Mondelēz's subsidiaries list), the Mars, Ferrero US, Ferrara, Mondelēz, Lindt and Hershey brand and plant pages, Nestlé UK's KitKat and Rolo pages, and ten FDA recall reports",
+     "how": "hand",
+     "every_days": 91,
+     "last": "2026-11-04",
+     "due": "2027-02-03",
+     "result": "360 rule texts on file",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The candy makers' filings and brand pages are re-read every three months, and after each February's annual reports."
+    },
+    {
+     "what": "Who owns each appliance brand: the owners' filings",
+     "how": "hand",
+     "every_days": 90,
+     "last": "2026-11-30",
+     "due": "2027-02-28",
+     "result": "Beko Europe all Arçelik's since 23 Jun 2026; Electrolux's Anderson and Juárez fridge plants moved into Midea ventures (Sep and Oct 2026); page fixed",
+     "edition": null,
+     "file_url": null,
+     "hand_note": "We read the newest filings of Whirlpool, Electrolux, Haier and Arçelik for brand sales, licences and stake changes."
+    },
+    {
+     "what": "Who makes the beer brands: brewers' SEC filings, TTB label approvals and brewers' own pages",
+     "how": "hand",
+     "every_days": 30,
+     "last": "2026-11-23",
+     "due": "2026-12-23",
+     "result": null,
+     "edition": null,
+     "file_url": null,
+     "hand_note": "The brewers' annual reports and federal label approvals are re-read every month; a sale between reports shows up in our weekly check of SEC deal filings."
     }
    ]
   },
@@ -3134,15 +3216,15 @@
      "hand_note": "Sam's Club's site can't be read automatically, so we save the product page in a browser or work from screenshots."
     },
     {
-     "what": "Sam's Club toilet paper offers ending Nov 18 and Nov 29",
+     "what": "Sam's Club toilet paper prices for the Costco comparison",
      "how": "hand",
-     "every_days": 0,
-     "last": null,
-     "due": "2026-11-30",
-     "result": null,
+     "every_days": 30,
+     "last": "2026-11-30",
+     "due": "2026-12-05",
+     "result": "Both offers over: Marathon back to $26.77, Quilted Northern to $24.48; POM cut to $24.98 with no end date",
      "edition": null,
      "file_url": null,
-     "hand_note": "Sam's Club's site can't be read automatically, so we save the page in a browser after each offer ends."
+     "hand_note": "Sam's Club's site can't be read automatically, so its search pages are saved one at a time from a normal browser on the day we read Costco's prices."
     }
    ]
   },
@@ -3209,8 +3291,8 @@
      "what": "TJ Maxx, Marshalls and HomeGoods return policies (in-store and online), gift card and Rewards certificate FAQs",
      "how": "hand",
      "every_days": 90,
-     "last": null,
-     "due": "2027-02-16",
+     "last": "2026-11-16",
+     "due": "2027-02-14",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -3278,7 +3360,7 @@
     {
      "label": "Made in USA: 16 vodka label approvals",
      "url": "/made-in-usa/",
-     "note": "One approval per brand, label images read by a person."
+     "note": "One approval per brand, label images read one at a time."
     }
    ],
    "pulls": [
@@ -3291,7 +3373,7 @@
      "result": "513 Kirkland approvals; 414 on the spirits pages, 8 not yet cited",
      "edition": null,
      "file_url": null,
-     "hand_note": "A weekly read of TTB's label approvals for Kirkland (Sundays). TTB doesn't answer our servers, so it runs from a desktop computer. A person reads each new label before it is added."
+     "hand_note": "A weekly read of TTB's label approvals for Kirkland (Sundays). TTB doesn't answer our servers, so it runs from a desktop computer. Each new label is read before it is added."
     }
    ]
   },
@@ -3326,7 +3408,7 @@
      "how": "hand",
      "every_days": 90,
      "last": "2026-11-12",
-     "due": "2027-02-12",
+     "due": "2027-02-10",
      "result": "TPCi 2022 release names Millennium (since 2015); Millennium says TPCi subsidiary, NC + Netherlands; Nintendo 32% (FY to Mar 2026); FSC Greensboro valid",
      "edition": null,
      "file_url": null,
@@ -3457,7 +3539,7 @@
      "what": "Made in USA: the FTC's Made in USA cases and closing letters, its rule and guide, NHTSA's parts report and the vodka label approvals",
      "how": "hand",
      "every_days": 30,
-     "last": null,
+     "last": "2026-11-18",
      "due": "2026-12-18",
      "result": null,
      "edition": null,
@@ -3502,7 +3584,7 @@
      "how": "hand",
      "every_days": 180,
      "last": "2026-11-24",
-     "due": "2027-05-24",
+     "due": "2027-05-23",
      "result": "WIX's 2024 Interchange and Product Numeric Catalog (1,157 pages, last changed 2 Aug 2024): 52,236 oil filter rows, 46,636 numbers from 1,100 brands against 822 WIX filters; spin-on measurements for 418; 210 numbers listed against WIX filters that measure differently.",
      "edition": null,
      "file_url": null,
@@ -3618,12 +3700,12 @@
      "what": "Every CVS and Walgreens OTC drug label on file with FDA, and the Drugs@FDA holder of each application number on them",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-05-15",
+     "last": "2026-11-15",
+     "due": "2026-12-15",
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Both chains' OTC labels and FDA's approval records, every month. A changed holder or a new label shows up on the page after a person has read it."
+     "hand_note": "Both chains' OTC labels and FDA's approval records, every month. A changed holder or a new label shows up on the page after it has been checked."
     }
    ]
   },
@@ -3649,6 +3731,11 @@
     {
      "label": "Leads for review",
      "note": "Recalls that mention a store brand. We read each one before it can support an answer"
+    },
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
     }
    ],
    "pulls": [
@@ -3667,12 +3754,12 @@
      "what": "Every FDA food recall whose product description names Lidl, Aldi, Great Value, Trader Joe's, Kirkland Signature or Member's Mark",
      "how": "hand",
      "every_days": 30,
-     "last": null,
-     "due": "2027-05-15",
+     "last": "2026-11-15",
+     "due": "2026-12-15",
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "FDA's food recall records for each chain, every month. A new shared firm shows up on the page after a person has read it."
+     "hand_note": "FDA's food recall records for each chain, every month. A new shared firm shows up on the page after it has been checked."
     }
    ]
   },
@@ -5790,6 +5877,33 @@
    "pulls": []
   },
   {
+   "id": "curtis-international",
+   "name": "Curtis International online store",
+   "short": "Curtis International online store",
+   "publisher": "Curtis International Ltd (Mississauga, Ontario)",
+   "url": "https://www.curtisint.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands Curtis International sells appliances under, and which products it lists for each.",
+   "cannot_prove": "The terms of a brand licence, or who built a product.",
+   "terms": {
+    "url": "https://www.curtisint.com/",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who owns which appliance brands?",
+     "url": "/who-owns-which-appliance-brands/",
+     "note": "Kenmore appliances sold by Curtis"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-cutco",
    "name": "Cutco website",
    "short": "Cutco",
@@ -6815,7 +6929,40 @@
     "due": "2027-11-06"
    },
    "credit": null,
-   "used_for": [],
+   "used_for": [
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-ferrero",
+   "name": "Ferrero Group website",
+   "short": "Ferrero",
+   "publisher": "Ferrero Group",
+   "url": "https://www.ferrero.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands Ferrero lists as its own in a country, and which companies it has bought.",
+   "cannot_prove": "Which Ferrero company or plant makes a given product.",
+   "terms": {
+    "url": "https://www.ferrero.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
+    }
+   ],
    "pulls": []
   },
   {
@@ -7727,6 +7874,33 @@
    "pulls": []
   },
   {
+   "id": "georisques",
+   "name": "Géorisques: inspection reports for classified installations",
+   "short": "Géorisques",
+   "publisher": "French Ministry of Ecological Transition (inspections by the regional DREAL)",
+   "url": "https://www.georisques.gouv.fr/",
+   "kind": "Regulator",
+   "primary": true,
+   "proves": "Who holds a French industrial site's operating permit, what the site is permitted to do, and what inspectors found on a visit.",
+   "cannot_prove": "Which products a site makes or how much of a brand's output comes from it.",
+   "terms": {
+    "url": "https://www.georisques.gouv.fr/mentions-legales",
+    "read": "Public domain (US government work). We read it with a script.",
+    "automated": true,
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Where is Chanel made?",
+     "url": "/where-is-chanel-made/",
+     "note": "Chanel's perfume plant at Venette, Oise: permit holder and when it came into service"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "hkex-tpv",
    "name": "HKEX filings: TPV Technology Limited privatisation, 2019",
    "short": "HKEX filing",
@@ -7964,6 +8138,33 @@
    "pulls": []
   },
   {
+   "id": "hermes-releases",
+   "name": "Hermès International regulated press releases",
+   "short": "Hermès half-year results",
+   "publisher": "Hermès International (regulated information, distributed through the MFN newswire)",
+   "url": "https://finance.hermes.com/en/",
+   "kind": "Company filings",
+   "primary": true,
+   "proves": "What Hermès told investors between annual reports: results, and the leather goods workshops it has opened or plans.",
+   "cannot_prove": "Where any one object was made.",
+   "terms": {
+    "url": "https://finance.hermes.com/en/legal-notice/",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Where are luxury brands made?",
+     "url": "/where-are-luxury-brands-made/",
+     "note": "The Loupes workshop opening (April 2026) and the three still planned"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-highline-warren",
    "name": "Highline Warren company website",
    "short": "Highline Warren",
@@ -8054,6 +8255,27 @@
     "automated": false,
     "checked": "2026-11-16",
     "due": "2027-11-16"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "homepage-news",
+   "name": "HomePage News",
+   "short": "HomePage News",
+   "publisher": "HomePage News (home and housewares trade press)",
+   "url": "https://www.homepagenews.com/",
+   "kind": "Press",
+   "primary": false,
+   "proves": "What the housewares trade press reported a company announced, on the date it was published.",
+   "cannot_prove": "The terms of a deal, or whether a plan it reports was carried out.",
+   "terms": {
+    "url": "https://www.homepagenews.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
    },
    "credit": null,
    "used_for": [],
@@ -8692,6 +8914,33 @@
    "pulls": []
   },
   {
+   "id": "kap",
+   "name": "KAP, Turkey's Public Disclosure Platform",
+   "short": "KAP",
+   "publisher": "Borsa İstanbul's disclosure platform (notices written by the listed company)",
+   "url": "https://www.kap.org.tr/en/",
+   "kind": "Company filings",
+   "primary": true,
+   "proves": "What a company listed in Istanbul told the market about itself, in a notice it must file, such as the date it completed buying shares and the stake it held afterwards.",
+   "cannot_prove": "Anything the notice doesn't state; a notice about a share purchase says nothing about where the company's products are made.",
+   "terms": {
+    "url": "https://www.kap.org.tr/en/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who owns which appliance brands?",
+     "url": "/who-owns-which-appliance-brands/",
+     "note": "Arçelik's notice that it owns all of Beko Europe"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-kai-usa",
    "name": "Kai USA websites (Kershaw, Zero Tolerance, Shun)",
    "short": "Kai USA",
@@ -9144,6 +9393,33 @@
    "pulls": []
   },
   {
+   "id": "lepas-uk",
+   "name": "Lepas UK website",
+   "short": "Lepas UK",
+   "publisher": "Omoda & Jaecoo UK Limited, trading as Lepas",
+   "url": "https://www.lepasauto.co.uk/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which UK company sells Lepas cars, and what the brand says about its UK models.",
+   "cannot_prove": "Where the cars are built, or who owns the brand beyond the selling company.",
+   "terms": {
+    "url": "https://www.lepasauto.co.uk/legal-notice",
+    "read": "Open license. We read it with a script.",
+    "automated": true,
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Chinese car brands in the UK",
+     "url": "/chinese-car-brands-uk/",
+     "note": "Lepas's UK seller and its first model"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "lexus-pressroom",
    "name": "Lexus newsroom",
    "short": "Lexus newsroom",
@@ -9189,6 +9465,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-lindt",
+   "name": "Lindt & Sprüngli website",
+   "short": "Lindt & Sprüngli",
+   "publisher": "Chocoladefabriken Lindt & Sprüngli AG",
+   "url": "https://www.lindt-spruengli.com/our-brands/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands Lindt & Sprüngli lists as its own.",
+   "cannot_prove": "Which plant made a given product.",
+   "terms": {
+    "url": "https://www.lindt-spruengli.com/our-brands/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
+    }
+   ],
    "pulls": []
   },
   {
@@ -9445,6 +9748,11 @@
      "label": "Are they the same company?",
      "url": "/are-they-the-same-company/",
      "note": "Who owns whom, for the most-asked pairs of brands"
+    },
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
     }
    ],
    "pulls": []
@@ -9809,6 +10117,33 @@
    "pulls": []
   },
   {
+   "id": "maker-mondelez",
+   "name": "Mondelēz International website",
+   "short": "Mondelēz",
+   "publisher": "Mondelēz International, Inc.",
+   "url": "https://www.mondelezinternational.com/our-brands/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands Mondelēz lists as its own.",
+   "cannot_prove": "Who makes or sells a brand in a given country: Hershey makes Cadbury in the US under licence.",
+   "terms": {
+    "url": "https://www.mondelezinternational.com/our-brands/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "motor-es",
    "name": "Motor.es",
    "short": "Motor.es",
@@ -9992,6 +10327,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "maker-nestle-uk",
+   "name": "Nestlé Confectionery UK website",
+   "short": "Nestlé UK",
+   "publisher": "Nestlé UK Ltd",
+   "url": "https://www.nestle-confectionery.co.uk/brands",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which confectionery brands Nestlé sells in the UK, and what it says about where some are made.",
+   "cannot_prove": "Who owns or makes the same brand in the US or another country.",
+   "terms": {
+    "url": "https://www.nestle-confectionery.co.uk/brands",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
+    }
+   ],
    "pulls": []
   },
   {
@@ -12339,6 +12701,33 @@
    "pulls": []
   },
   {
+   "id": "maker-hershey",
+   "name": "The Hershey Company website",
+   "short": "Hershey",
+   "publisher": "The Hershey Company",
+   "url": "https://www.thehersheycompany.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which brands Hershey lists as its own, and what it says each of its plants makes.",
+   "cannot_prove": "Who owns a brand Hershey sells under licence (its 10-K says), or which plant made a given bar.",
+   "terms": {
+    "url": "https://www.thehersheycompany.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-11-30",
+    "due": "2027-11-30"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Kit Kat, Reese's, M&M's and other candy?",
+     "url": "/who-makes-candy-brands/",
+     "note": "Who makes each candy and who owns the brand"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "krazy-coupon-lady",
    "name": "The Krazy Coupon Lady",
    "short": "The Krazy Coupon Lady",
@@ -12630,6 +13019,33 @@
      "label": "Who makes Lexus?",
      "url": "/who-makes-lexus/",
      "note": "Which plant builds each Lexus model"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "maker-trane",
+   "name": "Trane Commercial HVAC Help Center",
+   "short": "Trane",
+   "publisher": "Trane Technologies (Trane commercial HVAC)",
+   "url": "https://support.trane.com/hc/en-us",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "How Trane says to read the date in its own serial numbers, for the products the article covers, on the date we read it.",
+   "cannot_prove": "That a home furnace or air conditioner uses the same layout as the light commercial units the article is written for.",
+   "terms": {
+    "url": "https://www.trane.com/commercial/north-america/us/en/legal/terms-of-use.html",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "HVAC serial number lookup",
+     "url": "/hvac-serial-number-lookup/",
+     "note": "Trane's own key for its light commercial serials"
     }
    ],
    "pulls": []
@@ -13421,6 +13837,27 @@
     "automated": true,
     "checked": "2026-11-24",
     "due": "2027-11-24"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "wittington-investments",
+   "name": "Wittington Investments: press releases (via CNW)",
+   "short": "Wittington Investments",
+   "publisher": "Wittington Investments, Limited",
+   "url": "https://www.newswire.ca/news/wittington-investments%2C-limited/",
+   "kind": "Other",
+   "primary": true,
+   "proves": "What Wittington Investments and the other parties quoted in its release said about a deal, and when.",
+   "cannot_prove": "That a deal it announces has closed: an agreement can still fail on approvals or conditions.",
+   "terms": {
+    "url": "https://www.newswire.ca/news-releases/wittington-investments-signs-agreement-to-acquire-boots-857887709.html",
+    "read": "The site refuses scripts, so single pages or files are read in a browser, not by script.",
+    "automated": false,
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
    },
    "credit": null,
    "used_for": [],

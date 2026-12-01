@@ -4,7 +4,7 @@
 
 Who makes store-brand products, from public records. Every list behind [Who Actually Makes](https://whoactuallymakes.com/): which company each Kirkland Signature product traces to, the companies behind store brands and the labels they're on record for, every NHTSA tire plant code, what tire makers and carmakers say about tire age, and the evidence, sources, corrections and update schedule behind it all.
 
-**22 datasets · 18,186 records · version 2026-11-30** · JSON and CSV (UTF-8) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Live copy and API: https://whoactuallymakes.com/data/
+**22 datasets · 18,456 records · version 2026-12-01** · JSON and CSV (UTF-8) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Live copy and API: https://whoactuallymakes.com/data/
 
 Each answer on the site carries a stamp (confirmed, documented, reported or unverified) and links to the record it rests on. The evidence file keeps the exact quote, the date it was read and a SHA-256 fingerprint of the document, so anyone can check a row against its source. How the stamps work: https://whoactuallymakes.com/how-we-know/
 
@@ -12,32 +12,32 @@ Each answer on the site carries a stamp (confirmed, documented, reported or unve
 
 | Dataset | Records | Updated | Files | On the site |
 |---|---:|---|---|---|
-| [Who makes what: store-brand answers (Kirkland Signature)](#claims) | 747 | 2026-11-20 | [JSON](data/claims.json) (658 KB) · [CSV](data/claims.csv) (407 KB) | [/kirkland-signature/](https://whoactuallymakes.com/kirkland-signature/) |
-| [Companies behind store brands (maker pages)](#companies) | 14 | 2026-11-20 | [JSON](data/companies.json) (8 KB) · [CSV](data/companies.csv) (4 KB) | [/makers/](https://whoactuallymakes.com/makers/) |
-| [Which store labels each company is on record for](#company-labels) | 215 | 2026-11-20 | [JSON](data/company-labels.json) (111 KB) · [CSV](data/company-labels.csv) (70 KB) | [/makers/](https://whoactuallymakes.com/makers/) |
+| [Who makes what: store-brand answers (Kirkland, Member’s Mark, Great Value, Aldi, Trader Joe’s)](#claims) | 747 | 2026-12-01 | [JSON](data/claims.json) (659 KB) · [CSV](data/claims.csv) (407 KB) | [/kirkland-signature/](https://whoactuallymakes.com/kirkland-signature/) |
+| [Companies behind store brands (maker pages)](#companies) | 14 | 2026-12-01 | [JSON](data/companies.json) (8 KB) · [CSV](data/companies.csv) (4 KB) | [/makers/](https://whoactuallymakes.com/makers/) |
+| [Which store labels each company is on record for](#company-labels) | 214 | 2026-12-01 | [JSON](data/company-labels.json) (122 KB) · [CSV](data/company-labels.csv) (73 KB) | [/makers/](https://whoactuallymakes.com/makers/) |
 | [Tire plant codes (NHTSA)](#tire-plants) | 1,249 | 2026-11-30 | [JSON](data/tire-plants.json) (150 KB) · [CSV](data/tire-plants.csv) (90 KB) | [/tire-dot-code-lookup/](https://whoactuallymakes.com/tire-dot-code-lookup/) |
-| [Tire brands: trademark owner, recall filers and factories](#tire-brands) | 67 | 2026-11-30 | [JSON](data/tire-brands.json) (231 KB) · [CSV](data/tire-brands.csv) (20 KB) | [/who-makes-tire-brands/](https://whoactuallymakes.com/who-makes-tire-brands/) |
-| [Tire age guidance from tire makers, carmakers and agencies](#tire-age) | 22 | 2026-11-25 | [JSON](data/tire-age.json) (36 KB) · [CSV](data/tire-age.csv) (21 KB) | [/tire-date-code/](https://whoactuallymakes.com/tire-date-code/) |
-| [Evidence records: every quote behind our answers](#evidence) | 3,158 | 2026-11-30 | [JSON](data/evidence.json) (2597 KB) · [CSV](data/evidence.csv) (2187 KB) | [/how-we-know/](https://whoactuallymakes.com/how-we-know/) |
-| [Sources: the public records we use, and their limits](#sources) | 444 | 2026-11-30 | [JSON](data/sources.json) (483 KB) · [CSV](data/sources.csv) (196 KB) | [/sources/](https://whoactuallymakes.com/sources/) |
-| [Corrections log](#corrections) | 64 | 2026-11-30 | [JSON](data/corrections.json) (55 KB) · [CSV](data/corrections.csv) (41 KB) | [/corrections/](https://whoactuallymakes.com/corrections/) |
-| [Update schedule: when each list is checked](#schedule) | 134 | 2026-11-30 | [JSON](data/schedule.json) (504 KB) · [CSV](data/schedule.csv) (38 KB) | [/update-schedule/](https://whoactuallymakes.com/update-schedule/) |
+| [Tire brands: trademark owner, recall filers and factories](#tire-brands) | 67 | 2026-11-30 | [JSON](data/tire-brands.json) (236 KB) · [CSV](data/tire-brands.csv) (20 KB) | [/who-makes-tire-brands/](https://whoactuallymakes.com/who-makes-tire-brands/) |
+| [Tire age guidance from tire makers, carmakers and agencies](#tire-age) | 22 | 2026-11-25 | [JSON](data/tire-age.json) (37 KB) · [CSV](data/tire-age.csv) (21 KB) | [/tire-date-code/](https://whoactuallymakes.com/tire-date-code/) |
+| [Evidence records: every quote behind our answers](#evidence) | 3,254 | 2026-12-01 | [JSON](data/evidence.json) (2693 KB) · [CSV](data/evidence.csv) (2270 KB) | [/how-we-know/](https://whoactuallymakes.com/how-we-know/) |
+| [Sources: the public records we use, and their limits](#sources) | 457 | 2026-12-01 | [JSON](data/sources.json) (500 KB) · [CSV](data/sources.csv) (203 KB) | [/sources/](https://whoactuallymakes.com/sources/) |
+| [Corrections log](#corrections) | 165 | 2026-12-01 | [JSON](data/corrections.json) (126 KB) · [CSV](data/corrections.csv) (94 KB) | [/corrections/](https://whoactuallymakes.com/corrections/) |
+| [Update schedule: when each list is checked](#schedule) | 141 | 2026-12-01 | [JSON](data/schedule.json) (516 KB) · [CSV](data/schedule.csv) (40 KB) | [/update-schedule/](https://whoactuallymakes.com/update-schedule/) |
 | [Costco diaper prices: every size at every read](#costco-diaper-prices) | 90 | 2026-11-24 | [JSON](data/costco-diaper-prices.json) (28 KB) · [CSV](data/costco-diaper-prices.csv) (13 KB) | [/costco-diapers/](https://whoactuallymakes.com/costco-diapers/) |
-| [Kirkland vs name brands: every pair and its verdict](#kirkland-vs-pairs) | 22 | 2026-11-30 | [JSON](data/kirkland-vs-pairs.json) (21 KB) · [CSV](data/kirkland-vs-pairs.csv) (8 KB) | [/kirkland-vs-name-brands/](https://whoactuallymakes.com/kirkland-vs-name-brands/) |
-| [Car battery date code rules, by brand](#battery-date-codes) | 21 | 2026-11-07 | [JSON](data/battery-date-codes.json) (89 KB) · [CSV](data/battery-date-codes.csv) (4 KB) | [/battery-date-code/](https://whoactuallymakes.com/battery-date-code/) |
-| [USDA meat, poultry and egg plants (FSIS directory)](#usda-establishments) | 7,257 | 2026-11-02 | [JSON](data/usda-establishments.json) (1621 KB) · [CSV](data/usda-establishments.csv) (1443 KB) | [/usda-establishment-number-lookup/](https://whoactuallymakes.com/usda-establishment-number-lookup/) |
-| [Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on](#car-origin-filings) | 1,185 | 2026-11-29 | [JSON](data/car-origin-filings.json) (518 KB) · [CSV](data/car-origin-filings.csv) (167 KB) | [/where-is-subaru-made/](https://whoactuallymakes.com/where-is-subaru-made/) |
+| [Kirkland vs name brands: every pair and its verdict](#kirkland-vs-pairs) | 63 | 2026-11-30 | [JSON](data/kirkland-vs-pairs.json) (66 KB) · [CSV](data/kirkland-vs-pairs.csv) (28 KB) | [/kirkland-vs-name-brands/](https://whoactuallymakes.com/kirkland-vs-name-brands/) |
+| [Car battery date code rules, by brand](#battery-date-codes) | 21 | 2026-11-07 | [JSON](data/battery-date-codes.json) (90 KB) · [CSV](data/battery-date-codes.csv) (4 KB) | [/battery-date-code/](https://whoactuallymakes.com/battery-date-code/) |
+| [USDA meat, poultry and egg plants (FSIS directory)](#usda-establishments) | 7,264 | 2026-12-01 | [JSON](data/usda-establishments.json) (1633 KB) · [CSV](data/usda-establishments.csv) (1455 KB) | [/usda-establishment-number-lookup/](https://whoactuallymakes.com/usda-establishment-number-lookup/) |
+| [Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on](#car-origin-filings) | 1,190 | 2026-11-29 | [JSON](data/car-origin-filings.json) (520 KB) · [CSV](data/car-origin-filings.csv) (168 KB) | [/where-is-subaru-made/](https://whoactuallymakes.com/where-is-subaru-made/) |
 | [Insignia model numbers on California's appliance register](#insignia-register) | 714 | 2026-11-10 | [JSON](data/insignia-register.json) (213 KB) · [CSV](data/insignia-register.csv) (108 KB) | [/insignia/](https://whoactuallymakes.com/insignia/) |
 | [Hart, Hyper Tough, Husky and Harbor Freight battery chargers on California's appliance register](#store-tools-register) | 657 | 2026-11-10 | [JSON](data/store-tools-register.json) (335 KB) · [CSV](data/store-tools-register.csv) (136 KB) | [/store-brand-tools/](https://whoactuallymakes.com/store-brand-tools/) |
 | [Craftsman model numbers and the companies government records name for them](#craftsman-records) | 442 | 2026-11-10 | [JSON](data/craftsman-records.json) (153 KB) · [CSV](data/craftsman-records.csv) (96 KB) | [/craftsman/](https://whoactuallymakes.com/craftsman/) |
 | [Onn TV model numbers and the manufacturers California's appliance register lists for them](#onn-tv-register) | 533 | 2026-11-10 | [JSON](data/onn-tv-register.json) (129 KB) · [CSV](data/onn-tv-register.csv) (56 KB) | [/onn-tv/](https://whoactuallymakes.com/onn-tv/) |
 | [Trader Joe's wine, beer and spirits label approvals (TTB)](#trader-joes-alcohol) | 954 | 2026-11-11 | [JSON](data/trader-joes-alcohol.json) (498 KB) · [CSV](data/trader-joes-alcohol.csv) (265 KB) | [/trader-joes/](https://whoactuallymakes.com/trader-joes/) |
-| [Who owns which brand: ownership links between brands, companies and their controlling holders](#ownership-links) | 140 | 2026-11-13 | [JSON](data/ownership-links.json) (55 KB) · [CSV](data/ownership-links.csv) (29 KB) | [/are-they-the-same-company/](https://whoactuallymakes.com/are-they-the-same-company/) |
+| [Who owns which brand: ownership links between brands, companies and their controlling holders](#ownership-links) | 141 | 2026-11-13 | [JSON](data/ownership-links.json) (55 KB) · [CSV](data/ownership-links.csv) (29 KB) | [/are-they-the-same-company/](https://whoactuallymakes.com/are-they-the-same-company/) |
 | [How old are the water heaters in US homes? Ages by state and fuel, 2020](#water-heater-ages) | 57 | 2026-11-20 | [JSON](data/water-heater-ages.json) (29 KB) · [CSV](data/water-heater-ages.csv) (10 KB) | [/how-long-do-water-heaters-last/](https://whoactuallymakes.com/how-long-do-water-heaters-last/) |
 
 <a id="claims"></a>
 
-### Who makes what: store-brand answers (Kirkland Signature)
+### Who makes what: store-brand answers (Kirkland, Member’s Mark, Great Value, Aldi, Trader Joe’s)
 
 Every store-brand product we can answer from a public record, one row per company the record names: the product, the company, what the record says it did (made, bottled, imported, recalled), the stamp, the dates and lots it covers, the words to look for on the label, and links to the records.
 
@@ -113,18 +113,19 @@ One row per company page: the company, its legal names, what it makes, how many 
 One row per link between a company and a brand or retailer: a claim on our answer pages, a registration on North Dakota’s pet food register filed in the company’s care, a store name printed in the company’s FDA recalls, or a brand listed under the company’s API engine oil license. Each row says how many records back it, the dates they cover, and links the record.
 
 - **Limits:** A register row shows the company is the registered contact for those products, not that it made each one. A recall row shows the store name was printed in the recall’s product text; it doesn’t prove a current supply deal. Rows cover only their own dates. An API license row shows the company answers to API for that brand’s oils, not which plant blended them or who owns the brand.
-- **Kept fresh:** Whenever a claim, register or recall read changes; registers are re-read every 6 months
+- **Kept fresh:** Whenever a claim, register or recall read changes; North Dakota’s register is re-read every week, FDA recall records every month
 - **Rights:** Most records are US government work. CC BY covers our rows.
 - **Based on:** 3 public sources, listed in `catalog.json` (`based_on`)
 - **Files:** `data/company-labels.json`, `data/company-labels.csv` · live: https://whoactuallymakes.com/data/company-labels.json
 
-<details><summary>The 11 fields</summary>
+<details><summary>The 13 fields</summary>
 
 | Field | Type | What it holds |
 |---|---|---|
 | `company_slug` | text | The company page this row is on (see the companies file). |
 | `company` | text | The company. For claim rows, the one the record names, which can be a group company. |
 | `label` | text | The store brand or retailer, as we name it. |
+| `label_group` | text | The label this row counts toward: the same as label, except that spellings of one label go together (Kirkland with Kirkland Signature, Costco’s store name with its Kirkland Signature label, Members Mark and Sam’s West with Member’s Mark). |
 | `link_kind` | text | Which kind of record links the company to the label, one of: api-oil-license, claim, fda-recall or state-pet-food-register. |
 | `detail` | text | For a claim, what the record says and the product; for a register row, the registrant name as filed; for a recall row, what the link means; for a license row, the brand names exactly as API lists them. |
 | `count` | number | Claims (1), live registrations (0 = only lapsed ones), recalls that print the store name, or oils listed under the license. |
@@ -133,6 +134,7 @@ One row per link between a company and a brand or retailer: a claim on our answe
 | `record_url` | url | The record: claim evidence (separated by “ \| ”), the register listing, or the latest recall. |
 | `read_on` | date | When we read the record. |
 | `company_page` | url | Our company page. |
+| `live` | boolean | false only for a register name whose products have all lapsed; the counts on /makers/ leave those out. |
 
 </details>
 
@@ -169,7 +171,7 @@ Every plant code NHTSA has assigned to a tire factory: the code from the start o
 One row per tire brand on the A to Z: who holds the US tire trademark, who filed its NHTSA recalls, and which factories those recall reports name by plant code, with the years of those recalls.
 
 - **Limits:** A factory named in a recall report made the tires that recall covered, not necessarily every tire of the brand. Owners are the live US trademark registration for tires, or a parent's SEC filing; brands with no recall have no factory here.
-- **Kept fresh:** Recalls weekly, by script, from NHTSA's recall file; trademarks every 90 days by hand
+- **Kept fresh:** Recalls weekly, by script, from NHTSA's recall file; trademarks every 90 days, one record at a time in a browser
 - **Rights:** Recall and plant data are US government work (NHTSA), in the public domain in the US. CC BY covers our compiled file.
 - **Based on:** 3 public sources, listed in `catalog.json` (`based_on`)
 - **Files:** `data/tire-brands.json`, `data/tire-brands.csv` · live: https://whoactuallymakes.com/data/tire-brands.json

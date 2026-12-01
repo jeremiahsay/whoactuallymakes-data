@@ -126,17 +126,17 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2025,"Honda Motor Co., Ltd.",Acura,TLX Type-S,PC,50,15,J,,,US,J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,"Honda Motor Co., Ltd.",Acura,TLX Type-S Perf Tire,PC,55,15,J,,,US,J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,GM LLC,Acura,ZDX,MPV,55,19,M,,,US,,,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,"Honda Motor Co., Ltd.",Acura,ADX AWD,MPV,30,40,M,,,M,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,ADX FWD,MPV,30,40,M,,,M,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,Integra,PC,60,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,Integra,PC,60,,,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,Integra A-Spec,PC,65,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,Integra A-Spec,PC,65,,,,,US,US,IND,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,MDX AWD,MPV,70,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,MDX AWD Type S,MPV,60,,,,,US,J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,MDX FWD,MPV,70,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,RDX AWD,MPV,60,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Honda Motor Co., Ltd.",Acura,RDX AWD A- Spec,MPV,60,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,ADX AWD,MPV,30,40,M,,,M,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,ADX FWD,MPV,30,40,M,,,M,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,Integra,PC,60,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,Integra,PC,60,,,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,Integra A-Spec,PC,65,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,Integra A-Spec,PC,65,,,,,US,US,IND,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,MDX AWD,MPV,70,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,MDX AWD Type S,MPV,60,,,,,US,J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,MDX FWD,MPV,70,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,RDX AWD,MPV,60,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Honda Motor Co., Ltd.",Acura,RDX AWD A- Spec,MPV,60,,,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2020,Hyundai Motor Company,Genesis,G70,PC,5,85,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
 2020,Hyundai Motor Company,Genesis,G80,PC,5,85,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
 2020,Hyundai Motor Company,Genesis,G90,PC,0,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
@@ -172,15 +172,15 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2025,Hyundai Motor Company,Genesis,GV70,MPV,25,70,K,,,US,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Hyundai Motor Company,Genesis,GV70 EV,MPV,17,80,K,,,US,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Hyundai Motor Company,Genesis,GV80,MPV,3,85,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,Hyundai Motor Company,Genesis,G70,PC,5,80,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Hyundai Motor Company,Genesis,G80,PC,3,80,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Hyundai Motor Company,Genesis,G80 EV,PC,1,98,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Hyundai Motor Company,Genesis,G90,PC,2,85,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Hyundai Motor Company,Genesis,GV60,MPV,1,95,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Hyundai Motor Company,Genesis,GV70,MPV,2,85,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Hyundai Motor Company,Genesis,GV70,MPV,26,64,K,,,US,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Hyundai Motor Company,Genesis,GV70 EV,MPV,44,50,K,,,US,K,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Hyundai Motor Company,Genesis,GV80,MPV,3,80,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,Hyundai Motor Company,Genesis,G70,PC,5,80,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Hyundai Motor Company,Genesis,G80,PC,3,80,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Hyundai Motor Company,Genesis,G80 EV,PC,1,98,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Hyundai Motor Company,Genesis,G90,PC,2,85,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Hyundai Motor Company,Genesis,GV60,MPV,1,95,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Hyundai Motor Company,Genesis,GV70,MPV,2,85,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Hyundai Motor Company,Genesis,GV70,MPV,26,64,K,,,US,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Hyundai Motor Company,Genesis,GV70 EV,MPV,44,50,K,,,US,K,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Hyundai Motor Company,Genesis,GV80,MPV,3,80,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2027,Hyundai Motor Company,Genesis,GV80,MPV,1,95,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
 2018,"Nissan North America, Inc",Infiniti,Q50 4 CYL,PC,0,95,J,,,J,G,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,"Nissan North America, Inc",Infiniti,Q50 6 CYL,PC,0,95,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
@@ -237,8 +237,8 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2025,"Nissan North America, Inc",Infiniti,QX50,MPV,10,45,M,30,J,M,J,M,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,"Nissan North America, Inc",Infiniti,QX55,MPV,15,55,M,25,J,M,J,M,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,"Nissan North America, Inc",Infiniti,QX80,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,"Nissan North America, Inc",Infiniti,QX60,MPV,45,,,,,US,J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,"Nissan North America, Inc",Infiniti,QX80,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,"Nissan North America, Inc",Infiniti,QX60,MPV,45,,,,,US,J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,"Nissan North America, Inc",Infiniti,QX80,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2027,"Nissan North America, Inc",Infiniti,QX60,MPV,40,20,M,,,US,J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
 2027,"Nissan North America, Inc",Infiniti,QX65,MPV,45,15,M,,,US,J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
 2027,"Nissan North America, Inc",Infiniti,QX80,MPV,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
@@ -376,21 +376,23 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2025,Kia Motors,Kia,Sportage Hybrid,MPV,1,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Kia Motors,Kia,Sportage PHEV,MPV,0,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Kia Motors,Kia,Telluride,MPV,60,30,K,,,US,K,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,Kia Motors,Kia,Carnival,MPV,2,95,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Carnival Hybrid,MPV,2,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,EV6,MPV,75,20,K,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,EV9,MPV,60,20,K,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,K4,PC,20,45,M,30,K,M,US,M+K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,K5,PC,0,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Niro Electric,MPV,0,75,K,20,CH,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Niro Hybrid,MPV,0,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Seltos,MPV,3,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Sorento,MPV,55,30,K,,,US,US,US+K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Sorento Hybrid,MPV,1,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Sorento PHEV,MPV,1,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Sportage,MPV,55,30,K,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Sportage,MPV,0,95,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Kia Motors,Kia,Sportage Hybrid,MPV,1,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,Kia Motors,Kia,Carnival,MPV,2,95,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Carnival Hybrid,MPV,2,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,EV6,MPV,75,20,K,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,EV9,MPV,60,20,K,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,K4,PC,20,45,M,30,K,M,US,M+K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,K5,PC,0,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Niro Electric,MPV,0,75,K,20,CH,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Niro Hybrid,MPV,0,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Niro Plug-In Hybrid,MPV,0,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Seltos,MPV,3,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Sorento,MPV,55,30,K,,,US,US,US+K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Sorento Hybrid,MPV,1,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Sorento PHEV,MPV,1,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Sportage,MPV,55,30,K,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Sportage,MPV,0,95,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Sportage Hybrid,MPV,1,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Kia Motors,Kia,Sportage PHEV,MPV,1,95,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2027,Kia Motors,Kia,Seltos,MPV,0,90,K,,,K,K,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
 2027,Kia Motors,Kia,Sportage Hybrid,MPV,30,55,K,,,US,M,K,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
 2027,Kia Motors,Kia,Telluride Hybrid,MPV,45,40,K,,,US,K,M,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
@@ -561,33 +563,33 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2025,Toyota,Lexus,TX 500h,MPV,45,40,J,,,US,US+J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Toyota,Lexus,TX 550h+,MPV,25,65,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Toyota,Lexus,UX 300h,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,Toyota,Lexus,ES 350e/500e,PC,0,70,J,30,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,ES 350h,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,GX550,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,IS 350,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,LC 500,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,LC 500 Convertible,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,LS 500,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,LX 600,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,LX 700h,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,NX 250/350,MPV,45,35,J,,,J+CN,J+US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,NX 350,MPV,45,35,J,,,J+CN,J+US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,NX 350h,MPV,45,40,J,,,J+CN,J+US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,NX 450h+,MPV,0,80,J,20,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,RX 350,MPV,55,30,J,,,CN+J,US+J,US+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,RX 350h/500h,MPV,55,25,J,,,CN,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,RX 450h+,MPV,0,85,J,15,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,RZ 350e/450e/550e,MPV,0,80,J,20,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,TX 350,MPV,65,20,J,,,US,US+J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,TX 500h,MPV,50,40,J,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,TX 550h+,MPV,30,60,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Lexus,UX 300h,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,Toyota,Lexus,ES 350e/500e,PC,0,70,J,30,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,ES 350h,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,GX550,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,IS 350,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,LC 500,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,LC 500 Convertible,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,LS 500,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,LX 600,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,LX 700h,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,NX 250/350,MPV,45,35,J,,,J+CN,J+US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,NX 350,MPV,45,35,J,,,J+CN,J+US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,NX 350h,MPV,45,40,J,,,J+CN,J+US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,NX 450h+,MPV,0,80,J,20,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,RX 350,MPV,55,30,J,,,CN+J,US+J,US+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,RX 350h/500h,MPV,55,25,J,,,CN,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,RX 450h+,MPV,0,85,J,15,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,RZ 350e/450e/550e,MPV,0,80,J,20,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,TX 350,MPV,65,20,J,,,US,US+J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,TX 500h,MPV,50,40,J,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,TX 550h+,MPV,30,60,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Lexus,UX 300h,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2020,Lotus Cars Ltd.,Lotus,Evora,PC,0,,,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
 2024,Lotus Cars Ltd.,Lotus,Emira,PC,10,35,UK,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-02/MY2024-AALA-Alphabetical-2.4.25.pdf
 2025,Lotus Cars Ltd.,Lotus,Emira,PC,5,35,UK,25,G,UK,G,G,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Lotus Cars Ltd.,Lotus,Emira V6,PC,10,35,UK,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,Lotus Cars Ltd.,Lotus,Emira,PC,5,35,UK,25,G,UK,G,G,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Lotus Cars Ltd.,Lotus,Emira V6,PC,10,35,UK,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,Lotus Cars Ltd.,Lotus,Emira,PC,5,35,UK,25,G,UK,G,G,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Lotus Cars Ltd.,Lotus,Emira V6,PC,10,35,UK,,,UK,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2018,Mazda Motor Corporation,Mazda,CX-3,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Mazda Motor Corporation,Mazda,CX-5,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Mazda Motor Corporation,Mazda,CX-9,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
@@ -653,17 +655,17 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2025,Mazda Motor Corporation,Mazda,MX-5 Miata,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Mazda Motor Corporation,Mazda,Mazda3,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Mazda Motor Corporation,Mazda,Mazda3,PC,10,65,M,15,J,M,M+J,TH+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,Mazda Motor Corporation,Mazda,CX-30,PC,10,65,M,15,J,M,M+J,TH+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,CX-5,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,CX-50,MPV,65,15,M,15,J,US,M+J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,CX-50 Hybrid,MPV,65,25,M,10,J,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,CX-70 MHEV,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,CX-70 PHEV,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,CX-90 MHEV,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,CX-90 PHEV,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,MX-5 Miata,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,Mazda3,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Mazda Motor Corporation,Mazda,Mazda3,PC,10,70,M,15,J,M,M+J,TH+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,Mazda Motor Corporation,Mazda,CX-30,PC,10,65,M,15,J,M,M+J,TH+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,CX-5,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,CX-50,MPV,65,15,M,15,J,US,M+J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,CX-50 Hybrid,MPV,65,25,M,10,J,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,CX-70 MHEV,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,CX-70 PHEV,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,CX-90 MHEV,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,CX-90 PHEV,MPV,0,90,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,MX-5 Miata,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,Mazda3,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Mazda Motor Corporation,Mazda,Mazda3,PC,10,70,M,15,J,M,M+J,TH+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2020,Polestar,Polestar,PS1 Aut (8vxl) FWD + ERAD,PC,1,40,CH,20,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2020_aala_alpha_1-26-21.pdf
 2021,Polestar,Polestar,PS1 Aut (8vxl) FWD + ERAD,PC,1,40,CH,20,SE,CH,SE,JP,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
 2021,Polestar,Polestar,PS2 (Polestar 2),PC,1,95,CH,5,SE,CH,CH,CH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-04/MY2021-AALA-Alphabetical_4-27-22.pdf
@@ -744,15 +746,18 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2025,Subaru,Subaru,Legacy,PC,50,30,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Subaru,Subaru,Outback,MPV,50,30,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Subaru,Subaru,WRX,PC,0,80,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,Subaru,Subaru,Ascent,MPV,45,30,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Subaru,Subaru,BRZ,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Subaru,Subaru,Crosstrek,MPV,45,35,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Subaru,Subaru,Crosstrek Hybrid,MPV,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Subaru,Subaru,Forester,MPV,50,30,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Subaru,Subaru,Impreza,PC,5,80,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Subaru,Subaru,Outback,MPV,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Subaru,Solterra,MPV,0,70,J,30,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Subaru,Uncharted,MPV,0,75,J,25,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,Subaru,Subaru,Ascent,MPV,45,30,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Subaru,BRZ,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Subaru,Crosstrek,MPV,45,35,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Subaru,Crosstrek Hybrid,MPV,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Subaru,Forester,MPV,50,30,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Subaru,Forester Hybrid,MPV,45,40,J,,,US,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Subaru,Impreza,PC,0,80,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Subaru,Outback,MPV,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Subaru,Solterra,MPV,0,70,J,30,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Subaru,Trailseeker,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Subaru,Uncharted,MPV,0,75,J,25,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Subaru,WRX,PC,0,80,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2018,Toyota,Toyota,4Runner,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Subaru,Toyota,86,PC,0,95,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Toyota,Toyota,Avalon,PC,65,20,J,,,US,US,US+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
@@ -964,39 +969,39 @@ model_year,manufacturer,make,carline,vehicle_type,us_canada_pct,foreign_1_pct,fo
 2025,Toyota,Toyota,Tundra,Truck,55,15,J,15,M,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Toyota,Toyota,Tundra Hybrid,Truck,50,25,J,15,M,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
 2025,Toyota,Toyota,bZ4x,MPV,0,80,J,20,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2025-04/MY2025-AALA-Alphabetical%204_7_2025.pdf
-2026,Toyota,Toyota,4Runner,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,4Runner Hybrid,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,C-HR,MPV,0,70,J,30,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Camry Hybrid,PC,60,25,J,,,US,US+J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Corolla,PC,60,25,J,,,US+J,US+J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Corolla Cross,MPV,60,25,J,,,US,US+BR,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Corolla Cross Hybrid,MPV,55,30,J,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Corolla Hatchback,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Corolla Hybrid,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Crown,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Crown Signia,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,GR Corolla,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Subaru,Toyota,GR86,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,GR86,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Grand Highlander,MPV,65,20,J,,,US,US+J,J+US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Grand Highlander Hybrid,MPV,60,30,J,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Highlander,MPV,65,20,J,,,US,US+J,J+US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Highlander Hybrid,MPV,60,25,J,,,US,US+J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Land Cruiser,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Mirai,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Prius,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Prius PHEV,PC,0,85,J,15,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Rav4 Hybrid,MPV,55,25,J,,,US+CAN/J,US+J,US+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Rav4 PHEV,MPV,0,85,J,15,CH,J+J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Sequoia Hybrid,MPV,50,20,J,15,M,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Sienna HV,MPV,60,25,J,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,BMW AG,Toyota,Supra,PC,0,33,G,26,AT,AT,AT,G,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Tacoma,Truck,40,15,J,35,M,M+M,US,US+J+TH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Tacoma Hybrid,Truck,30,30,J,30,M,M,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Tundra,Truck,55,15,J,15,M,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,Tundra Hybrid,Truck,50,20,J,15,M,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,bZ Woodland,MPV,0,75,J,25,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
-2026,Toyota,Toyota,bZ4x,MPV,0,80,J,20,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf
+2026,Toyota,Toyota,4Runner,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,4Runner Hybrid,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,C-HR,MPV,0,70,J,30,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Camry Hybrid,PC,60,25,J,,,US,US+J,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Corolla,PC,60,25,J,,,US+J,US+J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Corolla Cross,MPV,60,25,J,,,US,US+BR,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Corolla Cross Hybrid,MPV,55,30,J,,,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Corolla Hatchback,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Corolla Hybrid,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Crown,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Crown Signia,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,GR Corolla,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Subaru,Toyota,GR86,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,GR86,PC,0,85,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Grand Highlander,MPV,65,20,J,,,US,US+J,J+US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Grand Highlander Hybrid,MPV,60,30,J,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Highlander,MPV,65,20,J,,,US,US+J,J+US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Highlander Hybrid,MPV,60,25,J,,,US,US+J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Land Cruiser,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Mirai,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Prius,PC,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Prius PHEV,PC,0,85,J,15,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Rav4 Hybrid,MPV,50,30,J,,,US+CAN/J,US+J,US+J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Rav4 PHEV,MPV,0,85,J,15,CH,J+J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Sequoia Hybrid,MPV,50,20,J,15,M,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Sienna HV,MPV,60,25,J,,,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,BMW AG,Toyota,Supra,PC,0,33,G,26,AT,AT,AT,G,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Tacoma,Truck,40,15,J,35,M,M+M,US,US+J+TH,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Tacoma Hybrid,Truck,30,30,J,30,M,M,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Tundra,Truck,55,15,J,15,M,US,US,US,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,Tundra Hybrid,Truck,50,20,J,15,M,US,US,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,bZ Woodland,MPV,0,75,J,25,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
+2026,Toyota,Toyota,bZ4x,MPV,0,80,J,20,CH,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf
 2027,Toyota,Toyota,Land Cruiser,MPV,0,100,J,,,J,J,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2027-AALA-Alphabetical-06-08-26.pdf
 2018,Volvo,Volvo,S60 Aut (8vxl) AWD (T5 AWD),PC,1,25,BE,20,SW,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf
 2018,Volvo,Volvo,S60 Aut (8vxl) AWD (T6 AWD),PC,1,20,BE,20,SW,BE,SW,J,https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/2018_aala_alpha_09102018_0.pdf

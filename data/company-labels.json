@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-20",
- "count": 215,
+ "generated": "2026-12-01",
+ "count": 214,
  "rows": [
   {
    "company_slug": "diamond-pet-foods",
@@ -13,8 +13,10 @@
    "first": "2011-12-09",
    "last": "2012-04-07",
    "record_url": "http://www.fda.gov/Safety/Recalls/ucm303034.htm",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-11-30",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -27,7 +29,9 @@
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productDetail/40627",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -39,8 +43,10 @@
    "first": "2011-12-09",
    "last": "2012-04-07",
    "record_url": "http://www.fda.gov/Safety/Recalls/ucm303034.htm",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-11-30",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -53,7 +59,9 @@
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productDetail/40712 | https://lars.ndda.nd.gov/public/openfile?getDocId=93584",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -66,7 +74,9 @@
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12783",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -78,8 +88,10 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12263",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Tractor Supply",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -91,21 +103,10 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12730",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
-  },
-  {
-   "company_slug": "diamond-pet-foods",
-   "company": "Diamond Pet Foods",
-   "label": "Taste of the Wild",
-   "link_kind": "state-pet-food-register",
-   "detail": "Registered as TASTE OF THE WILD C/O DIAMOND PET FOODS (North Dakota); 0 lapsed",
-   "count": 28,
-   "first": "",
-   "last": "2027-12-31",
-   "record_url": "https://lars.ndda.nd.gov/public/productListing/12239",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Amazon",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -117,34 +118,10 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12237",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
-  },
-  {
-   "company_slug": "diamond-pet-foods",
-   "company": "Diamond Pet Foods",
-   "label": "Walmart",
-   "link_kind": "state-pet-food-register",
-   "detail": "Registered as WALMART INC C/O DIAMOND PET FOODS (North Dakota); 0 lapsed",
-   "count": 12,
-   "first": "",
-   "last": "2027-12-31",
-   "record_url": "https://lars.ndda.nd.gov/public/productListing/13084",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
-  },
-  {
-   "company_slug": "diamond-pet-foods",
-   "company": "Diamond Pet Foods",
-   "label": "Authority Pet Food Company",
-   "link_kind": "state-pet-food-register",
-   "detail": "Registered as AUTHORITY PET FOOD COMPANY C/O DIAMOND PET FOODS (North Dakota); 1 lapsed",
-   "count": 11,
-   "first": "",
-   "last": "2027-12-31",
-   "record_url": "https://lars.ndda.nd.gov/public/productListing/13083",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -156,8 +133,25 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12875",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Mid-States Distributing",
+   "live": true
+  },
+  {
+   "company_slug": "diamond-pet-foods",
+   "company": "Diamond Pet Foods",
+   "label": "Walmart",
+   "link_kind": "state-pet-food-register",
+   "detail": "Registered as WALMART INC C/O DIAMOND PET FOODS (North Dakota); 2 lapsed",
+   "count": 10,
+   "first": "",
+   "last": "2027-12-31",
+   "record_url": "https://lars.ndda.nd.gov/public/productListing/13084",
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Walmart",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -169,8 +163,10 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/15948",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Nutra Nuggets Pet Food",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -182,21 +178,25 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12783",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
    "company": "Diamond Pet Foods",
-   "label": "Simply Nourish Pet Food Company",
+   "label": "Authority Pet Food Company",
    "link_kind": "state-pet-food-register",
-   "detail": "Registered as SIMPLY NOURISH PET FOOD COMPANY C/O DIAMOND PET FOODS (North Dakota); 0 lapsed",
+   "detail": "Registered as AUTHORITY PET FOOD COMPANY C/O DIAMOND PET FOODS (North Dakota); 7 lapsed",
    "count": 5,
    "first": "",
    "last": "2027-12-31",
-   "record_url": "https://lars.ndda.nd.gov/public/productListing/13085",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "record_url": "https://lars.ndda.nd.gov/public/productListing/13083",
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Authority Pet Food Company",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -208,8 +208,10 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12438",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Professional Pet Foods",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -221,8 +223,25 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12439",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Country Value",
+   "live": true
+  },
+  {
+   "company_slug": "diamond-pet-foods",
+   "company": "Diamond Pet Foods",
+   "label": "Simply Nourish Pet Food Company",
+   "link_kind": "state-pet-food-register",
+   "detail": "Registered as SIMPLY NOURISH PET FOOD COMPANY C/O DIAMOND PET FOODS (North Dakota); 2 lapsed",
+   "count": 3,
+   "first": "",
+   "last": "2027-12-31",
+   "record_url": "https://lars.ndda.nd.gov/public/productListing/13085",
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Simply Nourish Pet Food Company",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -234,8 +253,10 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12264",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Sugar Creek Pet Products",
+   "live": true
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -247,8 +268,10 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12821",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Midco Distributing",
+   "live": false
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -260,8 +283,10 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12381",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Nature's Domain Pet Foods",
+   "live": false
   },
   {
    "company_slug": "diamond-pet-foods",
@@ -273,8 +298,10 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12437",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+   "label_group": "Premium Edge Pet Foods",
+   "live": false
   },
   {
    "company_slug": "duracell",
@@ -286,8 +313,10 @@
    "first": "2016-11",
    "last": "",
    "record_url": "https://www.wsbtv.com/news/2-investigates/costco-ceo-shares-tips-with-clark-howard-to-help-you-save-money/465720155/",
-   "read_on": "2026-11-04",
-   "company_page": "https://whoactuallymakes.com/makers/duracell/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/duracell/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "duracell",
@@ -299,8 +328,10 @@
    "first": "2016-11",
    "last": "",
    "record_url": "https://www.wsbtv.com/news/2-investigates/costco-ceo-shares-tips-with-clark-howard-to-help-you-save-money/465720155/",
-   "read_on": "2026-11-04",
-   "company_page": "https://whoactuallymakes.com/makers/duracell/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/duracell/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "first-quality",
@@ -313,7 +344,9 @@
    "last": "",
    "record_url": "https://www.costco.com/p/-/kirkland-signature-diaper-sizes-3-7/4201002177 | https://www.sfidatabase.org/?tab=certificates&sfiLicenseNumber=SFI-01644 | https://forests.org/wp-content/uploads/2022_SFI_StandardsandRules_section6.pdf | https://healthcare.firstquality.com/-/media/project/corporate/sfi-certificate-2024.pdf",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/first-quality/"
+   "company_page": "https://whoactuallymakes.com/makers/first-quality/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "first-quality",
@@ -326,7 +359,9 @@
    "last": "",
    "record_url": "https://www.bloomberg.com/news/articles/2024-12-09/costco-s-cost-popular-kirkland-baby-diapers-are-getting-a-new-supplier | https://fortune.com/article/costco-kirkland-diapers-thinner-parents-outraged/",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/first-quality/"
+   "company_page": "https://whoactuallymakes.com/makers/first-quality/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "georgia-pacific",
@@ -339,7 +374,9 @@
    "last": "",
    "record_url": "https://www.costco.com/p/-/kirkland-signature-bath-tissue-2-ply-380-sheets-30-rolls/100645583 | https://search.fsc.org/en/certificate/a0240000007oyknAAA/ | https://cn.fsc.org/sites/default/files/2026-02/FSC-STD-50-001%20V3-0%20EN%20Use%20of%20the%20FSC%28R%29%20Trademarks%20by%20Certificate%20Holders.pdf",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/georgia-pacific/"
+   "company_page": "https://whoactuallymakes.com/makers/georgia-pacific/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -352,7 +389,9 @@
    "last": "2027-03",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -365,7 +404,9 @@
    "last": "2027-03",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297 | https://www.costco.com/p/-/4000404314",
    "read_on": "2026-11-08",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -378,7 +419,9 @@
    "last": "",
    "record_url": "https://engineoil.api.org/Directory/EolcsProductResults?accountId=-1&brandName=Member",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -391,7 +434,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Mag 1",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -404,7 +449,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Meijer",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -417,7 +464,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Prime Guard",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -430,7 +479,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Mighty Engine Guard",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -443,7 +494,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "ACCEL",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -456,7 +509,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Proline",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -469,7 +524,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "UNO",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -482,7 +539,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Amazon (amazonbasics, Amazon Commercial)",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -495,7 +554,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "SYSTM7",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -508,7 +569,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Unix",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -521,7 +584,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Gold Star",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -534,7 +599,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -547,7 +614,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "PureLube",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -560,7 +629,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Lube King",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -573,7 +644,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Propel",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -586,7 +659,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Do It Best",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -599,7 +674,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Z-1",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -612,7 +689,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "7-Eleven",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -625,7 +704,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Pioneer Premier",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -638,7 +719,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Capital Bulk",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -651,7 +734,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Five Point",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -664,7 +749,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "TEX",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -677,7 +764,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Auto 1",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -690,7 +779,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Lasalle Oil",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -703,7 +794,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Signature Select",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -716,7 +809,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "SpecOil",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -729,7 +824,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Emerald",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -742,7 +839,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Kronos",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -755,7 +854,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "LifeCycle",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -768,7 +869,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Mac Force",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -781,7 +884,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Master Mechanic",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -794,7 +899,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "United Lubricants",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -807,7 +914,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Vic Eagle",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -820,7 +929,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Volotec",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -833,7 +944,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Bobcat",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -846,7 +959,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Choice Guard",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -859,7 +974,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Craftsman",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -872,7 +989,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Doosan",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -885,7 +1004,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "KNT Pro Series",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -898,7 +1019,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Mac Power Plus",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -911,7 +1034,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Mefd 1",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -924,7 +1049,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Motor Supply",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -937,7 +1064,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "TiLube",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -950,7 +1079,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Engine Guard",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -963,7 +1094,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Malibu",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -976,7 +1109,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -989,7 +1124,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "MileGuard",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -1002,7 +1139,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Ridgeline",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -1015,7 +1154,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Rubia",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -1028,7 +1169,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Service The Motor Oil",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -1041,7 +1184,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Tech10",
+   "live": true
   },
   {
    "company_slug": "highline-warren",
@@ -1054,7 +1199,9 @@
    "last": "2027-03-31",
    "record_url": "https://engineoil.api.org/Directory/EolcsResultsDetail?accountId=-1&companyId=10297",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/highline-warren/"
+   "company_page": "https://whoactuallymakes.com/makers/highline-warren/",
+   "label_group": "Winners Circle",
+   "live": true
   },
   {
    "company_slug": "kimberly-clark",
@@ -1067,7 +1214,9 @@
    "last": "",
    "record_url": "https://www.costco.com/p/-/kirkland-signature-facial-tissue-3-ply-84-count-12-pack/100718359 | https://search.fsc.org/en/certificate/a0240000005tFz1AAE/ | https://cn.fsc.org/sites/default/files/2026-02/FSC-STD-50-001%20V3-0%20EN%20Use%20of%20the%20FSC%28R%29%20Trademarks%20by%20Certificate%20Holders.pdf",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/kimberly-clark/"
+   "company_page": "https://whoactuallymakes.com/makers/kimberly-clark/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "kimberly-clark",
@@ -1080,7 +1229,9 @@
    "last": "2025-04",
    "record_url": "https://www.bloomberg.com/news/articles/2024-12-09/costco-s-cost-popular-kirkland-baby-diapers-are-getting-a-new-supplier | https://fortune.com/article/costco-kirkland-diapers-thinner-parents-outraged/ | https://www.marketbeat.com/earnings/reports/2024-10-22-kimberly-clark-co-stock/ | https://www.sec.gov/Archives/edgar/data/55785/000162828026003514/kmb2025q48kex-991.htm | https://www.sec.gov/Archives/edgar/data/55785/000162828026007567/kmb-20251231.htm",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/kimberly-clark/"
+   "company_page": "https://whoactuallymakes.com/makers/kimberly-clark/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "kruger-products",
@@ -1093,7 +1244,9 @@
    "last": "",
    "record_url": "https://www.costco.com/p/-/kirkland-signature-ultra-soft-bath-tissue-2-ply-231-sheets-36-rolls/4000206004 | https://search.fsc.org/en/certificate/a0240000006vI8fAAE/ | https://cn.fsc.org/sites/default/files/2026-02/FSC-STD-50-001%20V3-0%20EN%20Use%20of%20the%20FSC%28R%29%20Trademarks%20by%20Certificate%20Holders.pdf",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/kruger-products/"
+   "company_page": "https://whoactuallymakes.com/makers/kruger-products/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1106,7 +1259,9 @@
    "last": "2024-12",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0115-2025%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1119,7 +1274,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3745aa18-a711-43ed-9bc4-1f087b3c53c0",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1132,7 +1289,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e03dfa65-1a9c-4284-89cf-19ccbaabfa32",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1145,7 +1304,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9f03e11-d11f-43ee-8ed0-9e07d1058f66",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1158,7 +1319,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a50abf26-d6e5-10e4-ea90-a40b96a887e5 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=075010",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1171,7 +1334,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b8ad98e-de76-4f49-3b89-01e9dd5cde16 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=075139",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1184,7 +1349,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8a8986b-1ab4-9da0-71da-42595db08b44",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1197,7 +1364,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74a728e1-9ca1-4219-9427-b503ab0480b4 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=040564",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1210,7 +1379,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1098d0e7-8202-4018-a2d2-b0c80ee58b56",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1223,7 +1394,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd99efd0-4ca4-4dc6-a940-bebd17ac8f8d",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1236,7 +1409,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cff9a730-2241-4e4c-bf6b-a2fa895e2417",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1249,7 +1424,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b84746f-05ab-4f88-b9ae-efb8c5dfc233",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1262,7 +1439,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6293a134-860d-4d12-9e4b-28490f824108",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1275,7 +1454,9 @@
    "last": "2022-10-26",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0014-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Walgreens",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1288,7 +1469,9 @@
    "last": "2021-07-28",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0665-2021%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "AmerisourceBergen",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1301,7 +1484,9 @@
    "last": "2022-09-07",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1472-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "CVS",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1314,7 +1499,9 @@
    "last": "2024-12-18",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0115-2025%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "lnk-international",
@@ -1327,7 +1514,9 @@
    "last": "2019-08-07",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1630-2019%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/lnk-international/"
+   "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
+   "label_group": "Walmart",
+   "live": true
   },
   {
    "company_slug": "misa-imports",
@@ -1340,20 +1529,24 @@
    "last": "",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=17159001000536",
    "read_on": "2026-11-20",
-   "company_page": "https://whoactuallymakes.com/makers/misa-imports/"
+   "company_page": "https://whoactuallymakes.com/makers/misa-imports/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "misa-imports",
    "company": "MISA Imports",
    "label": "Kirkland Signature",
    "link_kind": "claim",
-   "detail": "Imported by: Kirkland Signature tequila (Blanco, Silver, Reposado, Añejo, Cristalino, Extra Añejo)",
+   "detail": "Imported by: Kirkland Signature tequila: Añejo and Silver (2016 approvals)",
    "count": 1,
    "first": "2016-09",
    "last": "",
    "record_url": "https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=16244001000228",
-   "read_on": "2026-11-08",
-   "company_page": "https://whoactuallymakes.com/makers/misa-imports/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/misa-imports/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "misa-imports",
@@ -1366,7 +1559,9 @@
    "last": "",
    "record_url": "https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=12285001000164",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/misa-imports/"
+   "company_page": "https://whoactuallymakes.com/makers/misa-imports/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1379,7 +1574,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5d96078-ba87-4593-b15b-b7a646a8ab10 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077351",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1392,7 +1589,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=651d14d1-c5de-4cb9-9484-b05986e641ac | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212971",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1405,7 +1604,9 @@
    "last": "2022-01",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0355-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1418,7 +1619,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf120a48-cc29-4f40-b70d-415868ac9d3e | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207957",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1431,7 +1634,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4a688aa-02d4-4af6-9a91-ed31679cfaf8 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=078336",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1444,7 +1649,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2074d52e-8c0a-4e69-bfb1-864ffc07e25f | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=076301",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1457,7 +1664,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1534720b-f8f8-4db5-99e0-cfa49acf9299 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=076050",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1470,7 +1679,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5815ab0-cb32-41ce-9a17-1cd87a66cdde | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=075989",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1483,7 +1694,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e53e5fa-fda2-4e3a-8c5a-82435e3d51c3 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211253",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1496,7 +1709,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eb14a311-7918-4c4b-ae05-7606cfb8a4af | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204226",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1509,7 +1724,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a87d5d5-c98b-4dc5-81be-50183342b047 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207193",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1522,7 +1739,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2fee0f32-0bc7-4d98-b5d4-5a7dad1c2a2c | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077349",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1535,7 +1754,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65d8d650-9afc-44f7-9409-a3aa3014d4ab | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=072096",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1548,7 +1769,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=326aabe6-c4ac-4bca-949f-38015dcbaf4e | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202319",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1561,7 +1784,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0abfa2f8-38d0-4bfe-91ff-aa4abde66525 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=091344",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1574,7 +1799,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=010ca7df-1e79-44ea-9171-b9d239f141e1 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=075598",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1587,7 +1814,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2151492-c6bb-42c7-887f-37ef3eab3460 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207602",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1600,7 +1829,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d63cd2ad-18cf-4379-b48e-a487334ad9cc | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=074661",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1613,7 +1844,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33098a72-9146-4547-9d0b-ff28c8c80030 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=090711",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1626,7 +1859,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17f17eb6-ebc3-4a71-9f1b-41e2b5dcf6c1 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206394",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1639,7 +1874,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccee1b99-e58b-4377-9ae8-9f215e2c975d | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=076775",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1652,7 +1889,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb462e10-124e-4ea3-9261-8c1fc7a9e1a6 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077007",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1665,7 +1904,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0888a974-a8ba-4cb3-996f-c8abfcb90a6f | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=090711",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1678,7 +1919,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bfdf3918-3116-4351-b0a8-4c515e2e1f41 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206393",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1691,7 +1934,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9dd4e89-0023-4552-bdd6-1c046ce3bd87 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=076789",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1704,7 +1949,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd1c3493-242c-4981-8561-ebbea938628f | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077007",
    "read_on": "2026-11-05",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1717,7 +1964,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9f4a91c-60a2-4893-88e6-639d24237375 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077351",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1730,7 +1979,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=379756fd-f92d-4773-94fd-2682fcbdfba2 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=078336",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1743,7 +1994,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cbe2880-fea9-4d7b-9e7f-a0c794864a84 | https://api.fda.gov/drug/drugsfda.json?search=application_number:ANDA075077",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1756,7 +2009,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d339aaa2-ae7e-4a79-b687-cf0a3106fad0",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1769,7 +2024,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c6e7a8b-f8ad-4f6b-abb1-5cde86b75c7d | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204226",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1782,7 +2039,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87913038-4b90-40a0-bce5-2d368bd5758c | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207193",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1795,7 +2054,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d444bfc-c5f4-4201-b915-8892e87f2f0a",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1808,7 +2069,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3377092-b00d-4ab0-b62e-acd108dc330c",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1821,7 +2084,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee84ce3-a884-4944-a32b-72e69a1229d4 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202319",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1834,7 +2099,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d05f906-8447-43a1-9460-c6da3f3873c7",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1847,7 +2114,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3db5409d-d772-4bf1-a183-37fbe01d53d6 | https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207602",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1860,7 +2129,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ea1d300-d77a-4262-b74c-583455606a2c",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1873,7 +2144,9 @@
    "last": "",
    "record_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f1048ab-f161-4f4d-a4dc-a9bd01fc534b",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1886,7 +2159,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0586-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kroger",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1899,7 +2174,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0903-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "CVS",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1912,7 +2189,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0583-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Walgreens",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1925,7 +2204,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0906-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Meijer",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1938,7 +2219,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0608-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Rite Aid",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1951,7 +2234,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0593-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "H-E-B",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1964,7 +2249,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0580-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Walmart",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1977,7 +2264,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0912-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Topco",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -1990,7 +2279,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0910-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Target",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2003,7 +2294,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0590-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Dollar General",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2016,7 +2309,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0900-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Amazon",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2029,7 +2324,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0605-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Foodhold USA",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2042,7 +2339,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0909-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Publix",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2055,7 +2354,9 @@
    "last": "2022-01-12",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0337-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "McKesson",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2068,7 +2369,9 @@
    "last": "2020-03-25",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1018-2020%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Shopko",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2081,7 +2384,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0610-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "SuperValu",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2094,7 +2399,9 @@
    "last": "2015-12-30",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0525-2016%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Cardinal Health",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2107,7 +2414,9 @@
    "last": "2018-11-28",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0266-2019%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "DZA Brands",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2120,7 +2429,9 @@
    "last": "2020-03-25",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1012-2020%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Harris Teeter",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2133,7 +2444,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0901-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "BJ's",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2146,7 +2459,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0609-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Better Living Brands (Albertsons)",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2159,7 +2474,9 @@
    "last": "2022-01-12",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0355-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2172,7 +2489,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0618-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Major Pharmaceuticals",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2185,7 +2504,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0902-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Adusa",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2198,7 +2519,9 @@
    "last": "2016-02-03",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0587-2016%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "American Sales Company",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2211,7 +2534,9 @@
    "last": "2015-12-30",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0525-2016%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "AmerisourceBergen",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2224,7 +2549,9 @@
    "last": "2015-12-30",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0525-2016%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Hy-Vee",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2237,7 +2564,9 @@
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0904-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Military exchanges",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2250,7 +2579,9 @@
    "last": "2023-04-12",
    "record_url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0732-2023%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Nestlé (Gerber)",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2263,7 +2594,9 @@
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0581-2022%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Rugby Laboratories",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2276,7 +2609,9 @@
    "last": "2013-11-27",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-004-2014%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Toys R Us",
+   "live": true
   },
   {
    "company_slug": "perrigo",
@@ -2289,7 +2624,9 @@
    "last": "2015-12-30",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0525-2016%22",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/perrigo/"
+   "company_page": "https://whoactuallymakes.com/makers/perrigo/",
+   "label_group": "Wakefern",
+   "live": true
   },
   {
    "company_slug": "saturn-petcare",
@@ -2302,7 +2639,9 @@
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productDetail/8454 | https://lars.ndda.nd.gov/public/openfile?getDocId=111809",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/"
+   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "saturn-petcare",
@@ -2315,33 +2654,24 @@
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productDetail/8457 | https://lars.ndda.nd.gov/public/openfile?getDocId=111809",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/"
+   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "saturn-petcare",
    "company": "Saturn Petcare",
    "label": "Tractor Supply",
    "link_kind": "state-pet-food-register",
-   "detail": "Registered as TRACTOR SUPPLY COMPANY C/O SATURN PETCARE INC (North Dakota); 7 lapsed",
-   "count": 22,
+   "detail": "Registered as TRACTOR SUPPLY COMPANY C/O SATURN PETCARE INC (North Dakota); 18 lapsed",
+   "count": 11,
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12796",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/"
-  },
-  {
-   "company_slug": "saturn-petcare",
-   "company": "Saturn Petcare",
-   "label": "Walmart",
-   "link_kind": "state-pet-food-register",
-   "detail": "Registered as WALMART INC C/O SATURN PETCARE (North Dakota); 0 lapsed",
-   "count": 10,
-   "first": "",
-   "last": "2027-12-31",
-   "record_url": "https://lars.ndda.nd.gov/public/productListing/13202",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
+   "label_group": "Tractor Supply",
+   "live": true
   },
   {
    "company_slug": "saturn-petcare",
@@ -2353,8 +2683,25 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/13101",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
+   "label_group": "Kirkland Signature",
+   "live": true
+  },
+  {
+   "company_slug": "saturn-petcare",
+   "company": "Saturn Petcare",
+   "label": "Walmart",
+   "link_kind": "state-pet-food-register",
+   "detail": "Registered as WALMART INC C/O SATURN PETCARE (North Dakota); 4 lapsed",
+   "count": 6,
+   "first": "",
+   "last": "2027-12-31",
+   "record_url": "https://lars.ndda.nd.gov/public/productListing/13202",
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
+   "label_group": "Walmart",
+   "live": true
   },
   {
    "company_slug": "saturn-petcare",
@@ -2366,8 +2713,10 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/13223",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
+   "label_group": "Dollar Tree (Greenbrier International)",
+   "live": false
   },
   {
    "company_slug": "saturn-petcare",
@@ -2379,8 +2728,10 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12795",
-   "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/"
+   "read_on": "2026-12-01",
+   "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
+   "label_group": "Walmart",
+   "live": false
   },
   {
    "company_slug": "sazerac",
@@ -2393,7 +2744,9 @@
    "last": "",
    "record_url": "https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26201001000325",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2406,7 +2759,9 @@
    "last": "",
    "record_url": "https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=20342001000275 | https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=20342001000264",
    "read_on": "2026-11-08",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2419,7 +2774,9 @@
    "last": "",
    "record_url": "https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26259001000164 | https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26119001000531",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2432,7 +2789,9 @@
    "last": "",
    "record_url": "https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=20301001000116 | https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=17230001000490",
    "read_on": "2026-11-08",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2445,7 +2804,9 @@
    "last": "",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=24215001000477 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=24218001000559",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2458,7 +2819,9 @@
    "last": "2025-05",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=24269001000061 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=25148001000199",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2471,7 +2834,9 @@
    "last": "2026-10",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=25195001000209 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26285001000317",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2484,7 +2849,9 @@
    "last": "2023-08",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23016001000387 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23227001000228",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2497,7 +2864,9 @@
    "last": "",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=24047001000365",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2510,7 +2879,9 @@
    "last": "2022-12",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=22298001000723 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=22335001000549",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2523,7 +2894,9 @@
    "last": "2026-09",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26182001000153 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26259001000230",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2536,7 +2909,9 @@
    "last": "2023-05",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23025001000477 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23129001000581",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2549,7 +2924,9 @@
    "last": "2026-09",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26182001000625 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26259001000228",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2562,7 +2939,9 @@
    "last": "2024-03",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23025001000425 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=24040001000258",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2575,7 +2954,9 @@
    "last": "2026-06",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=25232001000439 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26153001000145",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2588,7 +2969,9 @@
    "last": "2024-01",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23066001000114 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23352001000291",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2601,7 +2984,9 @@
    "last": "",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=21257001000528",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2614,7 +2999,9 @@
    "last": "2026-01",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23073001000354 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=25364001000256",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2627,7 +3014,9 @@
    "last": "2026-10",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26189001000121 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26294001000486",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2640,7 +3029,9 @@
    "last": "2023-12",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23117001000888 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23352001000306",
    "read_on": "2026-11-09",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Member’s Mark",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2653,7 +3044,9 @@
    "last": "",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=12122001000132",
    "read_on": "2026-11-11",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Trader Joe's",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2666,7 +3059,9 @@
    "last": "",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=13347001000028",
    "read_on": "2026-11-11",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Trader Joe's",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2679,7 +3074,9 @@
    "last": "",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=17170001000285",
    "read_on": "2026-11-11",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Trader Joe's",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2692,7 +3089,9 @@
    "last": "2021-06",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=21082001000683 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=21176001000370",
    "read_on": "2026-11-11",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Trader Joe's",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2705,7 +3104,9 @@
    "last": "",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=18199001000112",
    "read_on": "2026-11-11",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Trader Joe's",
+   "live": true
   },
   {
    "company_slug": "sazerac",
@@ -2718,7 +3119,9 @@
    "last": "2023-03",
    "record_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23046001000223 | https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=23072001000216",
    "read_on": "2026-11-11",
-   "company_page": "https://whoactuallymakes.com/makers/sazerac/"
+   "company_page": "https://whoactuallymakes.com/makers/sazerac/",
+   "label_group": "Trader Joe's",
+   "live": true
   },
   {
    "company_slug": "sm-global",
@@ -2731,7 +3134,9 @@
    "last": "2017-10",
    "record_url": "http://www.usga.org/ConformingGolfBall/gball_list.pdf | http://www.usga.org/ConformingGolfBall/gball_list.pdf",
    "read_on": "2026-11-03",
-   "company_page": "https://whoactuallymakes.com/makers/sm-global/"
+   "company_page": "https://whoactuallymakes.com/makers/sm-global/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sm-global",
@@ -2744,7 +3149,9 @@
    "last": "",
    "record_url": "https://www.usga.org/ConformingGolfBall/ | https://www.costco.com/p/-/kirkland-signature-v30-golf-ball-2-dozen/4000291493",
    "read_on": "2026-11-08",
-   "company_page": "https://whoactuallymakes.com/makers/sm-global/"
+   "company_page": "https://whoactuallymakes.com/makers/sm-global/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sm-global",
@@ -2757,7 +3164,9 @@
    "last": "",
    "record_url": "https://www.usga.org/ConformingGolfBall/",
    "read_on": "2026-11-08",
-   "company_page": "https://whoactuallymakes.com/makers/sm-global/"
+   "company_page": "https://whoactuallymakes.com/makers/sm-global/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sm-global",
@@ -2770,7 +3179,9 @@
    "last": "",
    "record_url": "https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.golfmonthly.com/news/costco-kirkland-signature-driver-goes-on-sale",
    "read_on": "2026-11-08",
-   "company_page": "https://whoactuallymakes.com/makers/sm-global/"
+   "company_page": "https://whoactuallymakes.com/makers/sm-global/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sun-products",
@@ -2783,7 +3194,9 @@
    "last": "2012-09",
    "record_url": "https://www.costco.co.uk/mediapermalink/kirkland-msds-page-689476-datasheet",
    "read_on": "2026-11-07",
-   "company_page": "https://whoactuallymakes.com/makers/sun-products/"
+   "company_page": "https://whoactuallymakes.com/makers/sun-products/",
+   "label_group": "Kirkland Signature",
+   "live": true
   },
   {
    "company_slug": "sun-products",
@@ -2796,7 +3209,9 @@
    "last": "2012-08",
    "record_url": "https://www.costco.co.uk/mediapermalink/kirkland-msds-page-997282-datasheet",
    "read_on": "2026-11-07",
-   "company_page": "https://whoactuallymakes.com/makers/sun-products/"
+   "company_page": "https://whoactuallymakes.com/makers/sun-products/",
+   "label_group": "Kirkland Signature",
+   "live": true
   }
  ]
 }

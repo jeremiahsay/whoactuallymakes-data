@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
  "generated": "2026-11-13",
- "count": 140,
+ "count": 141,
  "rows": [
   {
    "from": "General Motors",
@@ -391,7 +391,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Acura",
@@ -443,7 +443,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Kia Corporation",
@@ -690,7 +690,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Geely",
@@ -768,7 +768,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Mitsubishi",
@@ -781,7 +781,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Faygo",
@@ -820,7 +820,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Mitsubishi Motors",
@@ -846,7 +846,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "7UP",
@@ -1145,7 +1145,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Toyota Motor Corporation",
@@ -1158,7 +1158,20 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
+  },
+  {
+   "from": "Toyota Motor Corporation",
+   "from_kind": "company",
+   "link": "makes-or-delivers-for",
+   "to": "Subaru",
+   "to_kind": "brand",
+   "where": "",
+   "share_pct": "",
+   "share_of": "",
+   "as_of": "",
+   "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Subaru",
@@ -1171,7 +1184,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Walgreens",
@@ -1522,7 +1535,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Mazda Motor Corporation",
@@ -1548,7 +1561,7 @@
    "share_of": "",
    "as_of": "",
    "record_title": "NHTSA Part 583 AALA report, model year 2026, listed alphabetically",
-   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "record_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "from": "Subaru Corporation",

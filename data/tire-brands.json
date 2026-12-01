@@ -208,6 +208,7 @@
    "recall_n": 1,
    "units": 4196,
    "note": "The trademark belongs to PT Elangperdana Tyre Industry in Indonesia, which filed Accelera's 2025 recall itself. It also made Zeetex's recalled tires for Zafco.",
+   "note_ev": [],
    "sure": "filer"
   },
   {
@@ -286,6 +287,7 @@
    "recall_n": 3,
    "units": 125874,
    "note": "Recalls filed by PT Multistrada Arah Sarana, the Indonesian maker that once also made Radar tires.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -431,6 +433,7 @@
    "recall_n": 1,
    "units": 673000,
    "note": "One 2024 recall, filed by Wheel Group Holdings, covered AMP tires from several factories: the clearest sign that a brand name alone doesn't tell you the factory.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -476,6 +479,7 @@
    "recall_n": 1,
    "units": 638,
    "note": "The US trademark, registered in November 2025, belongs to Wanli Tire, which filed Aptany's January 2026 recall itself.",
+   "note_ev": [],
    "sure": "filer"
   },
   {
@@ -500,6 +504,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "The mark belongs to The Reinalt-Thomas Corporation, at the same Scottsdale address Discount Tire gives in its recall filing. No Arizonian recall is on file, so no factory is on record.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -524,6 +529,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "Two companies, one name. The US tire mark registered in May 2026 belongs to Zafco Group Holding of Dubai. The Armstrong factories on NHTSA's list are older: Pirelli Armstrong plants in the US, and Armstrong ZE in Pakistan, which no record we found ties to Zafco. No Armstrong recall is on file.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -589,6 +595,7 @@
    "recall_n": 1,
    "units": 8900,
    "note": "The US mark is held by Trademark, LLC of California. Its recalled tires were made at Sentury's plant in Rayong, Thailand.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -613,6 +620,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "The mark belongs to Atturo Tire Corp. No Atturo recall is on file and Atturo registers no factory, so the plant code on the tire is the only way to see who made it.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -720,6 +728,7 @@
    "recall_n": 3,
    "units": 472,
    "note": "Now a Goodyear brand. A 2019 recall names Cooper's plant in England; a 2017 one, filed by the importer Max-Trac, names Vee Rubber in Thailand for Avon Viper Stryke tires.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -789,6 +798,7 @@
    "recall_n": 2,
    "units": 903900,
    "note": "Recalls filed by Michelin North America.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -856,6 +866,7 @@
    "recall_n": 2,
    "units": 454757,
    "note": "Sold by the Big O Tires chain. Both Big O recalls, in 2019 and 2021, were filed by Cooper. The 2019 report names Cooper's plant in Findlay, Ohio; the 2021 one lists many brands together without saying which plant made which.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -1124,6 +1135,7 @@
    "recall_n": 10,
    "units": 37430,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -1446,6 +1458,7 @@
    "recall_n": 19,
    "units": 770824,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -1726,6 +1739,7 @@
    "recall_n": 14,
    "units": 538777,
    "note": "Now a Goodyear brand; Goodyear's 10-K lists it first after its own name. Cooper filed its own recalls until 2021 and Goodyear has filed them since 2025. The reports name Cooper's plants in Ohio, Mississippi and Arkansas, its English plant and a plant in Mexico.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -1794,6 +1808,7 @@
    "recall_n": 1,
    "units": 8169,
    "note": "The trademark belongs to Qingdao Sentury Tire, and the recalled tires came from Sentury's Thai plant: one of the few budget brands where owner and factory are the same group.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -1861,6 +1876,7 @@
    "recall_n": 1,
    "units": 250620,
    "note": "A Giti brand. The recalled tires came from PT Gajah Tunggal in Indonesia.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -1907,6 +1923,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "The mark belongs to Wingfoot Brands LLC, a Goodyear subsidiary at Goodyear's Akron address. No Douglas recall is on file.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -2118,7 +2135,11 @@
    ],
    "recall_n": 7,
    "units": 33092,
-   "note": "Goodyear sold its Dunlop rights for North America, Europe and Oceania to Sumitomo Rubber in May 2025. The recall file shows the split: Goodyear filed the 2010 and 2016 Dunlop recalls, Sumitomo those from 2017 on, and an importer, Trek Tire, one in 2017. The US mark is held by DNA (Housemarks) Limited of the UK.",
+   "note": "Goodyear sold its Dunlop rights in Europe, North America and Oceania for car, truck and other specialty tires to Sumitomo Rubber on 7 May 2025. It kept the Dunlop motorcycle rights in Europe and Oceania and licenses the name back for truck tires in Europe. It made Dunlop car tires for Europe until the end of 2025, and for up to five years from then it supplies certain Dunlop tires to Sumitomo, so a new Dunlop can still be Goodyear-made: the plant code tells you. Both names are in the recall file because the two shared Dunlop in an alliance that ended in 2015: Goodyear filed the 2010 and 2016 Dunlop recalls, Sumitomo those from 2017 on, and an importer, Trek Tire, one in 2017. The US mark is held by DNA (Housemarks) Limited of the UK.",
+   "note_ev": [
+    "ev-sec-gt-10k-2025-dunlop",
+    "ev-sec-gt-8k-2025-dunlop-terms"
+   ],
    "sure": "factory"
   },
   {
@@ -2218,6 +2239,7 @@
    "recall_n": 1,
    "units": 33466,
    "note": "Its 2020 recall was filed by a rubber company of Shaanxi Yanchang Petroleum, and its report names factories in China.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -2393,6 +2415,7 @@
    "recall_n": 5,
    "units": 16768,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -2449,6 +2472,7 @@
    "recall_n": 2,
    "units": 14722,
    "note": "",
+   "note_ev": [],
    "sure": "filer"
   },
   {
@@ -2710,6 +2734,7 @@
    "recall_n": 8,
    "units": 79063,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -2767,6 +2792,7 @@
    "recall_n": 1,
    "units": 541632,
    "note": "Recalled with Prinx tires in 2024 by Prinx Chengshan Tire North America; the report names Prinx Chengshan's plant in Thailand. We found no US trademark for Fortune tires.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -2793,6 +2819,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "The mark belongs to Fullrun Tyre Corp. of China. No Fullway recall is on file.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -2950,6 +2977,7 @@
    "recall_n": 6,
    "units": 111919,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -2976,6 +3004,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "The mark belongs to Zhongce Rubber Group (ZC Rubber), which registers its own factories in China with NHTSA. No Goodride recall is on file.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -3217,6 +3246,7 @@
    "recall_n": 9,
    "units": 272432,
    "note": "One 2019 recall of Goodyear Eagle LS2 tires was filed by Sumitomo Rubber: they were made at a Sumitomo plant in Japan.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -3284,6 +3314,7 @@
    "recall_n": 1,
    "units": 250620,
    "note": "A Giti brand. The 2016 recall names PT Gajah Tunggal in Indonesia as the factory.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -3429,6 +3460,7 @@
    "recall_n": 5,
    "units": 73227,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -3627,6 +3659,7 @@
    "recall_n": 8,
    "units": 628129,
    "note": "The mark belongs to The Asphalt Hercules Tire & Rubber Company, which American Tire Distributors (ATD) bought in 2014; ATD’s filing describes Hercules as a buyer and seller of tires, with no factory. Hercules filed its own recalls until 2015; Cooper filed the 2019 and 2021 ones, and Goodyear the 2024 one.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -3654,6 +3687,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "The mark belongs to The Asphalt Hercules Tire & Rubber Company, at the Huntersville, North Carolina address American Tire Distributors (ATD) gives in its SEC filings. ATD bought Hercules in 2014, and its 2014 filing says Ironman tires are “made by tire manufacturers exclusively for” it, without naming them. No Ironman recall is on file, so no record names a factory.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -3750,6 +3784,7 @@
    "recall_n": 2,
    "units": 214,
    "note": "A Goodyear brand, but a 2017 recall of Kelly truck tires was filed by Sumitomo Rubber USA and names its Buffalo, New York plant, now listed as closed.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -3819,6 +3854,7 @@
    "recall_n": 1,
    "units": 696,
    "note": "The mark belongs to Kenda Rubber of Taiwan. Its 2017 recall names a factory in Thailand registered to Svizz-One, the company that owns the Thunderer mark.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -3913,6 +3949,7 @@
    "recall_n": 4,
    "units": 26102,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -3995,6 +4032,7 @@
    "recall_n": 2,
    "units": 17069,
    "note": "Sentury's own brand: the mark belongs to Qingdao Sentury Tire, and the recalled tires came from its Thai plant.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4025,6 +4063,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "Hankook's second brand. No Laufenn recall is on file.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -4108,6 +4147,7 @@
    "recall_n": 3,
    "units": 496093,
    "note": "Les Schwab filed a 2018 recall of truck tires it had retreaded itself. Its 2019 and 2021 recalls of new Les Schwab tires were filed by Cooper; the 2019 report names Cooper's plant in Findlay, Ohio.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4187,6 +4227,7 @@
    "recall_n": 2,
    "units": 17069,
    "note": "Two owners split the name: Turbo Wholesale Holdings holds the tire mark, Lexani Holdings the wheel and vehicle marks. The recalled tires came from Sentury's Thai plant.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4232,6 +4273,7 @@
    "recall_n": 1,
    "units": 2830,
    "note": "",
+   "note_ev": [],
    "sure": "filer"
   },
   {
@@ -4311,6 +4353,7 @@
    "recall_n": 2,
    "units": 17069,
    "note": "The US mark belongs to Turbo Wholesale Holdings of Irwindale, California, which registers no factory. Both Lionhart recalls, in 2020 and 2023, were filed by Sentury Tire Thailand and name its plant in Rayong.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4488,6 +4531,7 @@
    "recall_n": 5,
    "units": 509823,
    "note": "Goodyear owns the mark. Recalled Mastercraft tires came from Cooper's US plants and from Corporación de Occidente in Mexico.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4545,6 +4589,7 @@
    "recall_n": 1,
    "units": 8900,
    "note": "Mavis-branded tires in the 2023 recall were made at Sentury's Thai plant, beside Lionhart and Lexani. We didn't find a US trademark for Mavis tires.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4789,6 +4834,7 @@
    "recall_n": 13,
    "units": 1941334,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4826,6 +4872,7 @@
    "recall_n": 1,
    "units": 430298,
    "note": "",
+   "note_ev": [],
    "sure": "filer"
   },
   {
@@ -4904,6 +4951,7 @@
    "recall_n": 2,
    "units": 15697,
    "note": "The mark belongs to Tireco, a California importer that registers no factory. Both Tireco recalls, in 2015 and 2016, name Shandong Wanda Boto in China as the plant for Milestar truck tires made from 2013 to 2015. They don't tell you where today's Milestar car tires come from.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4969,6 +5017,7 @@
    "recall_n": 1,
    "units": 8900,
    "note": "The mark belongs to The Reinalt-Thomas Corporation, at Discount Tire's Scottsdale address. Recalled Mohave tires came from Sentury's Thai plant.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -4996,6 +5045,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "Tireco lists Nankang among its brands, but the US mark belongs to Nankang Rubber Tire of Taiwan, which registers its own factories. That's the difference between selling a brand and owning it.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -5024,6 +5074,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -5164,6 +5215,7 @@
    "recall_n": 5,
    "units": 220256,
    "note": "A Toyo brand: Toyo Tire Holdings of Americas filed most of its recalls.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5241,6 +5293,7 @@
    "recall_n": 2,
    "units": 222,
    "note": "The mark belongs to Otani Tire of Thailand, which makes the tires; the recalls were filed by its US importer, Foreign Tire Sales.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5318,6 +5371,7 @@
    "recall_n": 1,
    "units": 79513,
    "note": "Discount Tire filed the 2015 recall itself. Its report gives the plant codes K2 and H2: on NHTSA's list, Kumho Tire's plants in Vietnam and South Korea.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5469,6 +5523,7 @@
    "recall_n": 4,
    "units": 8903,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5547,6 +5602,7 @@
    "recall_n": 2,
    "units": 644998,
    "note": "A Giti brand, made in the 2016 recall at PT Gajah Tunggal in Indonesia.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5628,6 +5684,7 @@
    "recall_n": 2,
    "units": 45492,
    "note": "The mark belongs to Omni United of Singapore. Its makers have changed: the 2012 recall was filed by Multistrada in Indonesia, the 2023 one by Sentury in Thailand.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5747,6 +5804,7 @@
    "recall_n": 2,
    "units": 4622,
    "note": "A Goodyear truck-tire brand now. Cooper's 2016 and 2019 recalls name two factories in China: Prinx Chengshan in Shandong and Qingdao Ge Rui Da.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5850,6 +5908,7 @@
    "recall_n": 2,
    "units": 84481,
    "note": "Sailun owns the mark and registers its own factories with NHTSA. Its 2021 recall also covered RoadX, Blacklion, Blackhawk and Ironhead tires, all from its plant in Vietnam.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5970,6 +6029,7 @@
    "recall_n": 2,
    "units": 43109,
    "note": "Goodyear owns the mark. Recalled Starfire tires came from Cooper's US plant and from Corporación de Occidente in Mexico.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -5996,6 +6056,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "The mark belongs to Svizz-One of Thailand, which also has a factory on NHTSA's list. No Thunderer recall is on file.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -6191,6 +6252,7 @@
    "recall_n": 9,
    "units": 304947,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -6225,6 +6287,7 @@
    "recall_n": 1,
    "units": 389,
    "note": "Its 2025 recall was filed by Sailun Tire Americas. We didn't find a US trademark for it.",
+   "note_ev": [],
    "sure": "filer"
   },
   {
@@ -6291,6 +6354,7 @@
    "recall_n": 1,
    "units": 324,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -6325,6 +6389,7 @@
    "recall_n": 1,
    "units": 799900,
    "note": "Recalls filed by Michelin North America.",
+   "note_ev": [],
    "sure": "filer"
   },
   {
@@ -6390,6 +6455,7 @@
    "recall_n": 1,
    "units": 8900,
    "note": "The mark belongs to American Omni Trading Company; the recalled tires came from Sentury's Thai plant.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -6446,6 +6512,7 @@
    "recall_n": 1,
    "units": 194,
    "note": "Apollo Tires filed its 2024 recall; the report names a plant in Gyöngyöshalász, Hungary.",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -6472,6 +6539,7 @@
    "recall_n": 0,
    "units": 0,
    "note": "The US mark, registered as WEST LAKE, belongs to Zhongce Rubber Group (ZC Rubber) of Hangzhou, China, which also owns Goodride and registers its own tire factories with NHTSA. Tireco lists Westlake among the brands it sells. No Westlake recall is on file, so no record names the plant behind a given tire.",
+   "note_ev": [],
    "sure": "owner"
   },
   {
@@ -6615,6 +6683,7 @@
    "recall_n": 8,
    "units": 35525,
    "note": "",
+   "note_ev": [],
    "sure": "factory"
   },
   {
@@ -6680,6 +6749,7 @@
    "recall_n": 1,
    "units": 31500,
    "note": "Zafco owns the mark, as it does Armstrong; the 2022 recall was filed by PT Elangperdana Tyre Industry in Indonesia, which made the tires.",
+   "note_ev": [],
    "sure": "factory"
   }
  ],
@@ -6878,11 +6948,11 @@
    15
   ],
   [
-   "Indonesia",
+   "China",
    6
   ],
   [
-   "China",
+   "Indonesia",
    6
   ],
   [
@@ -6906,11 +6976,11 @@
    3
   ],
   [
-   "Germany",
+   "Canada",
    2
   ],
   [
-   "Canada",
+   "Germany",
    2
   ],
   [
@@ -6922,7 +6992,7 @@
    1
   ],
   [
-   "Spain",
+   "Italy",
    1
   ],
   [
@@ -6934,15 +7004,15 @@
    1
   ],
   [
-   "Italy",
+   "Serbia",
+   1
+  ],
+  [
+   "Spain",
    1
   ],
   [
    "Turkey",
-   1
-  ],
-  [
-   "Serbia",
    1
   ]
  ],
@@ -7643,6 +7713,48 @@
     "primary": true,
     "cannot_prove": "Who made any one tire sold under the mark.",
     "kind": "registry",
+    "by_hand": false
+   }
+  },
+  "ev-sec-gt-10k-2025-dunlop": {
+   "id": "ev-sec-gt-10k-2025-dunlop",
+   "title": "The Goodyear Tire & Rubber Company, Form 10-K for 2025, filed 10 Feb 2026: Dunlop sold to Sumitomo Rubber",
+   "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm",
+   "archive_url": "https://web.archive.org/web/20261130001113/https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm",
+   "gone_on": null,
+   "quote": "On May 7, 2025, we completed the sale of our rights to the Dunlop brand in Europe, North America and Oceania for consumer, commercial and other specialty tires, together with certain associated intellectual property and other intangible assets, for a purchase price of $526 million to Sumitomo Rubber Industries, Ltd.",
+   "read": "2026-11-22",
+   "doc_date": "2026-02-10",
+   "note": "Notes to the financial statements. Under a transition licence Goodyear made and sold Dunlop consumer tires in Europe until 31 December 2025; under a transition offtake agreement it then sells certain Dunlop consumer tires to Sumitomo Rubber for up to five years; and it licenses the Dunlop name back for commercial tires in Europe. The same report says the global alliance with Sumitomo Rubber was dissolved in 2015, which is why both companies filed Dunlop recalls.",
+   "sha256": "8b63987b93f79ac8e1e0ce4a7ac21408221b67679f419a4d63fb22e0ad6a912f",
+   "source": {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR company filings",
+    "publisher": "U.S. Securities and Exchange Commission (filings written by the company)",
+    "primary": true,
+    "cannot_prove": "Anything the filing doesn't spell out. A list of brands a company supplies doesn't say it makes every product sold under those brands, or which store sells them.",
+    "kind": "filing",
+    "by_hand": false
+   }
+  },
+  "ev-sec-gt-8k-2025-dunlop-terms": {
+   "id": "ev-sec-gt-8k-2025-dunlop-terms",
+   "title": "The Goodyear Tire & Rubber Company, Form 8-K exhibit 99.1, 7 Jan 2025: sale of the Dunlop brand to Sumitomo Rubber",
+   "url": "https://www.sec.gov/Archives/edgar/data/42582/000119312525003018/d912614dex991.htm",
+   "archive_url": "https://web.archive.org/web/20261201025647/https://www.sec.gov/Archives/edgar/data/42582/000119312525003018/d912614dex991.htm",
+   "gone_on": null,
+   "quote": "Goodyear will retain its rights to the Dunlop trademarks for its motorcycle tire businesses in Europe and Oceania.",
+   "read": "2026-12-01",
+   "doc_date": "2025-01-07",
+   "note": "The release also says Goodyear will license the Dunlop name back from Sumitomo Rubber for commercial (truck) tires in Europe on a long-term basis, and that after a transition licence Goodyear will supply certain Dunlop-branded tires to Sumitomo in Europe for five years under a transition offtake agreement, at least 4.5 million tires a year on a take-or-pay basis, which Sumitomo may end after the third year.",
+   "sha256": "36b9581caa6ae8eaa671550d3e45cbc3b307bd733f724f713e8e5684be73270c",
+   "source": {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR company filings",
+    "publisher": "U.S. Securities and Exchange Commission (filings written by the company)",
+    "primary": true,
+    "cannot_prove": "Whether a given Dunlop tire was made by Goodyear or Sumitomo: the DOT plant code on the sidewall says that.",
+    "kind": "filing",
     "by_hand": false
    }
   },

@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
  "generated": "2026-11-29",
- "count": 1185,
+ "count": 1190,
  "rows": [
   {
    "model_year": 2018,
@@ -2049,7 +2049,7 @@
    "final_assembly": "M",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2065,7 +2065,7 @@
    "final_assembly": "M",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2081,7 +2081,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2097,7 +2097,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2113,7 +2113,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2129,7 +2129,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "IND",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2145,7 +2145,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2161,7 +2161,7 @@
    "final_assembly": "US",
    "engine": "J",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2177,7 +2177,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2193,7 +2193,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2209,7 +2209,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2020,
@@ -2785,7 +2785,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2801,7 +2801,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2817,7 +2817,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2833,7 +2833,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2849,7 +2849,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2865,7 +2865,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2881,7 +2881,7 @@
    "final_assembly": "US",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2897,7 +2897,7 @@
    "final_assembly": "US",
    "engine": "K",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -2913,7 +2913,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2027,
@@ -3825,7 +3825,7 @@
    "final_assembly": "US",
    "engine": "J",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -3841,7 +3841,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2027,
@@ -6049,7 +6049,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6065,7 +6065,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6081,7 +6081,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6097,7 +6097,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6113,7 +6113,7 @@
    "final_assembly": "M",
    "engine": "US",
    "transmission": "M+K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6129,7 +6129,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6145,7 +6145,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6161,7 +6161,23 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
+  },
+  {
+   "model_year": 2026,
+   "manufacturer": "Kia Motors",
+   "make": "Kia",
+   "carline": "Niro Plug-In Hybrid",
+   "vehicle_type": "MPV",
+   "us_canada_pct": 0,
+   "foreign_1_pct": 90,
+   "foreign_1_country": "K",
+   "foreign_2_pct": null,
+   "foreign_2_country": "",
+   "final_assembly": "K",
+   "engine": "K",
+   "transmission": "K",
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6177,7 +6193,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6193,7 +6209,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US+K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6209,7 +6225,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6225,7 +6241,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6241,7 +6257,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6257,7 +6273,7 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -6273,7 +6289,23 @@
    "final_assembly": "K",
    "engine": "K",
    "transmission": "K",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
+  },
+  {
+   "model_year": 2026,
+   "manufacturer": "Kia Motors",
+   "make": "Kia",
+   "carline": "Sportage PHEV",
+   "vehicle_type": "MPV",
+   "us_canada_pct": 1,
+   "foreign_1_pct": 95,
+   "foreign_1_country": "K",
+   "foreign_2_pct": null,
+   "foreign_2_country": "",
+   "final_assembly": "K",
+   "engine": "K",
+   "transmission": "K",
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2027,
@@ -9009,7 +9041,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9025,7 +9057,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9041,7 +9073,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9057,7 +9089,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9073,7 +9105,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9089,7 +9121,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9105,7 +9137,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9121,7 +9153,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9137,7 +9169,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9153,7 +9185,7 @@
    "final_assembly": "J+CN",
    "engine": "J+US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9169,7 +9201,7 @@
    "final_assembly": "J+CN",
    "engine": "J+US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9185,7 +9217,7 @@
    "final_assembly": "J+CN",
    "engine": "J+US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9201,7 +9233,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9217,7 +9249,7 @@
    "final_assembly": "CN+J",
    "engine": "US+J",
    "transmission": "US+J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9233,7 +9265,7 @@
    "final_assembly": "CN",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9249,7 +9281,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9265,7 +9297,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9281,7 +9313,7 @@
    "final_assembly": "US",
    "engine": "US+J",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9297,7 +9329,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9313,7 +9345,7 @@
    "final_assembly": "US",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9329,7 +9361,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2020,
@@ -9409,7 +9441,7 @@
    "final_assembly": "UK",
    "engine": "G",
    "transmission": "G",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -9425,7 +9457,7 @@
    "final_assembly": "UK",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2018,
@@ -10481,7 +10513,7 @@
    "final_assembly": "M",
    "engine": "M+J",
    "transmission": "TH+J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10497,7 +10529,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10513,7 +10545,7 @@
    "final_assembly": "US",
    "engine": "M+J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10529,7 +10561,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10545,7 +10577,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10561,7 +10593,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10577,7 +10609,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10593,7 +10625,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10609,7 +10641,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10625,7 +10657,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -10641,7 +10673,7 @@
    "final_assembly": "M",
    "engine": "M+J",
    "transmission": "TH+J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2020,
@@ -11937,7 +11969,7 @@
    "final_assembly": "US",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -11953,7 +11985,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -11969,7 +12001,7 @@
    "final_assembly": "US",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -11985,7 +12017,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -12001,7 +12033,23 @@
    "final_assembly": "US",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
+  },
+  {
+   "model_year": 2026,
+   "manufacturer": "Subaru",
+   "make": "Subaru",
+   "carline": "Forester Hybrid",
+   "vehicle_type": "MPV",
+   "us_canada_pct": 45,
+   "foreign_1_pct": 40,
+   "foreign_1_country": "J",
+   "foreign_2_pct": null,
+   "foreign_2_country": "",
+   "final_assembly": "US",
+   "engine": "J",
+   "transmission": "J",
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -12009,7 +12057,7 @@
    "make": "Subaru",
    "carline": "Impreza",
    "vehicle_type": "PC",
-   "us_canada_pct": 5,
+   "us_canada_pct": 0,
    "foreign_1_pct": 80,
    "foreign_1_country": "J",
    "foreign_2_pct": null,
@@ -12017,7 +12065,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -12033,7 +12081,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -12049,7 +12097,23 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
+  },
+  {
+   "model_year": 2026,
+   "manufacturer": "Toyota",
+   "make": "Subaru",
+   "carline": "Trailseeker",
+   "vehicle_type": "MPV",
+   "us_canada_pct": 0,
+   "foreign_1_pct": 100,
+   "foreign_1_country": "J",
+   "foreign_2_pct": null,
+   "foreign_2_country": "",
+   "final_assembly": "J",
+   "engine": "J",
+   "transmission": "J",
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -12065,7 +12129,23 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
+  },
+  {
+   "model_year": 2026,
+   "manufacturer": "Subaru",
+   "make": "Subaru",
+   "carline": "WRX",
+   "vehicle_type": "PC",
+   "us_canada_pct": 0,
+   "foreign_1_pct": 80,
+   "foreign_1_country": "J",
+   "foreign_2_pct": null,
+   "foreign_2_country": "",
+   "final_assembly": "J",
+   "engine": "J",
+   "transmission": "J",
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2018,
@@ -15457,7 +15537,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15473,7 +15553,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15489,7 +15569,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15505,7 +15585,7 @@
    "final_assembly": "US",
    "engine": "US+J",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15521,7 +15601,7 @@
    "final_assembly": "US+J",
    "engine": "US+J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15537,7 +15617,7 @@
    "final_assembly": "US",
    "engine": "US+BR",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15553,7 +15633,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15569,7 +15649,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15585,7 +15665,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15601,7 +15681,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15617,7 +15697,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15633,7 +15713,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15649,7 +15729,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15665,7 +15745,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15681,7 +15761,7 @@
    "final_assembly": "US",
    "engine": "US+J",
    "transmission": "J+US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15697,7 +15777,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15713,7 +15793,7 @@
    "final_assembly": "US",
    "engine": "US+J",
    "transmission": "J+US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15729,7 +15809,7 @@
    "final_assembly": "US",
    "engine": "US+J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15745,7 +15825,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15761,7 +15841,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15777,7 +15857,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15793,7 +15873,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15801,15 +15881,15 @@
    "make": "Toyota",
    "carline": "Rav4 Hybrid",
    "vehicle_type": "MPV",
-   "us_canada_pct": 55,
-   "foreign_1_pct": 25,
+   "us_canada_pct": 50,
+   "foreign_1_pct": 30,
    "foreign_1_country": "J",
    "foreign_2_pct": null,
    "foreign_2_country": "",
    "final_assembly": "US+CAN/J",
    "engine": "US+J",
    "transmission": "US+J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15825,7 +15905,7 @@
    "final_assembly": "J+J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15841,7 +15921,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15857,7 +15937,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15873,7 +15953,7 @@
    "final_assembly": "AT",
    "engine": "AT",
    "transmission": "G",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15889,7 +15969,7 @@
    "final_assembly": "M+M",
    "engine": "US",
    "transmission": "US+J+TH",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15905,7 +15985,7 @@
    "final_assembly": "M",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15921,7 +16001,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "US",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15937,7 +16017,7 @@
    "final_assembly": "US",
    "engine": "US",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15953,7 +16033,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2026,
@@ -15969,7 +16049,7 @@
    "final_assembly": "J",
    "engine": "J",
    "transmission": "J",
-   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-06/MY2026-AALA-Alphabetical-06-08-26.pdf"
+   "report_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-11/MY2026-AALA-Alphabetical-10-7-26.pdf"
   },
   {
    "model_year": 2027,

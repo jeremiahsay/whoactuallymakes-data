@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,15 +14,15 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18186,
+ "records": 18456,
  "datasets": [
   {
    "id": "claims",
-   "title": "Who makes what: store-brand answers (Kirkland Signature)",
+   "title": "Who makes what: store-brand answers (Kirkland, Member’s Mark, Great Value, Aldi, Trader Joe’s)",
    "short": "Who makes what",
    "what": "Every store-brand product we can answer from a public record, one row per company the record names: the product, the company, what the record says it did (made, bottled, imported, recalled), the stamp, the dates and lots it covers, the words to look for on the label, and links to the records.",
    "limits": "Each row covers only its own dates, lots and region. A label approval names the bottler or importer, not always the distiller; a recall names the recalling firm, usually but not always the maker.",
-   "use": "Powers the Kirkland Signature hub and its answer pages.",
+   "use": "Powers the five store-brand hubs (Kirkland Signature, Member’s Mark, Great Value, Aldi, Trader Joe’s) and their answer pages.",
    "page": "/kirkland-signature/",
    "refresh": "Whenever a claim is added or re-checked; every claim is re-checked within 6 months",
    "keywords": [
@@ -35,7 +35,7 @@
    "rights": "Quoted words belong to their publishers; most records are US government work. CC BY covers our rows.",
    "based_on": [],
    "records": 747,
-   "updated": "2026-11-20",
+   "updated": "2026-12-01",
    "fields": [
     {
      "name": "claim_id",
@@ -243,13 +243,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/claims.json",
-     "bytes": 674289,
-     "sha256": "f2fe1945d7a8fc795bf44afd151c39282c0ee48a8e73b99bacfa8e03f4d96b72"
+     "bytes": 674375,
+     "sha256": "768302707021b2093bd93a2f862a707281d657b0670267b2cb2d16345eff0a42"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/claims.csv",
-     "bytes": 416628,
-     "sha256": "df573197ca7f978ef5e143292fd52e2ef03a6af7f73c67422073f79f00336009"
+     "bytes": 416714,
+     "sha256": "972931a61ffe7e3b0c86dfb8ccb5aee01459f934cde33ddf0de4c7daac11cbec"
     }
    }
   },
@@ -276,7 +276,7 @@
     "https://open.fda.gov/apis/drug/enforcement/"
    ],
    "records": 14,
-   "updated": "2026-11-20",
+   "updated": "2026-12-01",
    "fields": [
     {
      "name": "company_slug",
@@ -364,12 +364,12 @@
      "about": "Dry pet food maker in Meta, Missouri; family-owned since 1970",
      "kirkland_claims": 5,
      "kirkland_products": 3,
-     "register_other_companies": 13,
+     "register_other_companies": 12,
      "fda_recalls": "",
      "fda_recall_store_names": "",
      "plants": 6,
      "page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
-     "last_checked": "2026-11-09",
+     "last_checked": "2026-12-01",
      "next_check": "2027-05-03"
     },
     {
@@ -386,7 +386,7 @@
      "fda_recall_store_names": "",
      "plants": 2,
      "page": "https://whoactuallymakes.com/makers/duracell/",
-     "last_checked": "2026-11-16",
+     "last_checked": "2026-12-01",
      "next_check": "2027-05-04"
     },
     {
@@ -444,13 +444,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/companies.json",
-     "bytes": 8201,
-     "sha256": "98997e2a85d412ce0196d9557a07c5158c591580b56cd1a80f14e77ec8f5feb8"
+     "bytes": 8216,
+     "sha256": "78125111c09e0b5cfe715ac53d7d53ba28f6803e049626af493cd0980aef2850"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/companies.csv",
-     "bytes": 3822,
-     "sha256": "19d15a051e05ac559d2e6be0c67b92e9859baa9055e04984296a3099d40c6ab0"
+     "bytes": 3837,
+     "sha256": "594e13db11e0519dd145c01ae83250a3ae61fa26365c9c75e47c903d3ea54749"
     }
    }
   },
@@ -462,7 +462,7 @@
    "limits": "A register row shows the company is the registered contact for those products, not that it made each one. A recall row shows the store name was printed in the recall’s product text; it doesn’t prove a current supply deal. Rows cover only their own dates. An API license row shows the company answers to API for that brand’s oils, not which plant blended them or who owns the brand.",
    "use": "Powers the register and recall tables on the company pages.",
    "page": "/makers/",
-   "refresh": "Whenever a claim, register or recall read changes; registers are re-read every 6 months",
+   "refresh": "Whenever a claim, register or recall read changes; North Dakota’s register is re-read every week, FDA recall records every month",
    "keywords": [
     "private label",
     "store brand supplier",
@@ -476,8 +476,8 @@
     "https://open.fda.gov/apis/food/enforcement/",
     "https://open.fda.gov/apis/drug/enforcement/"
    ],
-   "records": 215,
-   "updated": "2026-11-20",
+   "records": 214,
+   "updated": "2026-12-01",
    "fields": [
     {
      "name": "company_slug",
@@ -493,6 +493,11 @@
      "name": "label",
      "type": "text",
      "about": "The store brand or retailer, as we name it."
+    },
+    {
+     "name": "label_group",
+     "type": "text",
+     "about": "The label this row counts toward: the same as label, except that spellings of one label go together (Kirkland with Kirkland Signature, Costco’s store name with its Kirkland Signature label, Members Mark and Sam’s West with Member’s Mark)."
     },
     {
      "name": "link_kind",
@@ -533,6 +538,11 @@
      "name": "company_page",
      "type": "url",
      "about": "Our company page."
+    },
+    {
+     "name": "live",
+     "type": "boolean",
+     "about": "false only for a register name whose products have all lapsed; the counts on /makers/ leave those out."
     }
    ],
    "preview": [
@@ -546,8 +556,10 @@
      "first": "2011-12-09",
      "last": "2012-04-07",
      "record_url": "http://www.fda.gov/Safety/Recalls/ucm303034.htm",
-     "read_on": "2026-11-03",
-     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+     "read_on": "2026-11-30",
+     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+     "label_group": "Kirkland Signature",
+     "live": true
     },
     {
      "company_slug": "diamond-pet-foods",
@@ -560,7 +572,9 @@
      "last": "",
      "record_url": "https://lars.ndda.nd.gov/public/productDetail/40627",
      "read_on": "2026-11-03",
-     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+     "label_group": "Kirkland Signature",
+     "live": true
     },
     {
      "company_slug": "diamond-pet-foods",
@@ -572,8 +586,10 @@
      "first": "2011-12-09",
      "last": "2012-04-07",
      "record_url": "http://www.fda.gov/Safety/Recalls/ucm303034.htm",
-     "read_on": "2026-11-03",
-     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+     "read_on": "2026-11-30",
+     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+     "label_group": "Kirkland Signature",
+     "live": true
     },
     {
      "company_slug": "diamond-pet-foods",
@@ -586,7 +602,9 @@
      "last": "",
      "record_url": "https://lars.ndda.nd.gov/public/productDetail/40712 | https://lars.ndda.nd.gov/public/openfile?getDocId=93584",
      "read_on": "2026-11-03",
-     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+     "label_group": "Kirkland Signature",
+     "live": true
     },
     {
      "company_slug": "diamond-pet-foods",
@@ -599,19 +617,21 @@
      "last": "",
      "record_url": "https://lars.ndda.nd.gov/public/productListing/12783",
      "read_on": "2026-11-09",
-     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/"
+     "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
+     "label_group": "Member’s Mark",
+     "live": true
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/company-labels.json",
-     "bytes": 113738,
-     "sha256": "c4b2d0b8398bfa0e8017afbc9de8dd9559d1f66b51ac141f693282c033a3f0ab"
+     "bytes": 124611,
+     "sha256": "877356d7c6ae193992dc8ee11038469b8b76621165ed057d3add4b2458caea00"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/company-labels.csv",
-     "bytes": 71197,
-     "sha256": "08f3476b6692d0974ffb6f1ddb63e0cf872072335862cd33b63a35706c22a73e"
+     "bytes": 75223,
+     "sha256": "eb46f41a956177f5aee7dddf971ded18b63e633336fe866640118f18b683bfe7"
     }
    }
   },
@@ -743,7 +763,7 @@
    "limits": "A factory named in a recall report made the tires that recall covered, not necessarily every tire of the brand. Owners are the live US trademark registration for tires, or a parent's SEC filing; brands with no recall have no factory here.",
    "use": "Powers the tire brands A to Z.",
    "page": "/who-makes-tire-brands/",
-   "refresh": "Recalls weekly, by script, from NHTSA's recall file; trademarks every 90 days by hand",
+   "refresh": "Recalls weekly, by script, from NHTSA's recall file; trademarks every 90 days, one record at a time in a browser",
    "keywords": [
     "tire brands",
     "who makes tires",
@@ -927,8 +947,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-brands.json",
-     "bytes": 236366,
-     "sha256": "d9693461be31193989696ac4b5cd2db7e823ae01620a1455aaee3039ff89ef63"
+     "bytes": 241449,
+     "sha256": "7824f0117b8724268f5d682ec4ed3beb03c61db42aa9a88b2fc530f2c62d0fdc"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-brands.csv",
@@ -1140,13 +1160,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-age.json",
-     "bytes": 37174,
-     "sha256": "4c9b25608a3b625f75d830b249e0ab559af3541cb332d5c897d5fa77a137c1c6"
+     "bytes": 37390,
+     "sha256": "b72835a9088d5fb512f54d77a74fb5fce6d637446f16d064a56dc1c42e878883"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-age.csv",
-     "bytes": 21530,
-     "sha256": "b8dfb8253cb4dc07ef419a6505d6d65856de7c648df9505c410ac50f7c79f4ac"
+     "bytes": 21750,
+     "sha256": "225d54b610e7f0c99e1cb67a4305dff5ce5a775e034ae2a1573f521c63ce91d6"
     }
    }
   },
@@ -1197,6 +1217,7 @@
     "https://api.fda.gov/drug/label.json?search=openfda.manufacturer_name%3AWalgreen+AND+openfda.product_type%3A%22HUMAN+OTC+DRUG%22&limit=1000&skip=0",
     "https://api.fda.gov/food/enforcement.json?search=product_description%3A%22aldi%22",
     "https://api.fda.gov/food/enforcement.json?search=product_description%3A%22lidl%22",
+    "https://api.fda.gov/food/enforcement.json?search=product_description:%22snickers%22&limit=100",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-0011-2020%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-0033-2021%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-0121-2025%22",
@@ -1216,11 +1237,10 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-1788-2016%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2014%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22",
-    "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22",
-    "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2858-2015%22"
+    "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22"
    ],
-   "records": 3158,
-   "updated": "2026-11-30",
+   "records": 3254,
+   "updated": "2026-12-01",
    "fields": [
     {
      "name": "id",
@@ -1358,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2659647,
-     "sha256": "25ef7fcbcbe7bbbeeeb081263eeb33f930d825ae8c0fb228ad43272a9409d6a1"
+     "bytes": 2757271,
+     "sha256": "f7ebee5bced88b9e5bc4ba5adf4defada3cb5226aa86b94e00d520d7b58cfdce"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2239852,
-     "sha256": "cab374fb083033b787905b38eb70029da5df05e096199ed59def9f0a9de5d4f9"
+     "bytes": 2324952,
+     "sha256": "21259ebcd79633ecbb9db6090ad263f81e78a4ad3c925362a0607ce296a5eb95"
     }
    }
   },
@@ -1436,8 +1456,8 @@
     "https://freenotecloth.com/",
     "https://fsc.org/"
    ],
-   "records": 444,
-   "updated": "2026-11-30",
+   "records": 457,
+   "updated": "2026-12-01",
    "fields": [
     {
      "name": "id",
@@ -1534,7 +1554,7 @@
      "terms_read": "Open license. We read it with a script.",
      "terms_checked": "2026-11-15",
      "credit": "",
-     "pulls": "every 182 days in a browser, last not yet | every 365 days in a browser, last 2026-11-17 | every 90 days by script, last 2026-11-19"
+     "pulls": "every 182 days in a browser, last 2026-11-15 | every 365 days in a browser, last 2026-11-17 | every 90 days by script, last 2026-11-19"
     },
     {
      "id": "epa-frs",
@@ -1585,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 494285,
-     "sha256": "03777784178d0e6558e480748b67cc82a0f50891fb9470423d332024216ed397"
+     "bytes": 511587,
+     "sha256": "97f8cd9f5eec4b1e72703eefa7efd25a85905f3bffe702c22eb7efa95188fb21"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
-     "bytes": 201090,
-     "sha256": "ed8256529c8b7aa123b8cc2de78527ff92623c40d34447c10ec76ce99673538f"
+     "bytes": 207730,
+     "sha256": "40c865bcdc2f21a9f0fc27f1f345d5546c2a3808c373e211b625a0c13188811e"
     }
    }
   },
@@ -1611,8 +1631,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 64,
-   "updated": "2026-11-30",
+   "records": 165,
+   "updated": "2026-12-01",
    "fields": [
     {
      "name": "id",
@@ -1667,62 +1687,62 @@
    ],
    "preview": [
     {
-     "id": "c-2026-11-30-goodman-janitrol-1982",
-     "on": "2026-11-30",
-     "kind": "correction",
-     "page": "/goodman-serial-number-lookup/",
-     "what": "Which Janitrol units use the Goodman date code",
-     "was": "The page said older Janitrol furnaces use the Goodman serial code, and described Janitrol only as a Goodman furnace name.",
-     "now": "Only Janitrol units Goodman built do. Goodman bought the Janitrol name in 1982 from another maker in Ohio, so a Janitrol built before then wasn't Goodman's and doesn't use this code. The page's decoder note, brand card and timeline say so, and so does the HVAC serial number lookup.",
-     "why": "Found while reading a published company history (International Directory of Company Histories) for the page's update. The page had it wrong since it went live on 29 November.",
-     "flagged_by": "Our own re-check",
-     "evidence": "https://www.encyclopedia.com/books/politics-and-business-magazines/goodman-holding-company"
-    },
-    {
-     "id": "c-2026-11-23-tire-brands-cooper-texarkana",
-     "on": "2026-11-23",
-     "kind": "correction",
-     "page": "/who-makes-tire-brands/",
-     "what": "The state of Cooper's Texarkana plant",
-     "was": "Cooper's note in the A to Z said its recall reports name Cooper's plants in Ohio, Mississippi and Texas.",
-     "now": "Ohio, Mississippi and Arkansas: NHTSA's plant list puts Cooper's Texarkana plant (code 1UT, printed UT in older reports) in Texarkana, Arkansas.",
-     "why": "Found while writing a Cooper answer for the page. The plant list's state field says Arkansas; the note had it wrong since the page went live on 22 November.",
+     "id": "c-2026-12-01-wine-unreadable-status",
+     "on": "2026-12-01",
+     "kind": "clarification",
+     "page": "/kirkland-signature/wine/",
+     "what": "Why the approval statuses didn't add up",
+     "was": "308 still approved of 324, with 15 surrendered or expired, leaving one unexplained",
+     "now": "The tile now says the last one has no status, because TTB's own page for it returns an error",
+     "why": "We opened that approval again on 1 Dec 2026 and TTB still shows an error page.",
      "flagged_by": "Our own re-check",
      "evidence": ""
     },
     {
-     "id": "c-2026-11-20-usda-egg-pack-date",
-     "on": "2026-11-20",
+     "id": "c-2026-12-01-vwg-vpic-link",
+     "on": "2026-12-01",
      "kind": "update",
-     "page": "/usda-establishment-number-lookup/",
-     "what": "How to read an egg carton's three-digit pack date",
-     "was": "The page said USDA-graded egg cartons show a plant number with P in front, but didn't explain the three-digit number near it.",
-     "now": "A new section quotes the federal grading rule (7 CFR 56.37): the number is the day of the year the eggs were packed. A box turns it into a date and counts the days since.",
-     "why": "Egg cartons were the one pack this page covered without saying how to read the date code on it.",
+     "page": "/who-makes-audi-porsche-bentley-and-lamborghini/",
+     "what": "The link behind the group's plant codes",
+     "was": "The bare decodevinvalues address, which returns no car",
+     "now": "A 2025 Audi WA1 pattern with plant character 2, which NHTSA places in San José Chiapa, Mexico",
+     "why": "Readers could not reproduce the decode from the old link.",
      "flagged_by": "Our own re-check",
      "evidence": ""
     },
     {
-     "id": "c-2026-11-16-laundry-prices-after-tide-coupon",
-     "on": "2026-11-16",
-     "kind": "update",
-     "page": "/kirkland-laundry-detergent/",
-     "what": "Prices after Tide's coupon ended, and a new Kirkland liquid offer",
-     "was": "With Tide's coupon, Tide Original liquid was $19.99 in the warehouse against $18.49 for Kirkland Ultra Clean, and the page said Kirkland's lead was smaller than you'd think.",
-     "now": "Tide Original liquid is back to $24.99 in the warehouse, about 16 cents a load. Kirkland Ultra Clean and Free & Clear are $14.89 until December 20, 2026, about 10 cents a load, so the answer now says Kirkland has been cheaper at every Costco price we've read. Tide Pods Spring Meadow is $31.49 after its offer, and Tide Pods Free & Gentle is $23.99 on a new offer to December 20. The back labels we could open still name no maker, only Costco.",
-     "why": "Tide's coupon ended November 15, which the page's schedule had marked for a re-read of all eight Costco lines and their back-label photos.",
+     "id": "c-2026-12-01-vw-rows-matched",
+     "on": "2026-12-01",
+     "kind": "clarification",
+     "page": "/who-makes-audi-porsche-bentley-and-lamborghini/",
+     "what": "How the NHTSA rows were matched to models",
+     "was": "The table note said each multi-line row was matched to its model by hand against the PDF.",
+     "now": "It says each row was matched one by one against the PDF, and the build still stops on any new one.",
+     "why": "We are making the site's description of its own work consistent with the How we know page.",
      "flagged_by": "Our own re-check",
      "evidence": ""
     },
     {
-     "id": "c-2026-11-16-lakeridge-offer-moved",
-     "on": "2026-11-16",
-     "kind": "update",
-     "page": "/kirkland-signature/mattress/",
-     "what": "Costco's Lakeridge offer moved from the Pillow Top to the Tight Top",
-     "was": "The Pillow Top queen was $899.99 on an offer that ended November 15, 2026, and the Tight Top queen was $949.99 at full price.",
-     "now": "The Pillow Top is back to $999.99 for a queen and $1,199.99 for a king or California king. The Tight Top is $849.99 for a queen and $949.99 for a king or California king until December 20, 2026, so the firm model is the cheaper of the two in every size, and it stays cheaper at regular prices. The Sealy law tag Costco links is the same file as before.",
-     "why": "We re-read both listings at ZIP 98101 the day after the Pillow Top offer ended, as the page's schedule says, and hashed the tag PDF to see if it had changed.",
+     "id": "c-2026-12-01-vs-price-chart-dates",
+     "on": "2026-12-01",
+     "kind": "clarification",
+     "page": "/kirkland-vs-name-brands/",
+     "what": "The dates under the price chart",
+     "was": "Read Nov 30, 2026, the day the page's job ran, with the next check a month out",
+     "now": "The oldest shelf price behind the chart (Nov 5) and the soonest price re-read (Dec 5)",
+     "why": "No price changed. The stamp now says when the prices themselves were read.",
+     "flagged_by": "Our own re-check",
+     "evidence": ""
+    },
+    {
+     "id": "c-2026-12-01-vs-name-brands-duracell-count",
+     "on": "2026-12-01",
+     "kind": "clarification",
+     "page": "/kirkland-vs-name-brands/",
+     "what": "What backs the count of tied pairs",
+     "was": "The opening answer and the first key tile counted every tied pair as resting on a record or a shared FDA number.",
+     "now": "They say that one of the twelve, Duracell, rests only on a news report. The count itself stays twelve of 63.",
+     "why": "The Duracell row carries a Reported stamp, from a 2016 TV segment, and our own rules say a press report alone isn't a record. The tile's wording implied a stronger footing than that row has.",
      "flagged_by": "Our own re-check",
      "evidence": ""
     }
@@ -1730,13 +1750,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/corrections.json",
-     "bytes": 56183,
-     "sha256": "9f977b1be3f1d0f41051e6bc4052a5db63cbca0ce9d32e0c9715caca6c8c2e96"
+     "bytes": 128647,
+     "sha256": "bcab5f85f18b28e4cb4308d2e2cc3dbc5e531ab340335172e42645d12be5f7c9"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/corrections.csv",
-     "bytes": 41558,
-     "sha256": "dada2ec223cfcbac07f026ba131b7123bdb0ea41b6bc384f426047953e263d7d"
+     "bytes": 96324,
+     "sha256": "1a8f832fcd583faaff4c609f5f39d6e57b547c99bf0825e0c7b175a85caf5bda"
     }
    }
   },
@@ -1756,8 +1776,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 134,
-   "updated": "2026-11-30",
+   "records": 141,
+   "updated": "2026-12-01",
    "fields": [
     {
      "name": "id",
@@ -1835,9 +1855,9 @@
      "how": "hand",
      "every_days": 30,
      "once": false,
-     "last": "2026-11-02",
-     "due": "2026-12-02",
-     "result": "7,257 entries; first pull"
+     "last": "2026-12-01",
+     "due": "2026-12-31",
+     "result": "7,264 entries; 188 changes since the previous pull"
     },
     {
      "id": "openfda-leads",
@@ -1851,27 +1871,27 @@
      "result": "18 recalls waiting for review"
     },
     {
-     "id": "kirkland-medicine-labels",
-     "what": "Kirkland medicine labels and FDA approval holders",
-     "source": "DailyMed drug labels",
+     "id": "edgar-ownership",
+     "what": "SEC deal filings by the companies we cite",
+     "source": "SEC EDGAR company filings",
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-11-30",
-     "due": "2026-12-07",
-     "result": "50 Costco labels; 0 to review"
+     "last": "2026-12-01",
+     "due": "2026-12-08",
+     "result": "0 filings waiting for review"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 515706,
-     "sha256": "6b745a7cff528945d8235256057a3e916d1e04e607bad32b08d8a8c4f27bc566"
+     "bytes": 528207,
+     "sha256": "af39fc8f392354f0a63d9cf64f3ac02270215df2fe873290ac67714e51e1b2f3"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 38774,
-     "sha256": "d1cb093ef206b07fc4ddec25fbf7c644817332aa8ed12694fa7bd7ed21827103"
+     "bytes": 41016,
+     "sha256": "fcdf777e74c1bfe331caacd15468e3b477346b50bf420a7a39e77bf1bbff9d1a"
     }
    }
   },
@@ -2059,7 +2079,7 @@
    ],
    "rights": "CC BY covers our table. Product names belong to their owners.",
    "based_on": [],
-   "records": 22,
+   "records": 63,
    "updated": "2026-11-30",
    "fields": [
     {
@@ -2324,7 +2344,7 @@
      "name_brand_label": "",
      "record": "FSC code on the pack",
      "record_covers": "The 3-ply box",
-     "record_date": "2026-02-01",
+     "record_date": "2026-11-05",
      "price_unit": "100 tissues",
      "kirkland_cents": 198.3,
      "name_brand_cents": 245.0,
@@ -2368,13 +2388,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.json",
-     "bytes": 21461,
-     "sha256": "18fa281e94633b14db2eb2f3cd4950c60ccd7491456808b2437b491bf5a61069"
+     "bytes": 67651,
+     "sha256": "9d48c3ac7716fe70a1b5df030a56c889c1a2b7fe4dce34cb5abdc9c02b64794e"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.csv",
-     "bytes": 7931,
-     "sha256": "a77c2c077adf5bce2defd6731f5232d2c37ad95b7b6384fd1c9b6656375fce9d"
+     "bytes": 28393,
+     "sha256": "b08f6535d462d6ff0e281842188d3b47340b15ded8a27de8af43a3d1afa1cf9a"
     }
    }
   },
@@ -2524,8 +2544,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.json",
-     "bytes": 91411,
-     "sha256": "60d376a85e4498354a6abac966379acc6d4627360e8d960acb3ce5c9fdba83fe"
+     "bytes": 91793,
+     "sha256": "af94142f28e486e0fef73c9702b7bc9f1917ccea07e078b2385a6993662ab00d"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.csv",
@@ -2556,8 +2576,8 @@
    "based_on": [
     "https://www.fsis.usda.gov/inspection/establishments/meat-poultry-and-egg-product-inspection-directory"
    ],
-   "records": 7257,
-   "updated": "2026-11-02",
+   "records": 7264,
+   "updated": "2026-12-01",
    "fields": [
     {
      "name": "code",
@@ -2642,7 +2662,7 @@
      "county": "Sibley County",
      "activities": "Egg Product",
      "size": "N / A",
-     "grant_date": "1/28/2026",
+     "grant_date": "2026-01-28",
      "fsis_id": "126740",
      "lat": 44.55444101,
      "lon": -94.20698998
@@ -2658,7 +2678,7 @@
      "county": "Union County",
      "activities": "Egg Product",
      "size": "Small",
-     "grant_date": "12/5/2019",
+     "grant_date": "2019-12-05",
      "fsis_id": "195",
      "lat": 40.657986,
      "lon": -74.18885197
@@ -2674,7 +2694,7 @@
      "county": "Pierce County",
      "activities": "Egg Product",
      "size": "Small",
-     "grant_date": "9/22/2021",
+     "grant_date": "2021-09-22",
      "fsis_id": "126734",
      "lat": 31.30408301,
      "lon": -82.232686
@@ -2682,7 +2702,7 @@
     {
      "code": "G1126A+V1126A",
      "name": "Shepherds Processed Eggs",
-     "trade_names": "",
+     "trade_names": "Muscle Egg",
      "address": "3502 West 6400 South",
      "city": "Spanish Fork",
      "state": "UT",
@@ -2690,38 +2710,38 @@
      "county": "Utah County",
      "activities": "Certification - Export; Egg Product",
      "size": "Small",
-     "grant_date": "1/28/2022",
+     "grant_date": "2022-01-28",
      "fsis_id": "126639",
      "lat": 40.11509701,
-     "lon": -111.737394
+     "lon": -111.73739397
     },
     {
-     "code": "G1126B",
-     "name": "Shepherds Processed Eggs / Muscle Eggs",
-     "trade_names": "Muscle Egg",
-     "address": "3465 West 6400 South",
-     "city": "Spanish Fork",
-     "state": "UT",
-     "postal_code": "84660",
-     "county": "Utah County",
-     "activities": "Egg Product",
-     "size": "Very Small",
-     "grant_date": "1/28/2022",
-     "fsis_id": "6164012",
-     "lat": 40.114139,
-     "lon": -111.737268
+     "code": "G1141+V1141",
+     "name": "Wabash Valley Produce, Inc.",
+     "trade_names": "",
+     "address": "501 S. Chestnut",
+     "city": "Farina",
+     "state": "IL",
+     "postal_code": "62838",
+     "county": "Fayette County",
+     "activities": "Certification - Export; Egg Product",
+     "size": "Small",
+     "grant_date": "2022-03-04",
+     "fsis_id": "8204",
+     "lat": 38.8290086,
+     "lon": -88.77761402
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/usda-establishments.json",
-     "bytes": 1659835,
-     "sha256": "3bfc015d76781f3e5ec0e052a9a8171ff2984844bfedc64016515f19c5b485f1"
+     "bytes": 1672083,
+     "sha256": "5a734b7a5e749f8a6a47c30bf9b0bd89db91661c80a5e674730bde7c48ca33ad"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/usda-establishments.csv",
-     "bytes": 1477653,
-     "sha256": "f864d55a0cdc19da9b21bef08ae26745f897c9a5b524783b875763a01e653681"
+     "bytes": 1489735,
+     "sha256": "4b8c21e2557c889949f4c181b4061b2bb43aa53c595b3f538407082f166fdbd2"
     }
    }
   },
@@ -2748,7 +2768,7 @@
    "based_on": [
     "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
    ],
-   "records": 1185,
+   "records": 1190,
    "updated": "2026-11-29",
    "fields": [
     {
@@ -2907,13 +2927,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.json",
-     "bytes": 530669,
-     "sha256": "32f5e2f04dce14ac36eb7afe81a13d467257932665fe66a3bc621c136486db27"
+     "bytes": 532781,
+     "sha256": "77d85bdbfe28ff8e2a96d3094bd2647730b496ed48a2c9aff74547ddcf95b760"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.csv",
-     "bytes": 171240,
-     "sha256": "681294030d0485c58bb4d33ad2f7ab9e7c2fbe8a85a54f5b4b6144504875c152"
+     "bytes": 171832,
+     "sha256": "053a94f24acfe419e3d4ef2def0028ae1ebd7453fc96d1ed41609b1687fecb01"
     }
    }
   },
@@ -3811,7 +3831,7 @@
    "based_on": [
     "https://www.sec.gov/edgar/search/"
    ],
-   "records": 140,
+   "records": 141,
    "updated": "2026-11-13",
    "fields": [
     {
@@ -3940,13 +3960,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/ownership-links.json",
-     "bytes": 56135,
-     "sha256": "53d4dd28439e8707a088df61598357ff1a2053814ae3508343bc1f3ed22320dd"
+     "bytes": 56544,
+     "sha256": "61493ef0a0ad222017eab23a29b30d0c04b8ddb4b7b5d1584c7f162edf21afe9"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/ownership-links.csv",
-     "bytes": 29367,
-     "sha256": "82726c56df70087b5ac47a52969abf585480f57f2c3be1b13c2ef21136645dd5"
+     "bytes": 29585,
+     "sha256": "f3d1cab6dfe5f6db67f2148f392b3b7a13798740b8d4fd0dad945441253178e6"
     }
    }
   },
