@@ -2,9 +2,9 @@
  "name": "whoactuallymakes-data",
  "id": "https://doi.org/10.5281/zenodo.23920936",
  "title": "Who Actually Makes open data",
- "description": "Who makes store-brand products, from public records. 22 datasets, 18,456 records: Who makes what: store-brand answers (Kirkland, Member’s Mark, Great Value, Aldi, Trader Joe’s); Companies behind store brands (maker pages); Which store labels each company is on record for; Tire plant codes (NHTSA); Tire brands: trademark owner, recall filers and factories; Tire age guidance from tire makers, carmakers and agencies; Evidence records: every quote behind our answers; Sources: the public records we use, and their limits; Corrections log; Update schedule: when each list is checked; Costco diaper prices: every size at every read; Kirkland vs name brands: every pair and its verdict; Car battery date code rules, by brand; USDA meat, poultry and egg plants (FSIS directory); Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on; Insignia model numbers on California's appliance register; Hart, Hyper Tough, Husky and Harbor Freight battery chargers on California's appliance register; Craftsman model numbers and the companies government records name for them; Onn TV model numbers and the manufacturers California's appliance register lists for them; Trader Joe's wine, beer and spirits label approvals (TTB); Who owns which brand: ownership links between brands, companies and their controlling holders; How old are the water heaters in US homes? Ages by state and fuel, 2020.",
+ "description": "Who makes store-brand products, from public records. 22 datasets, 18,468 records: Who makes what: store-brand answers (Kirkland, Member’s Mark, Great Value, Aldi, Trader Joe’s); Companies behind store brands (maker pages); Which store labels each company is on record for; Tire plant codes (NHTSA); Tire brands: trademark owner, recall filers and factories; Tire age guidance from tire makers, carmakers and agencies; Evidence records: every quote behind our answers; Sources: the public records we use, and their limits; Corrections log; Update schedule: when each list is checked; Costco diaper prices: every size at every read; Kirkland vs name brands: every pair and its verdict; Car battery date code rules, by brand; USDA meat, poultry and egg plants (FSIS directory); Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on; Insignia model numbers on California's appliance register; Hart, Hyper Tough, Husky and Harbor Freight battery chargers on California's appliance register; Craftsman model numbers and the companies government records name for them; Onn TV model numbers and the manufacturers California's appliance register lists for them; Trader Joe's wine, beer and spirits label approvals (TTB); Who owns which brand: ownership links between brands, companies and their controlling holders; How old are the water heaters in US homes? Ages by state and fuel, 2020.",
  "homepage": "https://whoactuallymakes.com/data/",
- "version": "2026-12-01",
+ "version": "2026-12-02",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -59,8 +59,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 416714,
-   "hash": "sha256:972931a61ffe7e3b0c86dfb8ccb5aee01459f934cde33ddf0de4c7daac11cbec",
+   "bytes": 416780,
+   "hash": "sha256:598b1da6f279688c8e30ba77aa7c621ef96eb4a19728873c4c76b6dae8e1dc30",
    "schema": {
     "fields": [
      {
@@ -173,7 +173,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 3837,
-   "hash": "sha256:594e13db11e0519dd145c01ae83250a3ae61fa26365c9c75e47c903d3ea54749",
+   "hash": "sha256:46bb2f4113ecdc8cae183b664a060ad3508a43ce9cfaa481dd48e65cae277b92",
    "schema": {
     "fields": [
      {
@@ -538,8 +538,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 21750,
-   "hash": "sha256:225d54b610e7f0c99e1cb67a4305dff5ce5a775e034ae2a1573f521c63ce91d6",
+   "bytes": 21906,
+   "hash": "sha256:a2b83aea86e6fb432134b952a7855a1262cd65f996437e1a5122e1019d36b8fc",
    "schema": {
     "fields": [
      {
@@ -727,8 +727,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 2324952,
-   "hash": "sha256:21259ebcd79633ecbb9db6090ad263f81e78a4ad3c925362a0607ce296a5eb95",
+   "bytes": 2377291,
+   "hash": "sha256:2068da49867427f8fc31d9edb1a5b101de76a2e239d83e98c65cd72fa3db812b",
    "schema": {
     "fields": [
      {
@@ -1006,8 +1006,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 207730,
-   "hash": "sha256:40c865bcdc2f21a9f0fc27f1f345d5546c2a3808c373e211b625a0c13188811e",
+   "bytes": 208205,
+   "hash": "sha256:8de2f292e675979880671fc999edd839e88fca38be7090463f9894f15b2c75a4",
    "schema": {
     "fields": [
      {
@@ -1290,8 +1290,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 96324,
-   "hash": "sha256:1a8f832fcd583faaff4c609f5f39d6e57b547c99bf0825e0c7b175a85caf5bda",
+   "bytes": 99668,
+   "hash": "sha256:0e77a91449c133444e0c411a4a87169f9f63d06d7971e10803306a1814a3a0c9",
    "schema": {
     "fields": [
      {
@@ -1358,8 +1358,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 41016,
-   "hash": "sha256:fcdf777e74c1bfe331caacd15468e3b477346b50bf420a7a39e77bf1bbff9d1a",
+   "bytes": 41134,
+   "hash": "sha256:6bc2b5db211be1d18fe1a7a623260bf1bbb0f5a3cf4e3d8576a3fabd743b5232",
    "schema": {
     "fields": [
      {
@@ -1528,8 +1528,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 28393,
-   "hash": "sha256:b08f6535d462d6ff0e281842188d3b47340b15ded8a27de8af43a3d1afa1cf9a",
+   "bytes": 28912,
+   "hash": "sha256:cb59c29a80a5afbeaca78eaccd9bcafaa26b070f5a2e6ca6ea1dc330d4a51a6e",
    "schema": {
     "fields": [
      {
@@ -1561,6 +1561,11 @@
       "name": "name_brand_owner",
       "type": "string",
       "description": "The company behind the name brand, or the company on its label. Empty if we have no record."
+     },
+     {
+      "name": "name_brand_owner_parent",
+      "type": "string",
+      "description": "The company that owns the name-brand labeler now, when it changed hands after the label was filed (for example Kimberly-Clark for Kenvue Brands LLC since 2 Nov 2026); blank otherwise."
      },
      {
       "name": "verdict",

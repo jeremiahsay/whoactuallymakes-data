@@ -1,8 +1,8 @@
 {
  "schema": "wam-data/v1",
  "generated": "2026-12-01",
- "count": 457,
- "primary": 374,
+ "count": 458,
+ "primary": 375,
  "by_hand": 68,
  "sources": [
   {
@@ -496,8 +496,8 @@
      "how": "hand",
      "every_days": 0,
      "last": null,
-     "due": "2026-12-02",
-     "result": "Not read yet: USDA's site and archive copies refused us on Nov 7",
+     "due": "2026-12-09",
+     "result": "Not read yet: on 2 Dec FSIS's directory page opened in a browser and listed both documentation PDFs, but they showed blank in the viewer and the Wayback Machine could not save them",
      "edition": null,
      "file_url": null,
      "hand_note": "Do this with the next list: save the legend PDF and the data documentation in a browser, then update the letters table and the What we don't know section."
@@ -11312,6 +11312,27 @@
     "automated": true,
     "checked": "2026-11-24",
     "due": "2027-11-24"
+   },
+   "credit": null,
+   "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "owner-pritzker-private-capital",
+   "name": "Pritzker Private Capital website",
+   "short": "Pritzker Private Capital",
+   "publisher": "Pritzker Private Capital",
+   "url": "https://www.ppcpartners.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "Which companies the firm lists as its own portfolio, in its own words.",
+   "cannot_prove": "How much of each company it owns, or who else holds shares; the list names companies, not stakes.",
+   "terms": {
+    "url": "https://www.ppcpartners.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-12-01",
+    "due": "2027-12-01"
    },
    "credit": null,
    "used_for": [],

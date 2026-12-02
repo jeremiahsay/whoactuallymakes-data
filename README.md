@@ -4,7 +4,7 @@
 
 Who makes store-brand products, from public records. Every list behind [Who Actually Makes](https://whoactuallymakes.com/): which company each Kirkland Signature product traces to, the companies behind store brands and the labels they're on record for, every NHTSA tire plant code, what tire makers and carmakers say about tire age, and the evidence, sources, corrections and update schedule behind it all.
 
-**22 datasets · 18,456 records · version 2026-12-01** · JSON and CSV (UTF-8) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Live copy and API: https://whoactuallymakes.com/data/
+**22 datasets · 18,468 records · version 2026-12-02** · JSON and CSV (UTF-8) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Live copy and API: https://whoactuallymakes.com/data/
 
 Each answer on the site carries a stamp (confirmed, documented, reported or unverified) and links to the record it rests on. The evidence file keeps the exact quote, the date it was read and a SHA-256 fingerprint of the document, so anyone can check a row against its source. How the stamps work: https://whoactuallymakes.com/how-we-know/
 
@@ -18,12 +18,12 @@ Each answer on the site carries a stamp (confirmed, documented, reported or unve
 | [Tire plant codes (NHTSA)](#tire-plants) | 1,249 | 2026-11-30 | [JSON](data/tire-plants.json) (150 KB) · [CSV](data/tire-plants.csv) (90 KB) | [/tire-dot-code-lookup/](https://whoactuallymakes.com/tire-dot-code-lookup/) |
 | [Tire brands: trademark owner, recall filers and factories](#tire-brands) | 67 | 2026-11-30 | [JSON](data/tire-brands.json) (236 KB) · [CSV](data/tire-brands.csv) (20 KB) | [/who-makes-tire-brands/](https://whoactuallymakes.com/who-makes-tire-brands/) |
 | [Tire age guidance from tire makers, carmakers and agencies](#tire-age) | 22 | 2026-11-25 | [JSON](data/tire-age.json) (37 KB) · [CSV](data/tire-age.csv) (21 KB) | [/tire-date-code/](https://whoactuallymakes.com/tire-date-code/) |
-| [Evidence records: every quote behind our answers](#evidence) | 3,254 | 2026-12-01 | [JSON](data/evidence.json) (2693 KB) · [CSV](data/evidence.csv) (2270 KB) | [/how-we-know/](https://whoactuallymakes.com/how-we-know/) |
-| [Sources: the public records we use, and their limits](#sources) | 457 | 2026-12-01 | [JSON](data/sources.json) (500 KB) · [CSV](data/sources.csv) (203 KB) | [/sources/](https://whoactuallymakes.com/sources/) |
-| [Corrections log](#corrections) | 165 | 2026-12-01 | [JSON](data/corrections.json) (126 KB) · [CSV](data/corrections.csv) (94 KB) | [/corrections/](https://whoactuallymakes.com/corrections/) |
-| [Update schedule: when each list is checked](#schedule) | 141 | 2026-12-01 | [JSON](data/schedule.json) (516 KB) · [CSV](data/schedule.csv) (40 KB) | [/update-schedule/](https://whoactuallymakes.com/update-schedule/) |
+| [Evidence records: every quote behind our answers](#evidence) | 3,257 | 2026-12-01 | [JSON](data/evidence.json) (2743 KB) · [CSV](data/evidence.csv) (2322 KB) | [/how-we-know/](https://whoactuallymakes.com/how-we-know/) |
+| [Sources: the public records we use, and their limits](#sources) | 458 | 2026-12-01 | [JSON](data/sources.json) (500 KB) · [CSV](data/sources.csv) (203 KB) | [/sources/](https://whoactuallymakes.com/sources/) |
+| [Corrections log](#corrections) | 173 | 2026-12-01 | [JSON](data/corrections.json) (130 KB) · [CSV](data/corrections.csv) (97 KB) | [/corrections/](https://whoactuallymakes.com/corrections/) |
+| [Update schedule: when each list is checked](#schedule) | 141 | 2026-12-02 | [JSON](data/schedule.json) (516 KB) · [CSV](data/schedule.csv) (40 KB) | [/update-schedule/](https://whoactuallymakes.com/update-schedule/) |
 | [Costco diaper prices: every size at every read](#costco-diaper-prices) | 90 | 2026-11-24 | [JSON](data/costco-diaper-prices.json) (28 KB) · [CSV](data/costco-diaper-prices.csv) (13 KB) | [/costco-diapers/](https://whoactuallymakes.com/costco-diapers/) |
-| [Kirkland vs name brands: every pair and its verdict](#kirkland-vs-pairs) | 63 | 2026-11-30 | [JSON](data/kirkland-vs-pairs.json) (66 KB) · [CSV](data/kirkland-vs-pairs.csv) (28 KB) | [/kirkland-vs-name-brands/](https://whoactuallymakes.com/kirkland-vs-name-brands/) |
+| [Kirkland vs name brands: every pair and its verdict](#kirkland-vs-pairs) | 63 | 2026-11-30 | [JSON](data/kirkland-vs-pairs.json) (69 KB) · [CSV](data/kirkland-vs-pairs.csv) (28 KB) | [/kirkland-vs-name-brands/](https://whoactuallymakes.com/kirkland-vs-name-brands/) |
 | [Car battery date code rules, by brand](#battery-date-codes) | 21 | 2026-11-07 | [JSON](data/battery-date-codes.json) (90 KB) · [CSV](data/battery-date-codes.csv) (4 KB) | [/battery-date-code/](https://whoactuallymakes.com/battery-date-code/) |
 | [USDA meat, poultry and egg plants (FSIS directory)](#usda-establishments) | 7,264 | 2026-12-01 | [JSON](data/usda-establishments.json) (1633 KB) · [CSV](data/usda-establishments.csv) (1455 KB) | [/usda-establishment-number-lookup/](https://whoactuallymakes.com/usda-establishment-number-lookup/) |
 | [Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on](#car-origin-filings) | 1,190 | 2026-11-29 | [JSON](data/car-origin-filings.json) (520 KB) · [CSV](data/car-origin-filings.csv) (168 KB) | [/where-is-subaru-made/](https://whoactuallymakes.com/where-is-subaru-made/) |
@@ -390,7 +390,7 @@ One row per pair of a Kirkland Signature product and a name brand: the verdict w
 - **Rights:** CC BY covers our table. Product names belong to their owners.
 - **Files:** `data/kirkland-vs-pairs.json`, `data/kirkland-vs-pairs.csv` · live: https://whoactuallymakes.com/data/kirkland-vs-pairs.json
 
-<details><summary>The 29 fields</summary>
+<details><summary>The 30 fields</summary>
 
 | Field | Type | What it holds |
 |---|---|---|
@@ -400,6 +400,7 @@ One row per pair of a Kirkland Signature product and a name brand: the verdict w
 | `kirkland_product` | text | The Kirkland Signature product. |
 | `name_brand` | text | The name brand it is set against. |
 | `name_brand_owner` | text | The company behind the name brand, or the company on its label. Empty if we have no record. |
+| `name_brand_owner_parent` | text | The company that owns the name-brand labeler now, when it changed hands after the label was filed (for example Kimberly-Clark for Kenvue Brands LLC since 2 Nov 2026); blank otherwise. |
 | `verdict` | text | Our verdict, worked out from the records: Same plant, Same FDA application, Same company, Was, not now, Old record only, Different company or No record yet. |
 | `stamp` | text | How strong the record is: documented or reported. Empty if the verdict rests on no maker claim. |
 | `companies` | text | Companies the Kirkland product is tied to, split by \| when more than one. |

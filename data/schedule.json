@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "last_change": "2026-12-01",
  "cadence_months": {
   "confirmed": 12,
@@ -520,8 +520,8 @@
    "hand_note": "Do this with the next list: save the legend PDF and the data documentation in a browser, then update the letters table and the What we don't know section.",
    "once": true,
    "last": null,
-   "due": "2026-12-02",
-   "result": "Not read yet: USDA's site and archive copies refused us on Nov 7"
+   "due": "2026-12-09",
+   "result": "Not read yet: on 2 Dec FSIS's directory page opened in a browser and listed both documentation PDFs, but they showed blank in the viewer and the Wayback Machine could not save them"
   },
   {
    "id": "sams-toilet-paper-offers",
@@ -5317,6 +5317,14 @@
    "automated_read": "yes"
   },
   {
+   "source": "Pritzker Private Capital website",
+   "publisher": "Pritzker Private Capital",
+   "url": "https://www.ppcpartners.com/",
+   "checked": "2026-12-01",
+   "due": "2027-12-01",
+   "automated_read": "ask"
+  },
+  {
    "source": "Purolator (Mann+Hummel): catalogs",
    "publisher": "Mann+Hummel Purolator Filters LLC",
    "url": "https://www.purolatornow.com/robots.txt",
@@ -6575,7 +6583,7 @@
    "product": "ks-american-vodka",
    "stamp": "documented",
    "next_check": "2027-02-08",
-   "last_check": "2026-11-03",
+   "last_check": "2026-12-01",
    "name": "Kirkland Signature American Vodka",
    "brand": "kirkland-signature",
    "page": "/kirkland-signature/vodka/"
@@ -13887,7 +13895,7 @@
   {
    "path": "/usda-establishment-number-lookup/",
    "changed": "2026-12-01",
-   "next": "2026-12-02",
+   "next": "2026-12-09",
    "tasks": [
     {
      "id": "usda-establishments",
@@ -13897,7 +13905,7 @@
     {
      "id": "usda-legend-read",
      "what": "USDA's letter legend and size bands",
-     "due": "2026-12-02"
+     "due": "2026-12-09"
     },
     {
      "id": "federal-rule-texts",
@@ -14283,7 +14291,7 @@
   },
   {
    "path": "/kirkland-signature/vodka/",
-   "changed": "2026-11-22",
+   "changed": "2026-12-01",
    "next": "2026-12-06",
    "tasks": [
     {
@@ -14415,7 +14423,7 @@
   },
   {
    "path": "/makers/highline-warren/",
-   "changed": "2026-11-20",
+   "changed": "2026-12-01",
    "next": "2026-12-03",
    "tasks": [
     {
@@ -14510,7 +14518,7 @@
   },
   {
    "path": "/makers/first-quality/",
-   "changed": "2026-11-08",
+   "changed": "2026-12-01",
    "next": "2026-12-03",
    "tasks": [
     {
@@ -14532,7 +14540,7 @@
   },
   {
    "path": "/makers/georgia-pacific/",
-   "changed": "2026-11-08",
+   "changed": "2026-12-01",
    "next": "2026-12-03",
    "tasks": [
     {
@@ -14598,7 +14606,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-12-01",
+   "changed": "2026-12-02",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14742,7 +14750,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-12-01",
+   "changed": "2026-12-02",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -15185,7 +15193,7 @@
   },
   {
    "path": "/are-they-the-same-company/",
-   "changed": "2026-11-13",
+   "changed": "2026-12-01",
    "next": "2027-02-27",
    "tasks": [
     {
@@ -16247,7 +16255,7 @@
   },
   {
    "path": "/who-makes-candy-brands/",
-   "changed": "2026-11-30",
+   "changed": "2026-12-01",
    "next": "2027-02-03",
    "tasks": [
     {

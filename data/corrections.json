@@ -4,8 +4,8 @@
  "started": "2026-11-02",
  "count": {
   "correction": 73,
-  "update": 61,
-  "clarification": 31
+  "update": 67,
+  "clarification": 33
  },
  "items": [
   {
@@ -84,6 +84,32 @@
    "why": "The table took the newest date among all of a row's records. It now dates each row by the record it names.",
    "flagged_by": "Our own re-check",
    "event": "we-were-wrong",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-01-vs-kenvue-now-kimberly-clark",
+   "on": "2026-12-01",
+   "kind": "update",
+   "page": "/kirkland-vs-name-brands/",
+   "what": "Who owns Motrin, Tylenol, Zyrtec and the other Kenvue medicines",
+   "was": "Each row named only Kenvue Brands LLC, the company printed on the label",
+   "now": "The rows add that Kenvue has been part of Kimberly-Clark since 2 November 2026, linked to Kimberly-Clark's 8-K; the CSV has a new name_brand_owner_parent column",
+   "why": "Kimberly-Clark also makes Kleenex and Huggies, so two sets of pairs on this page now share a parent. Labels filed before the deal still say Kenvue.",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-01-vodka-lofted-is-bardstown",
+   "on": "2026-12-01",
+   "kind": "clarification",
+   "page": "/kirkland-signature/vodka/",
+   "what": "Who Lofted Spirits is",
+   "was": "The page gave Lofted Spirits as the name on one 2026 label without saying who that is",
+   "now": "It explains that Lofted Spirits is The Bardstown Bourbon Company's newer name, and that Pritzker Private Capital lists it among its companies",
+   "why": "A reader holding a bottle that says Lofted could not tie it to the approval holder before.",
+   "flagged_by": "Our own re-check",
+   "event": "none",
    "evidence": []
   },
   {
@@ -659,6 +685,19 @@
    "evidence": []
   },
   {
+   "id": "c-2026-12-01-hub-walgreens-pessina",
+   "on": "2026-12-01",
+   "kind": "update",
+   "page": "/are-they-the-same-company/",
+   "event": "better-record",
+   "flagged_by": "Our own re-check",
+   "what": "Who owns Walgreens, in the CVS and Walgreens row",
+   "was": "Owned through funds managed by Sycamore Partners, with no other owner named",
+   "now": "Adds Stefano Pessina, who is on the list of 5% owners Walgreens filed in federal court on 13 February 2026",
+   "why": "Our CVS and Walgreens page already named him from that filing; the hub row now matches it.",
+   "evidence": []
+  },
+  {
    "on": "2026-12-01",
    "flagged_by": "Our own re-check",
    "event": "we-were-wrong",
@@ -669,6 +708,19 @@
    "was": "This page said a typo fix is logged in public like every other correction.",
    "now": "It matches the corrections page: count and link fixes are logged, typo and layout fixes that don't change meaning are not.",
    "why": "Three of our trust pages gave two different rules. We kept the one the log actually follows.",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-01-highline-owner-ppc",
+   "on": "2026-12-01",
+   "kind": "update",
+   "page": "/makers/highline-warren/",
+   "what": "Who owns Highline Warren",
+   "was": "No owner given",
+   "now": "Pritzker Private Capital, which lists it among its companies as of 31 Dec 2025; the firm publishes no stake",
+   "why": "Highline Warren's own site doesn't say. The owner's companies page does, so that's the record we cite.",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
    "evidence": []
   },
   {
@@ -685,6 +737,19 @@
    "evidence": []
   },
   {
+   "id": "c-2026-12-01-gp-owner-koch",
+   "on": "2026-12-01",
+   "kind": "update",
+   "page": "/makers/georgia-pacific/",
+   "what": "Who owns Georgia-Pacific",
+   "was": "Not said on the page",
+   "now": "Koch, Inc., in Georgia-Pacific's own words on its About page",
+   "why": "A reader comparing paper brands should see the parent company; we read GP's page on 1 Dec 2026.",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
+   "evidence": []
+  },
+  {
    "id": "c-2026-12-01-genesis-vpic-link",
    "on": "2026-12-01",
    "kind": "update",
@@ -693,6 +758,19 @@
    "was": "Its link was NHTSA's decoder address with no code in it",
    "now": "The link decodes JN8 and returns Make: NISSAN, INFINITI, the words quoted",
    "why": "Same fix as on the Infiniti page; this page shows that record too.",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-01-first-quality-henkel-record",
+   "on": "2026-12-01",
+   "kind": "update",
+   "page": "/makers/first-quality/",
+   "what": "The 2025 Henkel purchase",
+   "was": "Mentioned in the text with no record beside it, and the release it relies on linked at an address First Quality has since moved",
+   "now": "A fact line with Henkel's closing notice (closed 1 April 2025) and First Quality's own release at its new address",
+   "why": "The purchase was only backed on our Sun Products page. Both companies' own announcements now sit on this one.",
    "flagged_by": "Our own re-check",
    "event": "better-record",
    "evidence": []
@@ -708,6 +786,19 @@
    "was": "Both rows read “Since Nov 2016”, as if Duracell had made Kirkland AA and AAA batteries from then on.",
    "now": "They read “Reported Nov 2016”: the month of the WSB-TV report, which is the only record we have.",
    "why": "The page itself says we can't tell whether Duracell still makes them. A start date with no end implied a continuing tie that no record supports.",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-01-duracell-owner-berkshire",
+   "on": "2026-12-01",
+   "kind": "update",
+   "page": "/makers/duracell/",
+   "what": "Who owns Duracell",
+   "was": "The page didn't name Berkshire Hathaway",
+   "now": "Berkshire Hathaway, whose subsidiary list for 2025, filed with the SEC, includes Duracell Manufacturing LLC and The Duracell Company",
+   "why": "We rechecked the exhibit at the SEC on 1 Dec 2026 before adding it.",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
    "evidence": []
   },
   {
@@ -916,6 +1007,19 @@
    "was": "Shares worked out from 491 filed versions in the June 2026 report.",
    "now": "They come from the 496 versions in NHTSA's October reissue; each share moves by less than half a point.",
    "why": "NHTSA replaced its 2026 file. The hub reads the same rows as the brand pages, so it moved with them.",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-01-candy-newest-change",
+   "on": "2026-12-01",
+   "kind": "clarification",
+   "page": "/who-makes-candy-brands/",
+   "what": "The line on recent changes of ownership",
+   "was": "Called Nestlé's 2018 exit the biggest recent change, with nothing newer",
+   "now": "Names Nestlé's 2018 sale as the biggest in years and adds the newest on record, Hershey buying Sour Strips on 8 November 2024",
+   "why": "Eight years is a stretch for recent. Hershey's 10-K for 2025 gives the Sour Strips date.",
+   "flagged_by": "Our own re-check",
+   "event": "none",
    "evidence": []
   },
   {

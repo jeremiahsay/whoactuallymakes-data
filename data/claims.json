@@ -207,9 +207,9 @@
    "variant": "",
    "on_label": "Produced & bottled by Lofted Spirits, Bardstown, KY",
    "summary": "A July 2026 TTB label approval for Kirkland Signature Premium American Vodka is held by The Bardstown Bourbon Company; the label reads \"Produced & bottled by Lofted Spirits, Bardstown, KY\".",
-   "evidence_ids": "ev-ttb-ks-vodka-bardstown-2026",
-   "evidence_urls": "https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26203001000461",
-   "last_checked": "2026-11-03",
+   "evidence_ids": "ev-ttb-ks-vodka-bardstown-2026 | ev-ppc-companies-lofted",
+   "evidence_urls": "https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicFormDisplay&ttbid=26203001000461 | https://www.ppcpartners.com/companies",
+   "last_checked": "2026-12-01",
    "next_check": "2027-02-08",
    "page": "https://whoactuallymakes.com/kirkland-signature/vodka/"
   },

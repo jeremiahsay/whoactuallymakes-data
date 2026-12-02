@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18456,
+ "records": 18468,
  "datasets": [
   {
    "id": "claims",
@@ -243,13 +243,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/claims.json",
-     "bytes": 674375,
-     "sha256": "768302707021b2093bd93a2f862a707281d657b0670267b2cb2d16345eff0a42"
+     "bytes": 674441,
+     "sha256": "170c1d0596a0cc05af90d40dbdf36beca3364e7cbdaf95186a3dcbdc240f7009"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/claims.csv",
-     "bytes": 416714,
-     "sha256": "972931a61ffe7e3b0c86dfb8ccb5aee01459f934cde33ddf0de4c7daac11cbec"
+     "bytes": 416780,
+     "sha256": "598b1da6f279688c8e30ba77aa7c621ef96eb4a19728873c4c76b6dae8e1dc30"
     }
    }
   },
@@ -403,7 +403,7 @@
      "fda_recall_store_names": "",
      "plants": 4,
      "page": "https://whoactuallymakes.com/makers/first-quality/",
-     "last_checked": "2026-11-05",
+     "last_checked": "2026-11-07",
      "next_check": "2027-02-05"
     },
     {
@@ -420,7 +420,7 @@
      "fda_recall_store_names": "",
      "plants": 1,
      "page": "https://whoactuallymakes.com/makers/georgia-pacific/",
-     "last_checked": "2026-11-05",
+     "last_checked": "2026-12-01",
      "next_check": "2027-02-05"
     },
     {
@@ -437,7 +437,7 @@
      "fda_recall_store_names": "",
      "plants": 0,
      "page": "https://whoactuallymakes.com/makers/highline-warren/",
-     "last_checked": "2026-11-09",
+     "last_checked": "2026-12-01",
      "next_check": "2027-05-03"
     }
    ],
@@ -445,12 +445,12 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/companies.json",
      "bytes": 8216,
-     "sha256": "78125111c09e0b5cfe715ac53d7d53ba28f6803e049626af493cd0980aef2850"
+     "sha256": "17f7dec62b6692be88376b8e7a133eda928a9371057466e2ba631ddf8d090f9d"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/companies.csv",
      "bytes": 3837,
-     "sha256": "594e13db11e0519dd145c01ae83250a3ae61fa26365c9c75e47c903d3ea54749"
+     "sha256": "46bb2f4113ecdc8cae183b664a060ad3508a43ce9cfaa481dd48e65cae277b92"
     }
    }
   },
@@ -947,8 +947,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-brands.json",
-     "bytes": 241449,
-     "sha256": "7824f0117b8724268f5d682ec4ed3beb03c61db42aa9a88b2fc530f2c62d0fdc"
+     "bytes": 241695,
+     "sha256": "528c0d9a6220bed0743e4dc451666972b1d46bd13bf3e42aaa785b7ca932a7c4"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-brands.csv",
@@ -1160,13 +1160,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-age.json",
-     "bytes": 37390,
-     "sha256": "b72835a9088d5fb512f54d77a74fb5fce6d637446f16d064a56dc1c42e878883"
+     "bytes": 37544,
+     "sha256": "516d7dbe79a8bac19670eb8e6b9601d8c2f9d888221494515be5ad819df20395"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-age.csv",
-     "bytes": 21750,
-     "sha256": "225d54b610e7f0c99e1cb67a4305dff5ce5a775e034ae2a1573f521c63ce91d6"
+     "bytes": 21906,
+     "sha256": "a2b83aea86e6fb432134b952a7855a1262cd65f996437e1a5122e1019d36b8fc"
     }
    }
   },
@@ -1239,7 +1239,7 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22"
    ],
-   "records": 3254,
+   "records": 3257,
    "updated": "2026-12-01",
    "fields": [
     {
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2757271,
-     "sha256": "f7ebee5bced88b9e5bc4ba5adf4defada3cb5226aa86b94e00d520d7b58cfdce"
+     "bytes": 2809251,
+     "sha256": "c27df0d38519f294258ce92f02b16b7b28355da926e2875a6984aa092b2caef0"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2324952,
-     "sha256": "21259ebcd79633ecbb9db6090ad263f81e78a4ad3c925362a0607ce296a5eb95"
+     "bytes": 2377291,
+     "sha256": "2068da49867427f8fc31d9edb1a5b101de76a2e239d83e98c65cd72fa3db812b"
     }
    }
   },
@@ -1456,7 +1456,7 @@
     "https://freenotecloth.com/",
     "https://fsc.org/"
    ],
-   "records": 457,
+   "records": 458,
    "updated": "2026-12-01",
    "fields": [
     {
@@ -1605,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 511587,
-     "sha256": "97f8cd9f5eec4b1e72703eefa7efd25a85905f3bffe702c22eb7efa95188fb21"
+     "bytes": 512511,
+     "sha256": "0106f6c5fda3bc9da5b12329a4cb0bf27bec632244d43f59045f6c0d218fe981"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
-     "bytes": 207730,
-     "sha256": "40c865bcdc2f21a9f0fc27f1f345d5546c2a3808c373e211b625a0c13188811e"
+     "bytes": 208205,
+     "sha256": "8de2f292e675979880671fc999edd839e88fca38be7090463f9894f15b2c75a4"
     }
    }
   },
@@ -1631,7 +1631,7 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 165,
+   "records": 173,
    "updated": "2026-12-01",
    "fields": [
     {
@@ -1750,13 +1750,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/corrections.json",
-     "bytes": 128647,
-     "sha256": "bcab5f85f18b28e4cb4308d2e2cc3dbc5e531ab340335172e42645d12be5f7c9"
+     "bytes": 133383,
+     "sha256": "5ff94b15a05c0678f4bc1b1e80b3404e87808b42147417ce4be39870724e3b4a"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/corrections.csv",
-     "bytes": 96324,
-     "sha256": "1a8f832fcd583faaff4c609f5f39d6e57b547c99bf0825e0c7b175a85caf5bda"
+     "bytes": 99668,
+     "sha256": "0e77a91449c133444e0c411a4a87169f9f63d06d7971e10803306a1814a3a0c9"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 141,
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "fields": [
     {
      "name": "id",
@@ -1885,13 +1885,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 528207,
-     "sha256": "af39fc8f392354f0a63d9cf64f3ac02270215df2fe873290ac67714e51e1b2f3"
+     "bytes": 528546,
+     "sha256": "a30b5b079ab6f9c42f82854bdf0b545a16d8fecc9b7b4c374894d6a8b21526f5"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 41016,
-     "sha256": "fcdf777e74c1bfe331caacd15468e3b477346b50bf420a7a39e77bf1bbff9d1a"
+     "bytes": 41134,
+     "sha256": "6bc2b5db211be1d18fe1a7a623260bf1bbb0f5a3cf4e3d8576a3fabd743b5232"
     }
    }
   },
@@ -2113,6 +2113,11 @@
      "about": "The company behind the name brand, or the company on its label. Empty if we have no record."
     },
     {
+     "name": "name_brand_owner_parent",
+     "type": "text",
+     "about": "The company that owns the name-brand labeler now, when it changed hands after the label was filed (for example Kimberly-Clark for Kenvue Brands LLC since 2 Nov 2026); blank otherwise."
+    },
+    {
      "name": "verdict",
      "type": "text",
      "about": "Our verdict, worked out from the records: Same plant, Same FDA application, Same company, Was, not now, Old record only, Different company or No record yet."
@@ -2236,6 +2241,7 @@
      "kirkland_product": "Kirkland AA and AAA batteries",
      "name_brand": "Duracell",
      "name_brand_owner": "Duracell",
+     "name_brand_owner_parent": "",
      "verdict": "Same company",
      "stamp": "reported",
      "companies": "Duracell",
@@ -2267,6 +2273,7 @@
      "kirkland_product": "Kirkland Decaf House Blend",
      "name_brand": "Starbucks",
      "name_brand_owner": "Starbucks",
+     "name_brand_owner_parent": "",
      "verdict": "Same company",
      "stamp": "documented",
      "companies": "Starbucks",
@@ -2298,6 +2305,7 @@
      "kirkland_product": "Kirkland bourbon",
      "name_brand": "Buffalo Trace",
      "name_brand_owner": "Sazerac",
+     "name_brand_owner_parent": "",
      "verdict": "Same company",
      "stamp": "documented",
      "companies": "Buffalo Trace Distillery",
@@ -2329,6 +2337,7 @@
      "kirkland_product": "Kirkland 3-ply facial tissue",
      "name_brand": "Kleenex",
      "name_brand_owner": "Kimberly-Clark",
+     "name_brand_owner_parent": "",
      "verdict": "Same company",
      "stamp": "documented",
      "companies": "Kimberly-Clark",
@@ -2360,6 +2369,7 @@
      "kirkland_product": "Kirkland cranberry juice",
      "name_brand": "Ocean Spray",
      "name_brand_owner": "Ocean Spray",
+     "name_brand_owner_parent": "",
      "verdict": "Same company",
      "stamp": "documented",
      "companies": "Ocean Spray",
@@ -2388,13 +2398,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.json",
-     "bytes": 67651,
-     "sha256": "9d48c3ac7716fe70a1b5df030a56c889c1a2b7fe4dce34cb5abdc9c02b64794e"
+     "bytes": 70225,
+     "sha256": "465db1040cf35c6da1e3bb036f009a2060ff336fd18ac0b99d83397b61c6871e"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.csv",
-     "bytes": 28393,
-     "sha256": "b08f6535d462d6ff0e281842188d3b47340b15ded8a27de8af43a3d1afa1cf9a"
+     "bytes": 28912,
+     "sha256": "cb59c29a80a5afbeaca78eaccd9bcafaa26b070f5a2e6ca6ea1dc330d4a51a6e"
     }
    }
   },
@@ -2544,8 +2554,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.json",
-     "bytes": 91793,
-     "sha256": "af94142f28e486e0fef73c9702b7bc9f1917ccea07e078b2385a6993662ab00d"
+     "bytes": 92063,
+     "sha256": "c6aad0b960af85437a3c7ed8bfdf82740e7897073a59c42d395c3200fcb0c790"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.csv",
