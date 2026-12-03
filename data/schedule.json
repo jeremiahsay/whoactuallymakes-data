@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "last_change": "2026-12-01",
  "cadence_months": {
   "confirmed": 12,
@@ -14606,7 +14606,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-12-02",
+   "changed": "2026-12-03",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14750,7 +14750,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-12-02",
+   "changed": "2026-12-03",
    "next": "2027-11-08",
    "tasks": [
     {

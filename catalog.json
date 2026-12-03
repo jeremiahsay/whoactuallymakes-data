@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2809251,
-     "sha256": "c27df0d38519f294258ce92f02b16b7b28355da926e2875a6984aa092b2caef0"
+     "bytes": 2834091,
+     "sha256": "99de46b177e59a0de821af37532356f675c96045e26770baa0f3fd41b8b339ed"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2377291,
-     "sha256": "2068da49867427f8fc31d9edb1a5b101de76a2e239d83e98c65cd72fa3db812b"
+     "bytes": 2402481,
+     "sha256": "4b1c31e8f12ff00ba3d63222e3453522e456d2a0e02b816f5b0243b856b5c39d"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 141,
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "fields": [
     {
      "name": "id",
@@ -1886,7 +1886,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
      "bytes": 528546,
-     "sha256": "a30b5b079ab6f9c42f82854bdf0b545a16d8fecc9b7b4c374894d6a8b21526f5"
+     "sha256": "b3b20517bf4b8efbd212d4876fe6f56aeab22da3e6893183f6bd7da5501a39e8"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
@@ -2554,8 +2554,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.json",
-     "bytes": 92063,
-     "sha256": "c6aad0b960af85437a3c7ed8bfdf82740e7897073a59c42d395c3200fcb0c790"
+     "bytes": 92587,
+     "sha256": "2f363e45e55973d46429a09aecaf969a623e8b0603ac5963f452680b8449c696"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.csv",
