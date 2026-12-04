@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -1120,7 +1120,7 @@
      "summary": "",
      "source_titles": "Nokian Tyres: how long do tires last?",
      "source_urls": "https://na.nokiantyres.com/tips/tire-care-and-maintenance/how-long-do-tires-last/",
-     "archive_urls": "",
+     "archive_urls": "https://web.archive.org/web/20261122052132/https://na.nokiantyres.com/tips/tire-care-and-maintenance/how-long-do-tires-last/",
      "quotes": "Typically, tires have a lifespan of 6 years in service or 10 years from date of manufacture, whichever comes first.",
      "read_on": "2026-11-03"
     },
@@ -1136,7 +1136,7 @@
      "summary": "",
      "source_titles": "Michelin: when to replace tires | Michelin: inspection after five years | Michelin: original equipment tires",
      "source_urls": "https://www.michelin.ca/en/auto/learn/tire-buying-guide/when-to-replace-tires | https://www.michelin.ca/en/auto/learn/tire-buying-guide/when-to-replace-tires | https://www.michelin.ca/en/auto/learn/tire-buying-guide/when-to-replace-tires",
-     "archive_urls": " |  | ",
+     "archive_urls": "https://web.archive.org/web/20261124113719/https://www.michelin.ca/en/auto/learn/tire-buying-guide/when-to-replace-tires | https://web.archive.org/web/20261124113719/https://www.michelin.ca/en/auto/learn/tire-buying-guide/when-to-replace-tires | https://web.archive.org/web/20261124113719/https://www.michelin.ca/en/auto/learn/tire-buying-guide/when-to-replace-tires",
      "quotes": "As a precaution, Michelin recommends replacing tires ten years after their date of manufacture, regardless of tread depth or apparent condition. This includes spare tires as well. | After five years of use, tires should be thoroughly inspected at least once a year by a trained tire professional. | For vehicles equipped with original equipment tires, always follow the vehicle manufacturer’s tire replacement recommendations.",
      "read_on": "2026-11-03"
     },
@@ -1160,13 +1160,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-age.json",
-     "bytes": 37544,
-     "sha256": "516d7dbe79a8bac19670eb8e6b9601d8c2f9d888221494515be5ad819df20395"
+     "bytes": 38246,
+     "sha256": "6bd8b0b3ce81d39b326fc07c0518b6ce665071fdc233be598f2d4fb681195ce1"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-age.csv",
-     "bytes": 21906,
-     "sha256": "a2b83aea86e6fb432134b952a7855a1262cd65f996437e1a5122e1019d36b8fc"
+     "bytes": 22620,
+     "sha256": "fe0144ac0039001bddbea87212d0dba54db3143cb869088723fa778721eee023"
     }
    }
   },
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2834091,
-     "sha256": "99de46b177e59a0de821af37532356f675c96045e26770baa0f3fd41b8b339ed"
+     "bytes": 2860632,
+     "sha256": "dd264950392450613dc28fcc8a5344b3465fa9944b22182e9a82712cea5de5f4"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2402481,
-     "sha256": "4b1c31e8f12ff00ba3d63222e3453522e456d2a0e02b816f5b0243b856b5c39d"
+     "bytes": 2429488,
+     "sha256": "d352f24ded639b5199131f9a5a5fb143edf5ab444153efc5273e48ee6cb7c8d5"
     }
    }
   },
@@ -1457,7 +1457,7 @@
     "https://fsc.org/"
    ],
    "records": 458,
-   "updated": "2026-12-01",
+   "updated": "2026-12-04",
    "fields": [
     {
      "name": "id",
@@ -1605,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 512511,
-     "sha256": "0106f6c5fda3bc9da5b12329a4cb0bf27bec632244d43f59045f6c0d218fe981"
+     "bytes": 512901,
+     "sha256": "b1960a22fea734d8797f542bfb2b8b9c8e80b2d2f9d08c8fd33c17a9a8caad17"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
      "bytes": 208205,
-     "sha256": "8de2f292e675979880671fc999edd839e88fca38be7090463f9894f15b2c75a4"
+     "sha256": "7f0e149427efd2c0bb953c44ae50b855d01f26f3124669686c8c2ba0380dd07d"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 141,
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "fields": [
     {
      "name": "id",
@@ -1885,13 +1885,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 528546,
-     "sha256": "b3b20517bf4b8efbd212d4876fe6f56aeab22da3e6893183f6bd7da5501a39e8"
+     "bytes": 529617,
+     "sha256": "53501ae497b06d3ce179bcba9b483543eaf36ecb7ca38aa45e617217e6aa7b6c"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 41134,
-     "sha256": "6bc2b5db211be1d18fe1a7a623260bf1bbb0f5a3cf4e3d8576a3fabd743b5232"
+     "bytes": 41524,
+     "sha256": "119ded62054025a90fa29f357ae38f2dd2644910e82ff5830651aaf68e1d1103"
     }
    }
   },
@@ -2554,8 +2554,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.json",
-     "bytes": 92587,
-     "sha256": "2f363e45e55973d46429a09aecaf969a623e8b0603ac5963f452680b8449c696"
+     "bytes": 93781,
+     "sha256": "76210ac13b9cc5da22ee78a2465fae634392ad49cd3c42d19a702ebcc7cea750"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.csv",
