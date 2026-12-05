@@ -4,7 +4,7 @@
 
 Who makes store-brand products, from public records. Every list behind [Who Actually Makes](https://whoactuallymakes.com/): which company each Kirkland Signature product traces to, the companies behind store brands and the labels they're on record for, every NHTSA tire plant code, what tire makers and carmakers say about tire age, and the evidence, sources, corrections and update schedule behind it all.
 
-**22 datasets · 18,468 records · version 2026-12-04** · JSON and CSV (UTF-8) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Live copy and API: https://whoactuallymakes.com/data/
+**22 datasets · 18,468 records · version 2026-12-05** · JSON and CSV (UTF-8) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Live copy and API: https://whoactuallymakes.com/data/
 
 Each answer on the site carries a stamp (confirmed, documented, reported or unverified) and links to the record it rests on. The evidence file keeps the exact quote, the date it was read and a SHA-256 fingerprint of the document, so anyone can check a row against its source. How the stamps work: https://whoactuallymakes.com/how-we-know/
 
@@ -17,11 +17,11 @@ Each answer on the site carries a stamp (confirmed, documented, reported or unve
 | [Which store labels each company is on record for](#company-labels) | 214 | 2026-12-01 | [JSON](data/company-labels.json) (122 KB) · [CSV](data/company-labels.csv) (73 KB) | [/makers/](https://whoactuallymakes.com/makers/) |
 | [Tire plant codes (NHTSA)](#tire-plants) | 1,249 | 2026-11-30 | [JSON](data/tire-plants.json) (150 KB) · [CSV](data/tire-plants.csv) (90 KB) | [/tire-dot-code-lookup/](https://whoactuallymakes.com/tire-dot-code-lookup/) |
 | [Tire brands: trademark owner, recall filers and factories](#tire-brands) | 67 | 2026-11-30 | [JSON](data/tire-brands.json) (236 KB) · [CSV](data/tire-brands.csv) (20 KB) | [/who-makes-tire-brands/](https://whoactuallymakes.com/who-makes-tire-brands/) |
-| [Tire age guidance from tire makers, carmakers and agencies](#tire-age) | 22 | 2026-11-25 | [JSON](data/tire-age.json) (37 KB) · [CSV](data/tire-age.csv) (22 KB) | [/tire-date-code/](https://whoactuallymakes.com/tire-date-code/) |
-| [Evidence records: every quote behind our answers](#evidence) | 3,257 | 2026-12-01 | [JSON](data/evidence.json) (2794 KB) · [CSV](data/evidence.csv) (2373 KB) | [/how-we-know/](https://whoactuallymakes.com/how-we-know/) |
+| [Tire age guidance from tire makers, carmakers and agencies](#tire-age) | 22 | 2026-11-25 | [JSON](data/tire-age.json) (38 KB) · [CSV](data/tire-age.csv) (23 KB) | [/tire-date-code/](https://whoactuallymakes.com/tire-date-code/) |
+| [Evidence records: every quote behind our answers](#evidence) | 3,257 | 2026-12-01 | [JSON](data/evidence.json) (2813 KB) · [CSV](data/evidence.csv) (2392 KB) | [/how-we-know/](https://whoactuallymakes.com/how-we-know/) |
 | [Sources: the public records we use, and their limits](#sources) | 458 | 2026-12-04 | [JSON](data/sources.json) (501 KB) · [CSV](data/sources.csv) (203 KB) | [/sources/](https://whoactuallymakes.com/sources/) |
 | [Corrections log](#corrections) | 173 | 2026-12-01 | [JSON](data/corrections.json) (130 KB) · [CSV](data/corrections.csv) (97 KB) | [/corrections/](https://whoactuallymakes.com/corrections/) |
-| [Update schedule: when each list is checked](#schedule) | 141 | 2026-12-04 | [JSON](data/schedule.json) (517 KB) · [CSV](data/schedule.csv) (41 KB) | [/update-schedule/](https://whoactuallymakes.com/update-schedule/) |
+| [Update schedule: when each list is checked](#schedule) | 141 | 2026-12-05 | [JSON](data/schedule.json) (517 KB) · [CSV](data/schedule.csv) (41 KB) | [/update-schedule/](https://whoactuallymakes.com/update-schedule/) |
 | [Costco diaper prices: every size at every read](#costco-diaper-prices) | 90 | 2026-11-24 | [JSON](data/costco-diaper-prices.json) (28 KB) · [CSV](data/costco-diaper-prices.csv) (13 KB) | [/costco-diapers/](https://whoactuallymakes.com/costco-diapers/) |
 | [Kirkland vs name brands: every pair and its verdict](#kirkland-vs-pairs) | 63 | 2026-11-30 | [JSON](data/kirkland-vs-pairs.json) (69 KB) · [CSV](data/kirkland-vs-pairs.csv) (28 KB) | [/kirkland-vs-name-brands/](https://whoactuallymakes.com/kirkland-vs-name-brands/) |
 | [Car battery date code rules, by brand](#battery-date-codes) | 21 | 2026-11-07 | [JSON](data/battery-date-codes.json) (92 KB) · [CSV](data/battery-date-codes.csv) (4 KB) | [/battery-date-code/](https://whoactuallymakes.com/battery-date-code/) |

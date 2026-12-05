@@ -1145,7 +1145,7 @@
      "every_days": 30,
      "last": "2026-12-04",
      "due": "2027-01-03",
-     "result": "Prices held from November for all 19 warehouse items: standard $114.99 (group 34) to $129.99 (H5), AGM $179.99 except $184.99 for groups 34 and 51R, $15 core, identical at ZIPs 75254, 98101 and 10001. The AGM tiles also give a ship-to-home price, $199.99 for most sizes and $219.99 for H7 and H8. The 2012 Malibu 2.4L still returns no battery. The online-only AGM 1624802 could not be re-read: costco.com search stayed on Loading in Chrome and the batteries page shows no product tiles.",
+     "result": "Prices held from November for all 19 warehouse items: standard $114.99 (group 34) to $129.99 (H5), AGM $179.99 except $184.99 for groups 34 and 51R, $15 core, identical at ZIPs 75254, 98101 and 10001. The AGM tiles also give a ship-to-home price, $199.99 for most sizes and $219.99 for H7 and H8. The 2012 Malibu 2.4L still returns no battery. The online-only Interstate AGM (item 1624802) was read on its own product page later the same day, after costco.com search had stayed on Loading: still $299.99, and still out of stock for delivery to 98101.",
      "edition": null,
      "file_url": null,
      "hand_note": "Costco blocks automated readers, so the same cars are looked up in Costco's battery finder, one page at a time in a normal browser, so prices compare like for like."

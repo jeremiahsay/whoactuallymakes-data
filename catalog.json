@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -1104,7 +1104,7 @@
      "summary": "",
      "source_titles": "Goodyear: tire replacement, 6 years in service | Goodyear: when the in-service date is unknown | Goodyear: owner's manuals, but never past 6 years",
      "source_urls": "https://www.coopertire.com/en_US/tire-education/learn-tire-maintenance/how-long-does-a-tire-last.html | https://www.coopertire.com/en_US/tire-education/learn-tire-maintenance/how-long-does-a-tire-last.html | https://www.coopertire.com/en_US/tire-education/learn-tire-maintenance/how-long-does-a-tire-last.html",
-     "archive_urls": " |  | ",
+     "archive_urls": "https://web.archive.org/web/20261124113707/https://www.coopertire.com/en_US/tire-education/learn-tire-maintenance/how-long-does-a-tire-last.html | https://web.archive.org/web/20261124113707/https://www.coopertire.com/en_US/tire-education/learn-tire-maintenance/how-long-does-a-tire-last.html | https://web.archive.org/web/20261124113707/https://www.coopertire.com/en_US/tire-education/learn-tire-maintenance/how-long-does-a-tire-last.html",
      "quotes": "While most tires will be replaced sooner, Goodyear recommends that any tire in service (meaning inflated and mounted on a rim of your vehicle, including your spare tire regardless of whether that tire is in contact with the roadway) 6 years or more be replaced even if such tire appears serviceable | If you are unable to determine the date a tire was first placed in service, then you should rely on the DOT code stamped on the tire and ensure that any tire which was manufactured more than 6 years ago is removed from service | Goodyear advises that consumers refer to their owners’ manuals for guidance on the vehicle manufacturer’s replacement recommendations (but regardless of any such vehicle manufacturer’s advice, any tire’s replacement period should not exceed 6 years",
      "read_on": "2026-11-03"
     },
@@ -1152,7 +1152,7 @@
      "summary": "",
      "source_titles": "Bridgestone: tire replacement guidance | Bridgestone: inspection after five years",
      "source_urls": "https://www.bridgestoneamericas.com/en/company/safety/choosing-tires/replacement-guidance | https://www.bridgestoneamericas.com/en/company/safety/choosing-tires/replacement-guidance",
-     "archive_urls": " | ",
+     "archive_urls": "https://web.archive.org/web/20261205022631/https://www.bridgestoneamericas.com/en/company/safety/choosing-tires/replacement-guidance | https://web.archive.org/web/20261205022631/https://www.bridgestoneamericas.com/en/company/safety/choosing-tires/replacement-guidance",
      "quotes": "We recommend tires that were manufactured 10 years prior (or longer) be taken out of service and replaced with new tires. Same goes for the spare. | After five years, an inspection is essential to determine if a tire is still road-worthy.",
      "read_on": "2026-11-03"
     }
@@ -1160,13 +1160,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-age.json",
-     "bytes": 38246,
-     "sha256": "6bd8b0b3ce81d39b326fc07c0518b6ce665071fdc233be598f2d4fb681195ce1"
+     "bytes": 39168,
+     "sha256": "4fa0867031d7bbac20bbe6c165d661833d671a87f20f09fa09bf996c8d8d00dc"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-age.csv",
-     "bytes": 22620,
-     "sha256": "fe0144ac0039001bddbea87212d0dba54db3143cb869088723fa778721eee023"
+     "bytes": 23554,
+     "sha256": "52e2acb13d40a9e5990c4425925afdd542b6c10021470bb8387818748e1b8a92"
     }
    }
   },
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2860632,
-     "sha256": "dd264950392450613dc28fcc8a5344b3465fa9944b22182e9a82712cea5de5f4"
+     "bytes": 2880034,
+     "sha256": "af7da20f1e157146efe9746c2c0e0009ce9c89d171bd403be9f72312e575b303"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2429488,
-     "sha256": "d352f24ded639b5199131f9a5a5fb143edf5ab444153efc5273e48ee6cb7c8d5"
+     "bytes": 2449198,
+     "sha256": "7653699f1ba4dc8fca17cd25efc6aacb994ac1882f09196b60b3143d2760dea6"
     }
    }
   },
@@ -1605,8 +1605,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 512901,
-     "sha256": "b1960a22fea734d8797f542bfb2b8b9c8e80b2d2f9d08c8fd33c17a9a8caad17"
+     "bytes": 512965,
+     "sha256": "f0231429c2f455c17f5bcb4248bd9aeca833c9455cd0388bf118f75ffa9f7faa"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 141,
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "fields": [
     {
      "name": "id",
@@ -1885,13 +1885,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 529617,
-     "sha256": "53501ae497b06d3ce179bcba9b483543eaf36ecb7ca38aa45e617217e6aa7b6c"
+     "bytes": 529745,
+     "sha256": "389c871fe9801a163f2024ab96871d8f844a4cfb629ffd63d46d47ca3c93ade4"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 41524,
-     "sha256": "119ded62054025a90fa29f357ae38f2dd2644910e82ff5830651aaf68e1d1103"
+     "bytes": 41588,
+     "sha256": "106e000a2c4e7de536f740504e32d16dfb53da517b6005b16d6259be673492c7"
     }
    }
   },
@@ -2554,8 +2554,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.json",
-     "bytes": 93781,
-     "sha256": "76210ac13b9cc5da22ee78a2465fae634392ad49cd3c42d19a702ebcc7cea750"
+     "bytes": 94601,
+     "sha256": "358364e9ba3495e0b291bdeefb92eef734f3374c8da9dcd21a9ca500e4fc351f"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.csv",
