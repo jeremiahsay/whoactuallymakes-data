@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2880034,
-     "sha256": "af7da20f1e157146efe9746c2c0e0009ce9c89d171bd403be9f72312e575b303"
+     "bytes": 2882298,
+     "sha256": "95b7a036245b39b7a40f4ba0fb9cd3b4d5451f8c07aca3211cf7d9b7a038b187"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2449198,
-     "sha256": "7653699f1ba4dc8fca17cd25efc6aacb994ac1882f09196b60b3143d2760dea6"
+     "bytes": 2451506,
+     "sha256": "2c6a9082b52e6e6c8928f922154e6c85c8933aa5b7874b6eab050b7332b7bcd8"
     }
    }
   },
@@ -1457,7 +1457,7 @@
     "https://fsc.org/"
    ],
    "records": 458,
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "fields": [
     {
      "name": "id",
@@ -1605,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 512965,
-     "sha256": "f0231429c2f455c17f5bcb4248bd9aeca833c9455cd0388bf118f75ffa9f7faa"
+     "bytes": 512896,
+     "sha256": "08b137f99c2c2e4e4971b6dd4cbdcebd6286cd7647aaaa15340e4a170839f93f"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
      "bytes": 208205,
-     "sha256": "7f0e149427efd2c0bb953c44ae50b855d01f26f3124669686c8c2ba0380dd07d"
+     "sha256": "7dd62b320f0bd0f6aa5468ee003a42b038a10559751ac2da82f187058c94cc86"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 141,
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "fields": [
     {
      "name": "id",
@@ -1885,13 +1885,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 529745,
-     "sha256": "389c871fe9801a163f2024ab96871d8f844a4cfb629ffd63d46d47ca3c93ade4"
+     "bytes": 530317,
+     "sha256": "cced28f4e8d7c472a237693b8b61dbcd36c408ec8dbda1fe7b6fddd106e6a4e6"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 41588,
-     "sha256": "106e000a2c4e7de536f740504e32d16dfb53da517b6005b16d6259be673492c7"
+     "bytes": 41519,
+     "sha256": "3718bdf7a9a4c2eef5660576b7808b71ab36357b14c6b1d66a53052ee2f3a8ce"
     }
    }
   },

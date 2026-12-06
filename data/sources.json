@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "count": 458,
  "primary": 375,
  "by_hand": 68,
@@ -3661,9 +3661,9 @@
      "what": "Internet Archive copies of every source we cite",
      "how": "hand",
      "every_days": 0,
-     "last": "2026-11-28",
-     "due": "2026-12-05",
-     "result": "The cause was our job, not the Internet Archive. It went through sources in a fixed order and started each turn by retrying the ones that had failed, so about two dozen pages the Archive never saves (NHTSA's yearly parts-content reports had each been refused 469 times) filled every 50-minute turn, and 940 of the 1,143 waiting sources had never been tried. Our 21 Nov note blamed new pages outpacing the Archive; that was wrong. The job now tries untried sources first and leaves repeat failures until last. Re-booked for 5 Dec to confirm the queue is falling",
+     "last": "2026-12-05",
+     "due": "2026-12-12",
+     "result": "It is: 43 sources were still waiting on 5 Dec, down from about 1,143 on 28 Nov. Eighteen records cited a page we had already read from an archive (a Wayback capture, the National Archives' web harvest or an archive.org item), and Wayback will not archive itself, so those links now count as their own archive copy. The 38 left are pages that turn the Archive away every time, mostly carmaker press sites, luxury-brand FAQs, Bloomberg and eBay listings; each needs its own decision on 12 Dec.",
      "edition": null,
      "file_url": null,
      "hand_note": "Our server asks the Internet Archive to save a copy of every source we cite that has none yet, a few each hour. Costco and Sam's Club refuse archiving, and a few pages that saved as the wrong page need a copy found another way (for eCFR, the government's annual PDF edition)."

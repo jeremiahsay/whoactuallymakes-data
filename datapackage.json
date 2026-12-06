@@ -4,7 +4,7 @@
  "title": "Who Actually Makes open data",
  "description": "Who makes store-brand products, from public records. 22 datasets, 18,468 records: Who makes what: store-brand answers (Kirkland, Member’s Mark, Great Value, Aldi, Trader Joe’s); Companies behind store brands (maker pages); Which store labels each company is on record for; Tire plant codes (NHTSA); Tire brands: trademark owner, recall filers and factories; Tire age guidance from tire makers, carmakers and agencies; Evidence records: every quote behind our answers; Sources: the public records we use, and their limits; Corrections log; Update schedule: when each list is checked; Costco diaper prices: every size at every read; Kirkland vs name brands: every pair and its verdict; Car battery date code rules, by brand; USDA meat, poultry and egg plants (FSIS directory); Subaru, Kia and Toyota rows in NHTSA's AALA reports, model years 2018 on; Insignia model numbers on California's appliance register; Hart, Hyper Tough, Husky and Harbor Freight battery chargers on California's appliance register; Craftsman model numbers and the companies government records name for them; Onn TV model numbers and the manufacturers California's appliance register lists for them; Trader Joe's wine, beer and spirits label approvals (TTB); Who owns which brand: ownership links between brands, companies and their controlling holders; How old are the water heaters in US homes? Ages by state and fuel, 2020.",
  "homepage": "https://whoactuallymakes.com/data/",
- "version": "2026-12-05",
+ "version": "2026-12-06",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -727,8 +727,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 2449198,
-   "hash": "sha256:7653699f1ba4dc8fca17cd25efc6aacb994ac1882f09196b60b3143d2760dea6",
+   "bytes": 2451506,
+   "hash": "sha256:2c6a9082b52e6e6c8928f922154e6c85c8933aa5b7874b6eab050b7332b7bcd8",
    "schema": {
     "fields": [
      {
@@ -1007,7 +1007,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 208205,
-   "hash": "sha256:7f0e149427efd2c0bb953c44ae50b855d01f26f3124669686c8c2ba0380dd07d",
+   "hash": "sha256:7dd62b320f0bd0f6aa5468ee003a42b038a10559751ac2da82f187058c94cc86",
    "schema": {
     "fields": [
      {
@@ -1358,8 +1358,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 41588,
-   "hash": "sha256:106e000a2c4e7de536f740504e32d16dfb53da517b6005b16d6259be673492c7",
+   "bytes": 41519,
+   "hash": "sha256:3718bdf7a9a4c2eef5660576b7808b71ab36357b14c6b1d66a53052ee2f3a8ce",
    "schema": {
     "fields": [
      {
