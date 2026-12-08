@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "count": 63,
  "rows": [
   {
@@ -33,7 +33,7 @@
    "price_read_on": "2026-11-16",
    "evidence": "ev-wsbtv-ks-batteries-2016",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/batteries/#vs",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "starbucks",
@@ -58,14 +58,14 @@
    "name_brand_label": "",
    "record": "Costco product listing",
    "record_covers": "One decaf",
-   "record_date": "2026-11-08",
+   "record_date": "2026-12-08",
    "price_unit": "",
    "kirkland_cents": "",
    "name_brand_cents": "",
    "price_read_on": "",
    "evidence": "ev-costco-ks-decaf-house-blend",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/coffee/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "buffalo-trace",
@@ -97,7 +97,7 @@
    "price_read_on": "",
    "evidence": "ev-ttb-ks-bourbon-small-batch-2026 | ev-ttb-ks-bourbon-bib-2026",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/bourbon/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "kleenex",
@@ -126,10 +126,10 @@
    "price_unit": "100 tissues",
    "kirkland_cents": 198.3,
    "name_brand_cents": 245.0,
-   "price_read_on": "2026-11-06",
+   "price_read_on": "2026-12-06",
    "evidence": "ev-costco-ks-facial-tissue-pack-fsc | ev-fsc-c068161-kimberly-clark | ev-fsc-std-50-001-labelling | ev-kmb-10k-2025-brands",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/toilet-paper/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "ocean-spray",
@@ -161,7 +161,7 @@
    "price_read_on": "",
    "evidence": "ev-costco-ocean-spray-bottle",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/rumors/#cranberry",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "stearns-foster",
@@ -193,7 +193,7 @@
    "price_read_on": "",
    "evidence": "ev-costco-lakeridge-law-tag | ev-sgi-10k-2025",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/mattress/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "huggies",
@@ -222,10 +222,10 @@
    "price_unit": "size 4 diaper",
    "kirkland_cents": 20.2,
    "name_brand_cents": 27.8,
-   "price_read_on": "2026-11-24",
+   "price_read_on": "2026-12-08",
    "evidence": "ev-bloomberg-2024-12-diapers | ev-fortune-2025-04-diapers | ev-kmb-q3-2024-call | ev-kmb-8k-2026-01 | ev-kmb-10k-2025 | ev-costco-ks-diapers-pack-sfi | ev-sfi-01644-first-quality | ev-sfi-rules-section6 | ev-fq-sfi-certificate-2024 | ev-kmb-10k-2025-brands",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/diapers/#huggies",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "bumble-bee",
@@ -257,7 +257,7 @@
    "price_read_on": "",
    "evidence": "ev-fda-ks-albacore-bumble-bee-2020",
    "answer_page": "",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "charmin",
@@ -286,10 +286,10 @@
    "price_unit": "100 sq ft",
    "kirkland_cents": 212.0,
    "name_brand_cents": 387.0,
-   "price_read_on": "2026-11-05",
+   "price_read_on": "2026-12-06",
    "evidence": "ev-costco-ks-bath-tissue-pack-fsc | ev-fsc-c108208-georgia-pacific | ev-fsc-std-50-001-labelling | ev-costco-ks-ultra-soft-pack-fsc | ev-fsc-c104904-kruger | ev-pg-10k-2026",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/toilet-paper/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "grey-goose",
@@ -321,7 +321,7 @@
    "price_read_on": "",
    "evidence": "ev-grey-goose-faq-kirkland",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/vodka/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "greenies",
@@ -353,7 +353,7 @@
    "price_read_on": "",
    "evidence": "ev-nd-ks-dental-nylabone | ev-greenies-footer",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/dog-food/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "purina-pro-plan",
@@ -385,7 +385,7 @@
    "price_read_on": "",
    "evidence": "ev-nd-ks-dry-dog-diamond | ev-nd-ks-natures-domain-label-diamond | ev-nestle-petcare-brands",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/dog-food/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "blue-buffalo",
@@ -417,7 +417,7 @@
    "price_read_on": "",
    "evidence": "ev-nd-ks-dry-dog-diamond | ev-nd-ks-natures-domain-label-diamond | ev-gis-10k-2026-brands",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/dog-food/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "mobil-1",
@@ -449,7 +449,7 @@
    "price_read_on": "",
    "evidence": "ev-api-ks-motor-oil-highline-warren | ev-costco-ks-motor-oil-hw-contact | ev-xom-10k-2025-mobil",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/motor-oil/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "pro-v1",
@@ -481,7 +481,7 @@
    "price_read_on": "",
    "evidence": "ev-usga-ks-golf-balls-sm-global | ev-costco-ks-golf-ball-v3 | ev-gold-10k-2025-brands",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/golf-balls/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "pampers",
@@ -510,10 +510,10 @@
    "price_unit": "size 4 diaper",
    "kirkland_cents": 20.2,
    "name_brand_cents": 29.2,
-   "price_read_on": "2026-11-24",
+   "price_read_on": "2026-12-08",
    "evidence": "ev-costco-ks-diapers-pack-sfi | ev-sfi-01644-first-quality | ev-sfi-rules-section6 | ev-fq-sfi-certificate-2024 | ev-bloomberg-2024-12-diapers | ev-fortune-2025-04-diapers | ev-pg-10k-2026-brands",
    "answer_page": "https://whoactuallymakes.com/costco-diapers/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "reynolds-wrap",
@@ -545,7 +545,7 @@
    "price_read_on": "",
    "evidence": "ev-costco-reynolds-foil-box | ev-reyn-10k-2019",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/rumors/#foil",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "bounty",
@@ -574,10 +574,10 @@
    "price_unit": "100 sheets",
    "kirkland_cents": 124.9,
    "name_brand_cents": 266.9,
-   "price_read_on": "2026-11-06",
+   "price_read_on": "2026-12-06",
    "evidence": "ev-pg-10k-2026",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/#open",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "oxiclean",
@@ -609,7 +609,7 @@
    "price_read_on": "",
    "evidence": "ev-chd-10k-2025-brands",
    "answer_page": "",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "tide",
@@ -638,10 +638,10 @@
    "price_unit": "pac",
    "kirkland_cents": 15.1,
    "name_brand_cents": 23.0,
-   "price_read_on": "2026-11-06",
+   "price_read_on": "2026-12-06",
    "evidence": "ev-pg-10k-2026-brands",
    "answer_page": "https://whoactuallymakes.com/kirkland-laundry-detergent/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "dawn",
@@ -670,10 +670,10 @@
    "price_unit": "fl oz",
    "kirkland_cents": 11.1,
    "name_brand_cents": 15.5,
-   "price_read_on": "2026-11-06",
+   "price_read_on": "2026-12-06",
    "evidence": "ev-pg-10k-2026-brands",
    "answer_page": "",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "cascade",
@@ -705,7 +705,7 @@
    "price_read_on": "",
    "evidence": "ev-pg-10k-2026-brands",
    "answer_page": "",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "laxaclear-miralax",
@@ -737,7 +737,7 @@
    "price_read_on": "",
    "evidence": "ev-dailymed-miralax-orange",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "ibuprofen-ib-motrin-ib",
@@ -769,7 +769,7 @@
    "price_read_on": "",
    "evidence": "ev-dailymed-motrin-ib-caplets",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-ibuprofen-ib",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "quit-2-lozenge-nicorette-lozenge",
@@ -801,7 +801,7 @@
    "price_read_on": "",
    "evidence": "ev-dailymed-nicorette-lozenge",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-quit-2-lozenge",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "quit-4-lozenge-nicorette-lozenge",
@@ -833,7 +833,7 @@
    "price_read_on": "",
    "evidence": "ev-dailymed-nicorette-lozenge",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-quit-4-lozenge",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "lansoprazole-prevacid-24hr",
@@ -865,7 +865,7 @@
    "price_read_on": "",
    "evidence": "ev-dailymed-prevacid-24hr",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-lansoprazole",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "sleep-aid-unisom-sleeptabs",
@@ -897,7 +897,7 @@
    "price_read_on": "",
    "evidence": "ev-dailymed-unisom-sleeptabs",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-sleep-aid",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "ibuprofen-tablets-advil",
@@ -929,7 +929,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-ibuprofen-tablets-perrigo",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "ibuprofen-softgels-advil-liqui-gels",
@@ -961,7 +961,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-ibuprofen-softgels",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "ibuprofen-minis-advil-liqui-gels-minis",
@@ -993,7 +993,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-ibuprofen-minis",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "ibuprofen-tablets-advil-tablets",
@@ -1025,7 +1025,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-ibuprofen-tablets-lnk-010",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "naproxen-sodium-aleve",
@@ -1057,7 +1057,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-naproxen-sodium",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "aller-fex-allegra-allergy",
@@ -1089,7 +1089,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-aller-fex",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "low-dose-aspirin-bayer-low-dose-aspirin",
@@ -1121,7 +1121,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-low-dose-aspirin",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "allergy-medicine-benadryl-allergy-ultratabs",
@@ -1153,7 +1153,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-allergy-medicine",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "children-s-aller-tec-children-s-zyrtec",
@@ -1185,7 +1185,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-children-s-aller-tec",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "allerclear-claritin",
@@ -1217,7 +1217,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-allerclear",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "allerclear-d-12-hour-claritin-d-12-hour",
@@ -1249,7 +1249,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-allerclear-d-12-hour",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "allerclear-d-24-hour-claritin-d-24-hour",
@@ -1281,7 +1281,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-allerclear-d-24-hour-perrigo",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "stool-softener-colace-stool-softener",
@@ -1313,7 +1313,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "acetaminophen-pm-extra-strength-tylenol-pm",
@@ -1345,7 +1345,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-acetaminophen-pm",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "acetaminophen-extra-strength-tylenol-rapid-release",
@@ -1377,7 +1377,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-acetaminophen",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "aller-flo-flonase-allergy-relief",
@@ -1409,7 +1409,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-aller-flo",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "mucus-dm-maximum-strength-mucinex-dm",
@@ -1441,7 +1441,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-mucus-dm",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "acid-controller-maximum-strength-pepcid-ac",
@@ -1473,7 +1473,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-acid-controller",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "minoxidil-foam-men-s-rogaine",
@@ -1505,7 +1505,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-minoxidil-foam",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "minoxidil-solution-men-s-rogaine-extra-strength",
@@ -1537,7 +1537,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-minoxidil-solution",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "ibuprofen-tablets-motrin-ib",
@@ -1569,7 +1569,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-ibuprofen-tablets-lnk-139",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "esomeprazole-magnesium-nexium-24hr",
@@ -1601,7 +1601,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-esomeprazole-magnesium",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "quit-2-gum-nicorette",
@@ -1633,7 +1633,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-quit-2-gum-perrigo-775",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "quit-4-gum-nicorette",
@@ -1665,7 +1665,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-quit-4-gum-perrigo-789",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "quit-2-cherry-lozenge-nicorette-lozenge",
@@ -1697,7 +1697,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-quit-2-cherry-lozenge",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "quit-4-cherry-lozenge-nicorette-lozenge",
@@ -1729,7 +1729,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-quit-4-cherry-lozenge",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "omeprazole-prilosec-otc",
@@ -1761,7 +1761,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-omeprazole",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "ultra-strength-antacid-tums-ultra",
@@ -1793,7 +1793,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-antacid",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "severe-cold-flu-plus-congestion-vicks-dayquil-nyquil",
@@ -1825,7 +1825,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-severe-cold-flu",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "arthritis-pain-relief-voltaren-arthritis-pain-topical-gel",
@@ -1857,7 +1857,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-arthritis-pain-relief",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "arthritis-pain-reliever-voltaren-arthritis-pain-topical-gel",
@@ -1889,7 +1889,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-arthritis-pain-reliever",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "aller-tec-zyrtec",
@@ -1921,7 +1921,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/#p-ks-med-aller-tec",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "aller-tec-d-zyrtec-d",
@@ -1953,7 +1953,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "hydrocortisone-plus-cortizone-10-plus",
@@ -1985,7 +1985,7 @@
    "price_read_on": "",
    "evidence": "",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   },
   {
    "pair": "acetaminophen-extra-strength-extra-strength-tylenol",
@@ -2017,7 +2017,7 @@
    "price_read_on": "",
    "evidence": "ev-kmb-8k-2026-11-kenvue",
    "answer_page": "https://whoactuallymakes.com/kirkland-signature/medicine/",
-   "read_on": "2026-11-30"
+   "read_on": "2026-12-07"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "count": 747,
  "rows": [
   {
@@ -20,8 +20,8 @@
    "summary": "The USGA and R&A list of conforming golf balls lists all three Kirkland Signature Performance + balls, white and yellow, under SM Global LLC as manufacturer. Costco sells today's ball as the Performance Plus V3.0; the list doesn't say which version each listing is.",
    "evidence_ids": "ev-usga-ks-golf-balls-sm-global | ev-costco-ks-golf-ball-v3",
    "evidence_urls": "https://www.usga.org/ConformingGolfBall/ | https://www.costco.com/p/-/kirkland-signature-v30-golf-ball-2-dozen/4000291493",
-   "last_checked": "2026-11-08",
-   "next_check": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "next_check": "2027-01-07",
    "page": "https://whoactuallymakes.com/kirkland-signature/golf-balls/"
   },
   {
@@ -38,11 +38,11 @@
    "region": "USGA and R&A list (worldwide)",
    "variant": "Kirkland Signature Driver, 10.5 degrees",
    "on_label": "“Kirkland, Signature” and the loft on the sole",
-   "summary": "The USGA and R&A list of conforming driver heads lists the Kirkland Signature Driver (10.5 degrees) under SM Global, LLC as manufacturer, from the January 20, 2025 edition through the edition effective November 2, 2026.",
-   "evidence_ids": "ev-usga-cdh-2026-11-ks-driver | ev-usga-cdh-2025-01-ks-driver | ev-gm-ks-driver-2023-12",
-   "evidence_urls": "https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.golfmonthly.com/news/costco-kirkland-signature-driver-goes-on-sale",
-   "last_checked": "2026-11-08",
-   "next_check": "2026-12-08",
+   "summary": "The USGA and R&A list of conforming driver heads lists the Kirkland Signature Driver (10.5 degrees) under SM Global, LLC as manufacturer, from the January 20, 2025 edition through the edition effective December 7, 2026.",
+   "evidence_ids": "ev-usga-cdh-2026-12-ks-driver | ev-usga-cdh-2026-11-ks-driver | ev-usga-cdh-2025-01-ks-driver | ev-gm-ks-driver-2023-12",
+   "evidence_urls": "https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.golfmonthly.com/news/costco-kirkland-signature-driver-goes-on-sale",
+   "last_checked": "2026-12-08",
+   "next_check": "2027-01-07",
    "page": "https://whoactuallymakes.com/kirkland-signature/golf-clubs/"
   },
   {
@@ -314,7 +314,7 @@
    "summary": "Costco's own listing for Kirkland Signature Decaf House Blend says \"Custom Roasted by Starbucks\" and \"Roasted by Starbucks Coffee Co.\"",
    "evidence_ids": "ev-costco-ks-decaf-house-blend",
    "evidence_urls": "https://www.costco.com/p/-/kirkland-signature-decaf-house-blend-coffee,-medium-roast,-whole-bean,-2.5-lbs/100493988",
-   "last_checked": "2026-11-08",
+   "last_checked": "2026-12-08",
    "next_check": "2027-05-03",
    "page": "https://whoactuallymakes.com/kirkland-signature/coffee/"
   },
@@ -629,8 +629,8 @@
    "summary": "The same list lists the white Kirkland Signature Tour Performance ball under SM Global LLC as manufacturer.",
    "evidence_ids": "ev-usga-ks-golf-balls-sm-global",
    "evidence_urls": "https://www.usga.org/ConformingGolfBall/",
-   "last_checked": "2026-11-08",
-   "next_check": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "next_check": "2027-01-07",
    "page": "https://whoactuallymakes.com/kirkland-signature/golf-balls/"
   },
   {

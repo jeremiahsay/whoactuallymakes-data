@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-06",
- "last_change": "2026-12-05",
+ "generated": "2026-12-08",
+ "last_change": "2026-12-08",
  "cadence_months": {
   "confirmed": 12,
   "documented": 6,
@@ -24,9 +24,9 @@
    "file_url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
    "hand_note": null,
    "once": false,
-   "last": "2026-11-30",
-   "due": "2026-12-07",
-   "result": "1,249 entries; 2 changes since the previous pull"
+   "last": "2026-12-07",
+   "due": "2026-12-14",
+   "result": "1,249 entries; 1 change since the previous pull"
   },
   {
    "id": "nhtsa-tire-recalls",
@@ -43,8 +43,8 @@
    "file_url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
    "hand_note": null,
    "once": false,
-   "last": "2026-11-30",
-   "due": "2026-12-07",
+   "last": "2026-12-07",
+   "due": "2026-12-14",
    "result": "203 entries; no changes since the previous pull"
   },
   {
@@ -82,9 +82,9 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-11-30",
-   "due": "2026-12-07",
-   "result": "18 recalls waiting for review"
+   "last": "2026-12-07",
+   "due": "2026-12-14",
+   "result": "19 recalls waiting for review"
   },
   {
    "id": "edgar-ownership",
@@ -101,8 +101,8 @@
    "file_url": null,
    "hand_note": "Every week our script checks SEC filings from every company our records cite for a completed purchase or sale, a change of control, a merger or a delisting. Foreign companies' reports carry no item numbers, so for them only the merger, tender and delisting forms count.",
    "once": false,
-   "last": "2026-12-01",
-   "due": "2026-12-08",
+   "last": "2026-12-07",
+   "due": "2026-12-14",
    "result": "0 filings waiting for review"
   },
   {
@@ -120,8 +120,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-11-30",
-   "due": "2026-12-07",
+   "last": "2026-12-07",
+   "due": "2026-12-14",
    "result": "50 Costco labels; 0 to review"
   },
   {
@@ -177,9 +177,9 @@
    "file_url": null,
    "hand_note": "Every week our script re-reads North Dakota's pet food register, so a registration that lapses shows within days; once a month it also re-reads FDA's recall records for every company. The companies' own pages are re-read each time a claim is checked.",
    "once": false,
-   "last": "2026-11-03",
-   "due": "2026-12-03",
-   "result": "14 company pages; 2 pet food register searches, 2 recall pulls"
+   "last": "2026-12-07",
+   "due": "2027-01-06",
+   "result": "2 pet food register searches, 6 recall pulls"
   },
   {
    "id": "kirkland-battery-prices",
@@ -234,9 +234,9 @@
    "file_url": null,
    "hand_note": "Costco blocks automated readers, so each size is read one page at a time in a normal browser. The same read re-checks the page's \"16 to 32 cents\" and $39.99 lines, and notes the dates of any new offer.",
    "once": false,
-   "last": "2026-11-05",
-   "due": "2026-12-05",
-   "result": "Kirkland 16 to 32 cents a diaper at regular prices; 13 to 26 cents on the offer to Nov 8"
+   "last": "2026-12-06",
+   "due": "2027-01-05",
+   "result": "All seven Kirkland sizes at regular price, no offer: 16 to 32 cents a diaper"
   },
   {
    "id": "kirkland-diaper-sfi-code",
@@ -272,9 +272,9 @@
    "file_url": null,
    "hand_note": "Costco blocks automated readers, so each listing is read one page at a time in a normal browser, along with the Charmin and Bounty sections that repeat these prices. If the Seattle warehouse shows no price, we use another warehouse.",
    "once": false,
-   "last": "2026-11-05",
-   "due": "2026-12-05",
-   "result": "Kirkland bath tissue $1.47 to $2.12 per 100 sq ft in the warehouse, $1.75 to $2.40 online; Charmin $3.87; Kirkland towels $2.34; Bounty $4.93"
+   "last": "2026-12-06",
+   "due": "2027-01-05",
+   "result": "Kirkland and Charmin prices unchanged, both Kirkland packs back on the Seattle shelf; Bounty $5.60 off to Dec 20"
   },
   {
    "id": "kirkland-tissue-codes",
@@ -310,9 +310,9 @@
    "file_url": null,
    "hand_note": "Costco blocks automated readers, so each pack's listing is read one page at a time in a normal browser, switching warehouse when one shows no price. The page won't publish a dollar figure the read doesn't back. Sam's Club offers end Nov 18 and Nov 29.",
    "once": false,
-   "last": "2026-11-05",
-   "due": "2026-12-05",
-   "result": "10 packs; cheapest by paper Marathon $1.20 per 100 sq ft in the warehouse; Kirkland $20.99 warehouse, $24.99 online; Charmin $29.99 warehouse; no offers"
+   "last": "2026-12-06",
+   "due": "2027-01-05",
+   "result": "11 packs; Charmin Ultra Strong is new and $6.50 off online to Dec 31; every November price held; cheapest by paper still Marathon $1.20 per 100 sq ft in the warehouse"
   },
   {
    "id": "kirkland-rumors-reads",
@@ -329,9 +329,9 @@
    "file_url": null,
    "hand_note": "Read in a browser one listing at a time (ZIP 98101), including each back-panel photo and the product label PDF. If a new maker line appears, the verdict changes only after the site owner approves it.",
    "once": false,
-   "last": "2026-11-06",
-   "due": "2026-12-06",
-   "result": "2 on the label (Sealy Mattress, Ocean Spray), 3 named by Costco, 1 partly true, 2 not on the pack"
+   "last": "2026-12-06",
+   "due": "2027-01-05",
+   "result": "All eight verdicts hold; the heavy-duty foil box was redesigned without the Reynolds name; Reynolds Wrap's offer ended"
   },
   {
    "id": "kirkland-mattress-prices",
@@ -367,9 +367,9 @@
    "file_url": null,
    "hand_note": "Read in a browser at ZIP 98101, size by size on all six listings plus Newborn. Offers are re-read the day after they end. The page won't publish if these prices and the Kirkland diaper page disagree.",
    "once": false,
-   "last": "2026-11-24",
-   "due": "2026-12-07",
-   "result": "No diaper offer: Kirkland 15.6 to 32.4 cents, Huggies 19.8 to 48.1, Pampers 20.5 to 46.8; Kudos $10 off to Dec 6; Pull-Ups and Easy Ups $8 off to Dec 20"
+   "last": "2026-12-08",
+   "due": "2026-12-21",
+   "result": "Kudos is back to $47.99 in all six sizes; Pull-Ups and Easy Ups still $31.99, through Dec 20"
   },
   {
    "id": "sams-diaper-prices",
@@ -384,11 +384,11 @@
     "url": "https://www.samsclub.com/"
    },
    "file_url": null,
-   "hand_note": "Sam's Club's site can't be read automatically, so we save the product page in a browser or work from screenshots.",
+   "hand_note": "Read in a normal browser, one size at a time, at Sam's Club's Dallas club.",
    "once": false,
-   "last": "2026-11-06",
-   "due": "2026-12-06",
-   "result": "Newborn 16.6 cents; sizes 1 to 8 run 16.1 to 37.0; wipes 1.9"
+   "last": "2026-12-06",
+   "due": "2027-01-05",
+   "result": "All nine Member's Mark sizes and the wipes unchanged"
   },
   {
    "id": "kirkland-vs-prices",
@@ -405,9 +405,9 @@
    "file_url": null,
    "hand_note": "Costco's search pages, read in a browser one at a time, for the shelf prices the comparison uses.",
    "once": false,
-   "last": "2026-11-06",
-   "due": "2026-12-06",
-   "result": "Four pairs read; OxiClean is warehouse-only with no price shown"
+   "last": "2026-12-06",
+   "due": "2027-01-05",
+   "result": "List prices unchanged in all four pairs; Tide, Kleenex and Bounty on offer to Dec 20"
   },
   {
    "id": "battery-date-code-rules",
@@ -462,8 +462,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-11-30",
-   "due": "2026-12-07",
+   "last": "2026-12-07",
+   "due": "2026-12-14",
    "result": "Label files refreshed"
   },
   {
@@ -536,11 +536,11 @@
     "url": "https://www.samsclub.com/"
    },
    "file_url": null,
-   "hand_note": "Sam's Club's site can't be read automatically, so its search pages are saved one at a time from a normal browser on the day we read Costco's prices.",
+   "hand_note": "Sam's Club's search page is read once in a normal browser, on the day we read Costco's prices, at the Dallas club.",
    "once": false,
-   "last": "2026-11-30",
-   "due": "2026-12-05",
-   "result": "Both offers over: Marathon back to $26.77, Quilted Northern to $24.48; POM cut to $24.98 with no end date"
+   "last": "2026-12-06",
+   "due": "2027-01-05",
+   "result": "Charmin Ultra Soft $24.38 to Dec 29; the other five packs unchanged"
   },
   {
    "id": "costco-hot-dogs-reads",
@@ -557,9 +557,9 @@
    "file_url": null,
    "hand_note": "Read in a browser one listing at a time (ZIPs 98101 and 98115), zooming in on the USDA seal and date strip in each photo. Plant number EST. 45951 on a pack would prove Morris made it; that changes a stamp only after the site owner approves it.",
    "once": false,
-   "last": "2026-11-07",
-   "due": "2026-12-07",
-   "result": "Pack $19.99, 15 links $22.59, 120 links $125.99; EST. 18532 on two photos, empty seal on the 15-link pack"
+   "last": "2026-12-07",
+   "due": "2027-01-06",
+   "result": "15 links up 20 cents to $22.79, the 120-link case up $1 to $126.99, 12-link pack still $19.99; EST. 18532 still on the pack and case photos, 15-link seal still blank"
   },
   {
    "id": "kirkland-laundry-reads",
@@ -614,9 +614,9 @@
    "file_url": null,
    "hand_note": "NHTSA's yearly parts-content report (where each model is assembled), saved in a browser because nhtsa.gov turns away automated readers, plus Subaru's newsroom for new model-year assembly lines. The Subaru and Kia pages rebuild from it.",
    "once": false,
-   "last": "2026-11-07",
-   "due": "2026-12-07",
-   "result": null
+   "last": "2026-12-07",
+   "due": "2027-01-06",
+   "result": "No change: NHTSA's 2027 report is the same June file, still without Subaru rows, and Subaru's releases since Nov 3 add no new assembly line; the Oct 22 Outback release says Gunma"
   },
   {
    "id": "kia-origin-reads",
@@ -633,9 +633,9 @@
    "file_url": null,
    "hand_note": "The same NHTSA report, plus Kia's US newsroom (pricing releases and model pages) for new assembly lines. Is the Sportage Hybrid's second plant named yet?",
    "once": false,
-   "last": "2026-11-08",
-   "due": "2026-12-08",
-   "result": null
+   "last": "2026-12-08",
+   "due": "2027-01-07",
+   "result": "Kia's Dec 3 Seltos Hybrid release keeps it off the list of US-built Kias; Sportage Hybrid's second plant still unnamed"
   },
   {
    "id": "toyota-origin-reads",
@@ -690,8 +690,8 @@
    "file_url": null,
    "hand_note": "A weekly read of TTB's label approvals for Kirkland (Sundays). TTB doesn't answer our servers, so it runs from a desktop computer. Each new label is read before it is added.",
    "once": false,
-   "last": "2026-11-29",
-   "due": "2026-12-06",
+   "last": "2026-12-06",
+   "due": "2026-12-13",
    "result": "513 Kirkland approvals; 414 on the spirits pages, 8 not yet cited"
   },
   {
@@ -709,9 +709,9 @@
    "file_url": null,
    "hand_note": "usga.org refuses scripts. After the list's update on the first Wednesday of the month, search it for “Kirkland” and “SM Global” in a browser and add a check to each golf ball claim.",
    "once": false,
-   "last": "2026-11-08",
-   "due": "2026-12-08",
-   "result": "November list (Nov 4): same four Kirkland balls, all SM Global LLC"
+   "last": "2026-12-08",
+   "due": "2027-01-07",
+   "result": "Kirkland's four balls stay under SM Global LLC, which now has eight on the list; two marked Smyth are new"
   },
   {
    "id": "usga-driver-kirkland",
@@ -728,9 +728,9 @@
    "file_url": null,
    "hand_note": "usga.org refuses scripts. Open ConformingClubList_M.pdf in a browser, note its effective date, find SM Global, LLC (just before SMT Golf) and add a check to the driver claim.",
    "once": false,
-   "last": "2026-11-08",
-   "due": "2026-12-08",
-   "result": "Edition effective Nov 2, 2026, page 937: Kirkland Signature Driver 10.5 under SM Global, LLC"
+   "last": "2026-12-08",
+   "due": "2027-01-07",
+   "result": "December 7 edition, page 943: the 10.5-degree driver, SM Global, LLC"
   },
   {
    "id": "costco-coffee-listings",
@@ -747,9 +747,9 @@
    "file_url": null,
    "hand_note": "Every Kirkland coffee listing in the page's table, read in a browser. We note any listing that starts or stops naming a roaster.",
    "once": false,
-   "last": "2026-11-08",
-   "due": "2026-12-08",
-   "result": "20 listings read: Decaf House Blend still says Custom Roasted by Starbucks; the other 19 name no roaster (10 newly listed)"
+   "last": "2026-12-08",
+   "due": "2027-01-07",
+   "result": "19 listings read; Starbucks named on Decaf House Blend, now out of stock at 98101, and nowhere else"
   },
   {
    "id": "kmb-filings",
@@ -2040,8 +2040,8 @@
    "file_url": null,
    "hand_note": "Each brand's US trademark record is re-read at USPTO, and we search again for the brands whose tire trademark we haven't found yet.",
    "once": false,
-   "last": "2026-11-30",
-   "due": "2027-02-28",
+   "last": "2026-12-07",
+   "due": "2027-03-07",
    "result": null
   },
   {
@@ -6362,8 +6362,8 @@
    "id": "c-ks-golf-driver-sm-global",
    "product": "ks-golf-driver",
    "stamp": "documented",
-   "next_check": "2026-12-08",
-   "last_check": "2026-11-08",
+   "next_check": "2027-01-07",
+   "last_check": "2026-12-08",
    "name": "Kirkland Signature driver",
    "brand": "kirkland-signature",
    "page": "/kirkland-signature/golf-clubs/"
@@ -6372,8 +6372,8 @@
    "id": "c-ks-golf-performance-plus-sm-global",
    "product": "ks-golf-ball-performance-plus",
    "stamp": "documented",
-   "next_check": "2026-12-08",
-   "last_check": "2026-11-08",
+   "next_check": "2027-01-07",
+   "last_check": "2026-12-08",
    "name": "Kirkland Signature Performance+ golf ball",
    "brand": "kirkland-signature",
    "page": "/kirkland-signature/golf-balls/"
@@ -6382,8 +6382,8 @@
    "id": "c-ks-golf-tour-performance-sm-global",
    "product": "ks-golf-ball-tour-performance",
    "stamp": "documented",
-   "next_check": "2026-12-08",
-   "last_check": "2026-11-08",
+   "next_check": "2027-01-07",
+   "last_check": "2026-12-08",
    "name": "Kirkland Signature Tour Performance golf ball",
    "brand": "kirkland-signature",
    "page": "/kirkland-signature/golf-balls/"
@@ -6713,7 +6713,7 @@
    "product": "ks-decaf-house-blend-coffee",
    "stamp": "documented",
    "next_check": "2027-05-03",
-   "last_check": "2026-11-08",
+   "last_check": "2026-12-08",
    "name": "Kirkland Signature Decaf House Blend coffee",
    "brand": "kirkland-signature",
    "page": "/kirkland-signature/coffee/"
@@ -13832,13 +13832,13 @@
  "pages": [
   {
    "path": "/tire-dot-code-lookup/",
-   "changed": "2026-11-30",
-   "next": "2026-12-07",
+   "changed": "2026-12-07",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     },
     {
      "id": "federal-rule-texts",
@@ -13934,18 +13934,18 @@
   },
   {
    "path": "/costco-diapers/",
-   "changed": "2026-11-30",
-   "next": "2026-12-06",
+   "changed": "2026-12-08",
+   "next": "2026-12-21",
    "tasks": [
     {
      "id": "costco-diaper-prices",
      "what": "Kirkland, Huggies Plus, Pampers Swaddlers Ultra, Pull-Ups, Easy Ups and baby wipes at Costco: every size, offers, ratings, Seattle shelf",
-     "due": "2026-12-07"
+     "due": "2026-12-21"
     },
     {
      "id": "sams-diaper-prices",
      "what": "Member's Mark diapers and wipes at Sam's Club: every size, Dallas setting",
-     "due": "2026-12-06"
+     "due": "2027-01-05"
     }
    ],
    "claims": 0,
@@ -13953,18 +13953,18 @@
   },
   {
    "path": "/costco-toilet-paper/",
-   "changed": "2026-11-05",
-   "next": "2026-12-05",
+   "changed": "2026-12-06",
+   "next": "2027-01-05",
    "tasks": [
     {
      "id": "costco-toilet-paper-prices",
      "what": "Every toilet paper pack at Costco, plus the Sam's Club comparison",
-     "due": "2026-12-05"
+     "due": "2027-01-05"
     },
     {
      "id": "sams-toilet-paper-offers",
      "what": "Sam's Club toilet paper prices for the Costco comparison",
-     "due": "2026-12-05"
+     "due": "2027-01-05"
     },
     {
      "id": "kirkland-tissue-codes",
@@ -13977,13 +13977,13 @@
   },
   {
    "path": "/costco-hot-dogs/",
-   "changed": "2026-11-07",
-   "next": "2026-12-07",
+   "changed": "2026-12-07",
+   "next": "2026-12-31",
    "tasks": [
     {
      "id": "costco-hot-dogs-reads",
      "what": "Costco hot dogs: prices of the 12-link pack and both Dinner Franks packs, and the USDA seal in each listing photo",
-     "due": "2026-12-07"
+     "due": "2027-01-06"
     },
     {
      "id": "usda-establishments",
@@ -14016,13 +14016,13 @@
   },
   {
    "path": "/where-is-subaru-made/",
-   "changed": "2026-12-01",
-   "next": "2026-12-07",
+   "changed": "2026-12-07",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "subaru-origin-reads",
      "what": "Where Subarus are made: NHTSA report and Subaru releases",
-     "due": "2026-12-07"
+     "due": "2027-01-06"
     }
    ],
    "claims": 0,
@@ -14030,13 +14030,13 @@
   },
   {
    "path": "/kirkland-signature/",
-   "changed": "2026-12-01",
-   "next": "2026-12-06",
+   "changed": "2026-12-08",
+   "next": "2026-12-13",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-06"
+     "due": "2026-12-13"
     }
    ],
    "claims": null,
@@ -14045,12 +14045,12 @@
   {
    "path": "/aldi/",
    "changed": "2026-11-09",
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": 47,
@@ -14061,12 +14061,12 @@
   {
    "path": "/members-mark/",
    "changed": "2026-11-09",
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     },
     {
      "id": "walmart-10k-sams-club",
@@ -14082,12 +14082,12 @@
   {
    "path": "/trader-joes/",
    "changed": "2026-11-11",
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": 402,
@@ -14113,13 +14113,13 @@
   },
   {
    "path": "/kirkland-signature/diapers/",
-   "changed": "2026-11-05",
-   "next": "2026-12-05",
+   "changed": "2026-12-06",
+   "next": "2027-01-05",
    "tasks": [
     {
      "id": "kirkland-diaper-prices",
      "what": "Kirkland, Huggies and Pampers diaper prices at Costco",
-     "due": "2026-12-05"
+     "due": "2027-01-05"
     },
     {
      "id": "kirkland-diaper-sfi-code",
@@ -14135,13 +14135,13 @@
   },
   {
    "path": "/kirkland-signature/toilet-paper/",
-   "changed": "2026-11-05",
-   "next": "2026-12-05",
+   "changed": "2026-12-06",
+   "next": "2027-01-05",
    "tasks": [
     {
      "id": "kirkland-tissue-prices",
      "what": "Kirkland, Charmin and Bounty paper prices at Costco",
-     "due": "2026-12-05"
+     "due": "2027-01-05"
     },
     {
      "id": "kirkland-tissue-codes",
@@ -14151,7 +14151,7 @@
     {
      "id": "costco-toilet-paper-prices",
      "what": "Every toilet paper pack at Costco, plus the Sam's Club comparison",
-     "due": "2026-12-05"
+     "due": "2027-01-05"
     }
    ],
    "claims": 3,
@@ -14162,12 +14162,12 @@
   {
    "path": "/kirkland-signature/medicine/",
    "changed": "2026-11-07",
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": 40,
@@ -14177,13 +14177,13 @@
   },
   {
    "path": "/kirkland-signature/rumors/",
-   "changed": "2026-12-01",
-   "next": "2026-12-06",
+   "changed": "2026-12-06",
+   "next": "2027-01-05",
    "tasks": [
     {
      "id": "kirkland-rumors-reads",
      "what": "The eight Kirkland rumors: Lakeridge tag, cranberry bottle, foil box and prices, jelly beans in the US and UK, chocolate bags, plastic wrap, honey, flour",
-     "due": "2026-12-06"
+     "due": "2027-01-05"
     }
    ],
    "claims": 0,
@@ -14205,13 +14205,13 @@
   },
   {
    "path": "/kirkland-signature/coffee/",
-   "changed": "2026-11-08",
-   "next": "2026-12-08",
+   "changed": "2026-12-08",
+   "next": "2027-01-07",
    "tasks": [
     {
      "id": "costco-coffee-listings",
      "what": "Costco's Kirkland coffee listings",
-     "due": "2026-12-08"
+     "due": "2027-01-07"
     }
    ],
    "claims": 2,
@@ -14221,13 +14221,13 @@
   },
   {
    "path": "/kirkland-signature/golf-balls/",
-   "changed": "2026-11-08",
-   "next": "2026-12-08",
+   "changed": "2026-12-08",
+   "next": "2027-01-07",
    "tasks": [
     {
      "id": "usga-balls-kirkland",
      "what": "USGA conforming golf ball list, Kirkland balls",
-     "due": "2026-12-08"
+     "due": "2027-01-07"
     }
    ],
    "claims": 4,
@@ -14238,13 +14238,13 @@
   },
   {
    "path": "/kirkland-signature/golf-clubs/",
-   "changed": "2026-11-08",
-   "next": "2026-12-08",
+   "changed": "2026-12-08",
+   "next": "2027-01-07",
    "tasks": [
     {
      "id": "usga-driver-kirkland",
      "what": "USGA conforming driver head list, Kirkland driver",
-     "due": "2026-12-08"
+     "due": "2027-01-07"
     }
    ],
    "claims": 3,
@@ -14292,12 +14292,12 @@
   {
    "path": "/kirkland-signature/vodka/",
    "changed": "2026-12-01",
-   "next": "2026-12-06",
+   "next": "2026-12-13",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-06"
+     "due": "2026-12-13"
     }
    ],
    "claims": 5,
@@ -14308,12 +14308,12 @@
   {
    "path": "/kirkland-signature/tequila/",
    "changed": "2026-12-01",
-   "next": "2026-12-06",
+   "next": "2026-12-13",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-06"
+     "due": "2026-12-13"
     },
     {
      "id": "tequila-salisbury-appeal",
@@ -14329,12 +14329,12 @@
   {
    "path": "/kirkland-signature/bourbon/",
    "changed": "2026-12-01",
-   "next": "2026-12-06",
+   "next": "2026-12-13",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-06"
+     "due": "2026-12-13"
     }
    ],
    "claims": 3,
@@ -14344,18 +14344,18 @@
   },
   {
    "path": "/kirkland-vs-name-brands/",
-   "changed": "2026-12-01",
-   "next": "2026-12-06",
+   "changed": "2026-12-07",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "kirkland-vs-prices",
      "what": "Kirkland vs name brands: Bounty, Kleenex, Tide and Dawn shelf prices at ZIP 98101",
-     "due": "2026-12-06"
+     "due": "2027-01-05"
     },
     {
      "id": "name-brand-labels",
      "what": "Name-brand labels compared with Kirkland",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": 0,
@@ -14377,13 +14377,13 @@
   },
   {
    "path": "/makers/",
-   "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "changed": "2026-12-08",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     }
    ],
    "claims": 0,
@@ -14392,12 +14392,12 @@
   {
    "path": "/makers/diamond-pet-foods/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     }
    ],
    "claims": 5,
@@ -14408,12 +14408,12 @@
   {
    "path": "/makers/saturn-petcare/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     }
    ],
    "claims": 2,
@@ -14424,12 +14424,12 @@
   {
    "path": "/makers/highline-warren/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "api-oil-licences",
@@ -14445,12 +14445,12 @@
   {
    "path": "/makers/sazerac/",
    "changed": "2026-11-11",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     }
    ],
    "claims": 26,
@@ -14460,13 +14460,13 @@
   },
   {
    "path": "/makers/sm-global/",
-   "changed": "2026-11-08",
-   "next": "2026-12-03",
+   "changed": "2026-12-08",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     }
    ],
    "claims": 4,
@@ -14477,17 +14477,17 @@
   {
    "path": "/makers/perrigo/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": 39,
@@ -14498,17 +14498,17 @@
   {
    "path": "/makers/lnk-international/",
    "changed": "2026-11-12",
-   "next": "2026-12-03",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": 13,
@@ -14519,12 +14519,12 @@
   {
    "path": "/makers/first-quality/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "kirkland-diaper-sfi-code",
@@ -14541,12 +14541,12 @@
   {
    "path": "/makers/georgia-pacific/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "kirkland-tissue-codes",
@@ -14562,12 +14562,12 @@
   {
    "path": "/makers/kruger-products/",
    "changed": "2026-11-08",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "kirkland-tissue-codes",
@@ -14582,15 +14582,15 @@
   },
   {
    "path": "/how-we-know/",
-   "changed": "2026-12-01",
-   "next": "2026-12-08",
+   "changed": "2026-12-08",
+   "next": "2027-01-07",
    "tasks": [],
    "claims": null,
    "stamps": {}
   },
   {
    "path": "/sources/",
-   "changed": "2026-12-05",
+   "changed": "2026-12-08",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14606,7 +14606,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-12-05",
+   "changed": "2026-12-08",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14622,13 +14622,13 @@
   },
   {
    "path": "/where-is-kia-made/",
-   "changed": "2026-12-01",
-   "next": "2026-12-08",
+   "changed": "2026-12-08",
+   "next": "2027-01-07",
    "tasks": [
     {
      "id": "kia-origin-reads",
      "what": "Where Kias are made: NHTSA report and Kia releases",
-     "due": "2026-12-08"
+     "due": "2027-01-07"
     }
    ],
    "claims": 0,
@@ -14637,12 +14637,12 @@
   {
    "path": "/makers/kimberly-clark/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "kmb-filings",
@@ -14669,17 +14669,17 @@
   {
    "path": "/makers/misa-imports/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2026-12-13",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-06"
+     "due": "2026-12-13"
     }
    ],
    "claims": 3,
@@ -14690,12 +14690,12 @@
   {
    "path": "/makers/duracell/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "kirkland-battery-maker-trail",
@@ -14711,12 +14711,12 @@
   {
    "path": "/makers/sun-products/",
    "changed": "2026-12-01",
-   "next": "2026-12-03",
+   "next": "2026-12-16",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "kirkland-laundry-reads",
@@ -14731,18 +14731,18 @@
   },
   {
    "path": "/home/",
-   "changed": "2026-12-05",
-   "next": "2026-12-03",
+   "changed": "2026-12-08",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "maker-pages",
      "what": "Company pages: registers, recalls and the companies' own pages",
-     "due": "2026-12-03"
+     "due": "2027-01-06"
     },
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": null,
@@ -14750,7 +14750,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-12-05",
+   "changed": "2026-12-08",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -14863,12 +14863,12 @@
   {
    "path": "/kirkland-signature/wine/",
    "changed": "2026-12-01",
-   "next": "2026-12-06",
+   "next": "2026-12-13",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-06"
+     "due": "2026-12-13"
     },
     {
      "id": "federal-rule-texts",
@@ -14882,12 +14882,12 @@
   {
    "path": "/kirkland-signature/beer/",
    "changed": "2026-11-08",
-   "next": "2026-12-06",
+   "next": "2026-12-13",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-06"
+     "due": "2026-12-13"
     },
     {
      "id": "federal-rule-texts",
@@ -14901,12 +14901,12 @@
   {
    "path": "/great-value/",
    "changed": "2026-11-09",
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": 49,
@@ -15774,23 +15774,23 @@
   },
   {
    "path": "/who-makes-tire-brands/",
-   "changed": "2026-12-01",
-   "next": "2026-12-07",
+   "changed": "2026-12-07",
+   "next": "2026-12-14",
    "tasks": [
     {
      "id": "nhtsa-tire-recalls",
      "what": "NHTSA tire recalls and their Part 573 reports",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     },
     {
      "id": "tire-brands-owners",
      "what": "Tire brand trademark owners (USPTO)",
-     "due": "2027-02-28"
+     "due": "2027-03-07"
     },
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-07"
+     "due": "2026-12-14"
     }
    ],
    "claims": 0,
@@ -16270,6 +16270,138 @@
  ],
  "done": [
   {
+   "on": "2026-12-08",
+   "task": "costco-coffee-listings",
+   "what": "Nineteen Kirkland coffees on Costco.com",
+   "result": "Decaf House Blend, the one bag that credits Starbucks, can't be delivered in Seattle right now. Eighteen more coffees credit nobody. One bag came off our table: the 3 lb Decaffeinated Dark Roast no longer turns up when you search Costco."
+  },
+  {
+   "on": "2026-12-08",
+   "task": "usga-driver-kirkland",
+   "what": "Conforming driver heads, December 7 edition",
+   "result": "Kirkland's driver sits on page 943 of 1,264: 10.5 degrees, SM Global, LLC, markings word for word as in the November 2 edition. Still no left-handed or second loft."
+  },
+  {
+   "on": "2026-12-08",
+   "task": "usga-balls-kirkland",
+   "what": "Conforming ball list, December update",
+   "result": "Two balls marked Smyth, one white and one yellow, have joined SM Global's entries since November, making eight. Kirkland's three Performance + balls and the Tour Performance are among them, as before."
+  },
+  {
+   "on": "2026-12-08",
+   "task": "kia-origin-reads",
+   "what": "Kia assembly: NHTSA's 2027 filing and kiamedia.com",
+   "result": "Kia priced its first Seltos Hybrid on Dec 3, from $28,390, without saying where it is built; the release's footnote of US-assembled models still runs EV6, EV9, Sportage, gas Sorento and Telluride. The Sportage Hybrid's other plant hasn't been named, and NHTSA's 2027 file dates from June."
+  },
+  {
+   "on": "2026-12-08",
+   "task": "costco-diaper-prices",
+   "what": "Costco diapers after the Kudos offer",
+   "result": "The Kudos discount ran out on Dec 6 as printed, and all six sizes are $47.99 again: 34 cents a diaper at size 1, 60 at size 6. Pull-Ups and Easy Ups hold at $31.99 until Dec 20. The Kirkland, Huggies and Pampers boxes cost what they did two days earlier."
+  },
+  {
+   "on": "2026-12-07",
+   "task": "costco-hot-dogs-reads",
+   "what": "Costco hot dog packs: prices and the USDA seal in each listing photo",
+   "result": "Both food-court packs on Business Center went up: the 15-link Dinner Franks from $22.59 to $22.79 and the 120-link case from $125.99 to $126.99, read at ZIP 98115. The 12-link pack is still $19.99 at the Seattle warehouse. The seals say what they said in November: EST. 18532, Tracy, on the 12-link pack and the case label, and nothing printed in the seal on any of the 15-link pack's three photos, so no stamp moves and nothing points to Morris."
+  },
+  {
+   "on": "2026-12-07",
+   "task": "name-brand-labels",
+   "what": "Weekly read of the name-brand labels the Kirkland comparison uses",
+   "result": "Label files refreshed"
+  },
+  {
+   "on": "2026-12-07",
+   "task": "maker-pages",
+   "what": "Monthly re-read of the company pages' registers and recalls",
+   "result": "2 pet food register searches, 6 recall pulls"
+  },
+  {
+   "on": "2026-12-07",
+   "task": "kirkland-medicine-labels",
+   "what": "Weekly read of Kirkland medicine labels and FDA approval holders",
+   "result": "50 Costco labels; 0 to review"
+  },
+  {
+   "on": "2026-12-07",
+   "task": "openfda-leads",
+   "what": "Weekly search of FDA recall records for store brands",
+   "result": "1 new recall found; 19 waiting for review"
+  },
+  {
+   "on": "2026-12-07",
+   "task": "edgar-ownership",
+   "what": "Weekly check of SEC deal filings by the companies we cite",
+   "result": "0 new deal filings from 89 companies; 0 waiting for review"
+  },
+  {
+   "on": "2026-12-07",
+   "task": "nhtsa-tire-recalls",
+   "what": "Weekly read of NHTSA tire recalls and their Part 573 reports",
+   "result": "203 tire recalls; 115 print a plant code; 0 new reports read"
+  },
+  {
+   "on": "2026-12-07",
+   "task": "nhtsa-tire-plants",
+   "what": "Weekly pull of NHTSA tire plant codes",
+   "result": "1,249 codes; 1 changed"
+  },
+  {
+   "on": "2026-12-07",
+   "task": "subaru-origin-reads",
+   "what": "Where Subarus are made: NHTSA's yearly report and Subaru's newsroom",
+   "result": "Nothing moves. NHTSA's 2027 parts-content report is still the June 8 file (same SHA-256), so it has no Subaru rows yet, and the 2026 report is the October file we already parsed. Subaru's releases from Nov 3 to Dec 3 cover sales, awards and BRZ tS pricing and name no new assembly line; its Oct 22 Outback pricing release still says the 2027 Outback is assembled in Gunma, Japan, as the page does."
+  },
+  {
+   "on": "2026-12-06",
+   "task": "sams-toilet-paper-offers",
+   "what": "Sam's Club toilet paper beside the Costco read",
+   "result": "Charmin Ultra Soft has Instant Savings, $24.38 instead of $29.38 until Dec 29; Sam's card still prints its regular 3.9 cents per sq ft, so the table uses 3.2. Member's Mark, Marathon Jumbo Roll, Quilted Northern, POM and Scott 1000 unchanged. Sam's Club also sells Charmin Ultra Strong, 32 rolls of 209, at $29.98."
+  },
+  {
+   "on": "2026-12-06",
+   "task": "kirkland-vs-prices",
+   "what": "Shelf prices for the Bounty, Kleenex, Tide and Dawn pairs",
+   "result": "List prices held in all four pairs. Three of the name brands are on manufacturer's savings until Dec 20: Tide Pods Free & Gentle $6 off, Kleenex Ultra Soft $4.50 off and Bounty $5.60 off. Kleenex on offer, $20.49 for 1,020 tissues, comes within a few cents per 100 of Kirkland's $19.99 for 1,008. The rows keep list prices and name the offer and its end date. Dawn Platinum is still $13.99 against $9.99."
+  },
+  {
+   "on": "2026-12-06",
+   "task": "sams-diaper-prices",
+   "what": "Member's Mark diapers and wipes at Sam's Club, Dallas",
+   "result": "All nine sizes, Newborn to 8, and the 1,152-count wipes cost what they did on Nov 6. First read done in Claude in Chrome, which now loads samsclub.com, so no saved pages were needed."
+  },
+  {
+   "on": "2026-12-06",
+   "task": "kirkland-rumors-reads",
+   "what": "The eight Kirkland rumors: gallery photos, the Lakeridge law tag and the foil and juice prices",
+   "result": "No verdict moves. The Lakeridge tag PDF hashes the same as in November, and the cranberry, chocolate chip, honey, flour and plastic wrap photos are the same files. Costco swapped the photos of its 18-inch heavy duty foil: the new box carries no Reynolds name and its back says only Distributed by Costco, Made in the USA with imported materials. The 12-inch box still prints Reynolds Foodservice Foil, RK611, so the page now leads with it and dates the RK624 box to November. Reynolds Wrap's $7 offer ended, which puts it at $7.24 per 100 sq ft against Kirkland's $5.50. Cranberry juice went up ten cents in the warehouse, to $8.59. Still no Kirkland jelly beans on costco.com."
+  },
+  {
+   "on": "2026-12-06",
+   "task": "costco-diaper-prices",
+   "what": "Costco diapers, training pants and wipes, size by size, a day early",
+   "result": "Every box price matches Nov 24. Kudos' $10 offer runs through today, so tomorrow's read is still booked to log it ending. Pull-Ups and Easy Ups stay $31.99 in every size until Dec 20; Pull-Ups 2T-3T is still out of stock at Seattle. Kirkland and RICO wipes unchanged."
+  },
+  {
+   "on": "2026-12-06",
+   "task": "kirkland-diaper-prices",
+   "what": "Kirkland diapers, every size, with Huggies Plus and Pampers Swaddlers Ultra beside them",
+   "result": "Kirkland is at regular price in all seven sizes, $24.99 for sizes 1 and 2, $39.99 for 3 to 6 and $34.99 for size 7, and neither name brand has an offer. The 16 to 32 cents line on the page still holds. Size 1-2 reviews went from 141 to 184 since Nov 5."
+  },
+  {
+   "on": "2026-12-06",
+   "task": "kirkland-tissue-prices",
+   "what": "Kirkland bath tissue, Ultra Soft, paper towels, Charmin and Bounty at Costco",
+   "result": "Same prices as Nov 5 for all five list prices. Bounty Advanced has $5.60 manufacturer's savings from Nov 16 to Dec 20, $27.39 online and $22.89 in the warehouse, so the towel table shows it under the list price until then. The note that Charmin was out of stock online came off the price table: it's orderable again."
+  },
+  {
+   "on": "2026-12-06",
+   "task": "costco-toilet-paper-prices",
+   "what": "Every toilet paper listing at Costco, one page at a time, Seattle warehouse",
+   "result": "A new pack is on the shelf: Charmin Ultra Strong, 30 rolls of 220 sheets, $36.99 online with $6.50 off from Dec 1 to 31 and no warehouse price. The other ten packs kept their November prices. Seattle now stocks both Kirkland packs (it had run out of both on Nov 5), and Charmin Ultra Soft can be ordered online again. Costco's category page wouldn't load past its placeholders, so the bath tissue search, 95 results, stood in for the shelf count."
+  },
+  {
    "on": "2026-12-05",
    "task": "wam-wayback-saves",
    "what": "Checked whether the reordered archive queue is draining",
@@ -16437,96 +16569,6 @@
    "task": "tire-age-carmaker-followup",
    "what": "Second re-check of the Honda and Toyota manuals behind the tire age table",
    "result": "Toyota: 2025 RAV4 manual opened live at the address toyota.com now uses, byte for byte the copy we quoted, so the link was switched to it; no 2026 manual posted yet. Honda: manual server still down for maintenance, no archived 2026 copy. Re-booked for Nov 26."
-  },
-  {
-   "on": "2026-11-09",
-   "task": "costco-diaper-prices",
-   "what": "Costco Pull-Ups, Easy Ups and baby wipes, every size, read in a browser",
-   "result": "No change: training pants $39.99 at every size; Kirkland wipes $23.99 online, $19.99 at the warehouse"
-  },
-  {
-   "on": "2026-11-09",
-   "task": "name-brand-labels",
-   "what": "Weekly read of the name-brand labels the Kirkland comparison uses",
-   "result": "Label files refreshed"
-  },
-  {
-   "on": "2026-11-09",
-   "task": "kirkland-medicine-labels",
-   "what": "Weekly read of Kirkland medicine labels and FDA approval holders",
-   "result": "50 Costco labels; 0 to review"
-  },
-  {
-   "on": "2026-11-09",
-   "task": "openfda-leads",
-   "what": "Weekly search of FDA recall records for store brands",
-   "result": "0 new recalls found; 38 waiting for review"
-  },
-  {
-   "on": "2026-11-09",
-   "task": "nhtsa-tire-plants",
-   "what": "Weekly pull of NHTSA tire plant codes",
-   "result": "1,246 codes; 1 changed"
-  },
-  {
-   "on": "2026-11-08",
-   "task": "ttb-kirkland",
-   "what": "First weekly read of TTB's Kirkland label approvals",
-   "result": "TTB's registry returned 512 Kirkland approvals completed in the 15 years to 8 November 2026. Early runs that day placed 38 on the spirits pages (11 vodka, 16 tequila, 11 bourbon); the last run also opened every wine and beer form, which put 324 wine and 51 beer labels on the new Kirkland wine and beer answers. 7 spirits approvals were cited by none of our evidence and were listed for a person to read"
-  },
-  {
-   "on": "2026-11-08",
-   "task": "costco-coffee-listings",
-   "what": "Costco's Kirkland coffee listings (browser)",
-   "result": "20 listings read: Decaf House Blend still says Custom Roasted by Starbucks; the other 19 name no roaster (10 newly listed)"
-  },
-  {
-   "on": "2026-11-08",
-   "task": "usga-driver-kirkland",
-   "what": "USGA driver head list, Kirkland (browser)",
-   "result": "Edition effective Nov 2, 2026, page 937: Kirkland Signature Driver 10.5 under SM Global, LLC"
-  },
-  {
-   "on": "2026-11-08",
-   "task": "usga-balls-kirkland",
-   "what": "USGA ball list, Kirkland (browser)",
-   "result": "November list (Nov 4): same four Kirkland balls, all SM Global LLC"
-  },
-  {
-   "on": "2026-11-04",
-   "task": "kirkland-battery-prices",
-   "what": "Kirkland and Duracell battery prices at Costco (hand re-read in a browser)",
-   "result": "No change: Kirkland AA 48 $16.99, $14.99 with $2 off valid through Nov 15; Duracell Coppertop AA 40 $20.99; both in stock."
-  },
-  {
-   "on": "2026-11-04",
-   "task": "costco-car-battery-prices",
-   "what": "Costco car battery prices by group size (hand re-read in a browser, same day as the first read)",
-   "result": "No change: all 12 group sizes and 19 items at the same prices at ZIPs 75254, 98101 and 10001 (standard $114.99-$129.99, AGM $179.99-$184.99, $15 core); 2012 Malibu 2.4L still no result; online AGM 1624802 still $299.99 and out of stock (the search tile showed $199.99, the product page $299.99)."
-  },
-  {
-   "on": "2026-11-04",
-   "task": "tire-age-carmaker-followup",
-   "what": "Re-check of the carmaker manuals behind the tire age table",
-   "result": "Nissan: live 2026 Rogue manual read, same advice as 2024 (technician check over 6 years, spare included). Honda manual server still down; Toyota PDF still refuses our request. Both re-booked for Nov 12."
-  },
-  {
-   "on": "2026-11-02",
-   "task": "openfda-leads",
-   "what": "Weekly search of FDA recall records for store brands",
-   "result": "0 new recalls found; 50 waiting for review"
-  },
-  {
-   "on": "2026-11-02",
-   "task": "nhtsa-tire-plants",
-   "what": "Weekly pull of NHTSA tire plant codes",
-   "result": "1,246 codes; no changes"
-  },
-  {
-   "on": "2026-11-02",
-   "task": "usda-establishments",
-   "what": "First load of the USDA plant directory (edition of Oct 26, 2026), downloaded in a browser",
-   "result": "7,257 establishments loaded"
   }
  ]
 }

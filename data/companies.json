@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "count": 14,
  "rows": [
   {
@@ -221,8 +221,8 @@
    "fda_recall_store_names": "",
    "plants": 0,
    "page": "https://whoactuallymakes.com/makers/sm-global/",
-   "last_checked": "2026-11-08",
-   "next_check": "2026-12-08"
+   "last_checked": "2026-12-08",
+   "next_check": "2027-01-07"
   },
   {
    "company_slug": "sun-products",

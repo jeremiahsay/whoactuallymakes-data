@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "count": 214,
  "rows": [
   {
@@ -88,7 +88,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12263",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Tractor Supply",
    "live": true
@@ -103,7 +103,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12730",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Amazon",
    "live": true
@@ -118,7 +118,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12237",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Kirkland Signature",
    "live": true
@@ -133,7 +133,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12875",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Mid-States Distributing",
    "live": true
@@ -148,7 +148,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/13084",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Walmart",
    "live": true
@@ -163,7 +163,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/15948",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Nutra Nuggets Pet Food",
    "live": true
@@ -178,7 +178,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12783",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Member’s Mark",
    "live": true
@@ -193,7 +193,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/13083",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Authority Pet Food Company",
    "live": true
@@ -208,7 +208,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12438",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Professional Pet Foods",
    "live": true
@@ -223,7 +223,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12439",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Country Value",
    "live": true
@@ -238,7 +238,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/13085",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Simply Nourish Pet Food Company",
    "live": true
@@ -253,7 +253,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12264",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Sugar Creek Pet Products",
    "live": true
@@ -268,7 +268,7 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12821",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Midco Distributing",
    "live": false
@@ -283,7 +283,7 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12381",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Nature's Domain Pet Foods",
    "live": false
@@ -298,7 +298,7 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12437",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/diamond-pet-foods/",
    "label_group": "Premium Edge Pet Foods",
    "live": false
@@ -1453,7 +1453,7 @@
    "first": "2014-12-31",
    "last": "2022-10-26",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0014-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
    "label_group": "Walgreens",
    "live": true
@@ -1468,7 +1468,7 @@
    "first": "2021-07-28",
    "last": "2021-07-28",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0665-2021%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
    "label_group": "AmerisourceBergen",
    "live": true
@@ -1483,7 +1483,7 @@
    "first": "2022-09-07",
    "last": "2022-09-07",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1472-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
    "label_group": "CVS",
    "live": true
@@ -1498,7 +1498,7 @@
    "first": "2024-12-18",
    "last": "2024-12-18",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0115-2025%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
    "label_group": "Kirkland Signature",
    "live": true
@@ -1513,7 +1513,7 @@
    "first": "2019-08-07",
    "last": "2019-08-07",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1630-2019%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/lnk-international/",
    "label_group": "Walmart",
    "live": true
@@ -2158,7 +2158,7 @@
    "first": "2013-11-27",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0586-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Kroger",
    "live": true
@@ -2173,7 +2173,7 @@
    "first": "2014-09-03",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0903-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "CVS",
    "live": true
@@ -2188,7 +2188,7 @@
    "first": "2013-11-27",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0583-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Walgreens",
    "live": true
@@ -2203,7 +2203,7 @@
    "first": "2013-11-27",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0906-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Meijer",
    "live": true
@@ -2218,7 +2218,7 @@
    "first": "2013-11-27",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0608-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Rite Aid",
    "live": true
@@ -2233,7 +2233,7 @@
    "first": "2013-11-27",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0593-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "H-E-B",
    "live": true
@@ -2248,7 +2248,7 @@
    "first": "2013-04-03",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0580-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Walmart",
    "live": true
@@ -2263,7 +2263,7 @@
    "first": "2013-11-27",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0912-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Topco",
    "live": true
@@ -2278,7 +2278,7 @@
    "first": "2013-11-27",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0910-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Target",
    "live": true
@@ -2293,7 +2293,7 @@
    "first": "2015-12-30",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0590-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Dollar General",
    "live": true
@@ -2308,7 +2308,7 @@
    "first": "2022-01-12",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0900-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Amazon",
    "live": true
@@ -2323,7 +2323,7 @@
    "first": "2013-11-27",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0605-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Foodhold USA",
    "live": true
@@ -2338,7 +2338,7 @@
    "first": "2013-11-27",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0909-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Publix",
    "live": true
@@ -2353,7 +2353,7 @@
    "first": "2013-11-27",
    "last": "2022-01-12",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0337-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "McKesson",
    "live": true
@@ -2368,7 +2368,7 @@
    "first": "2015-12-30",
    "last": "2020-03-25",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1018-2020%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Shopko",
    "live": true
@@ -2383,7 +2383,7 @@
    "first": "2013-11-27",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0610-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "SuperValu",
    "live": true
@@ -2398,7 +2398,7 @@
    "first": "2013-11-27",
    "last": "2015-12-30",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0525-2016%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Cardinal Health",
    "live": true
@@ -2413,7 +2413,7 @@
    "first": "2013-11-27",
    "last": "2018-11-28",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0266-2019%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "DZA Brands",
    "live": true
@@ -2428,7 +2428,7 @@
    "first": "2020-03-25",
    "last": "2020-03-25",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1012-2020%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Harris Teeter",
    "live": true
@@ -2443,7 +2443,7 @@
    "first": "2022-01-12",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0901-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "BJ's",
    "live": true
@@ -2458,7 +2458,7 @@
    "first": "2022-03-02",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0609-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Better Living Brands (Albertsons)",
    "live": true
@@ -2473,7 +2473,7 @@
    "first": "2020-03-25",
    "last": "2022-01-12",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0355-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Kirkland Signature",
    "live": true
@@ -2488,7 +2488,7 @@
    "first": "2022-01-12",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0618-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Major Pharmaceuticals",
    "live": true
@@ -2503,7 +2503,7 @@
    "first": "2023-07-19",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0902-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Adusa",
    "live": true
@@ -2518,7 +2518,7 @@
    "first": "2016-02-03",
    "last": "2016-02-03",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0587-2016%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "American Sales Company",
    "live": true
@@ -2533,7 +2533,7 @@
    "first": "2015-12-30",
    "last": "2015-12-30",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0525-2016%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "AmerisourceBergen",
    "live": true
@@ -2548,7 +2548,7 @@
    "first": "2015-12-30",
    "last": "2015-12-30",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0525-2016%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Hy-Vee",
    "live": true
@@ -2563,7 +2563,7 @@
    "first": "2023-07-19",
    "last": "2023-07-19",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0904-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Military exchanges",
    "live": true
@@ -2578,7 +2578,7 @@
    "first": "2023-04-12",
    "last": "2023-04-12",
    "record_url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0732-2023%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Nestlé (Gerber)",
    "live": true
@@ -2593,7 +2593,7 @@
    "first": "2022-03-02",
    "last": "2022-03-02",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0581-2022%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Rugby Laboratories",
    "live": true
@@ -2608,7 +2608,7 @@
    "first": "2013-11-27",
    "last": "2013-11-27",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-004-2014%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Toys R Us",
    "live": true
@@ -2623,7 +2623,7 @@
    "first": "2015-12-30",
    "last": "2015-12-30",
    "record_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0525-2016%22",
-   "read_on": "2026-11-03",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/perrigo/",
    "label_group": "Wakefern",
    "live": true
@@ -2668,7 +2668,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12796",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
    "label_group": "Tractor Supply",
    "live": true
@@ -2683,7 +2683,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/13101",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
    "label_group": "Kirkland Signature",
    "live": true
@@ -2698,7 +2698,7 @@
    "first": "",
    "last": "2027-12-31",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/13202",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
    "label_group": "Walmart",
    "live": true
@@ -2713,7 +2713,7 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/13223",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
    "label_group": "Dollar Tree (Greenbrier International)",
    "live": false
@@ -2728,7 +2728,7 @@
    "first": "",
    "last": "",
    "record_url": "https://lars.ndda.nd.gov/public/productListing/12795",
-   "read_on": "2026-12-01",
+   "read_on": "2026-12-07",
    "company_page": "https://whoactuallymakes.com/makers/saturn-petcare/",
    "label_group": "Walmart",
    "live": false
@@ -3148,7 +3148,7 @@
    "first": "2026-11-03",
    "last": "",
    "record_url": "https://www.usga.org/ConformingGolfBall/ | https://www.costco.com/p/-/kirkland-signature-v30-golf-ball-2-dozen/4000291493",
-   "read_on": "2026-11-08",
+   "read_on": "2026-12-08",
    "company_page": "https://whoactuallymakes.com/makers/sm-global/",
    "label_group": "Kirkland Signature",
    "live": true
@@ -3163,7 +3163,7 @@
    "first": "2026-11-03",
    "last": "",
    "record_url": "https://www.usga.org/ConformingGolfBall/",
-   "read_on": "2026-11-08",
+   "read_on": "2026-12-08",
    "company_page": "https://whoactuallymakes.com/makers/sm-global/",
    "label_group": "Kirkland Signature",
    "live": true
@@ -3177,8 +3177,8 @@
    "count": 1,
    "first": "2025-01",
    "last": "",
-   "record_url": "https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.golfmonthly.com/news/costco-kirkland-signature-driver-goes-on-sale",
-   "read_on": "2026-11-08",
+   "record_url": "https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.golfmonthly.com/news/costco-kirkland-signature-driver-goes-on-sale",
+   "read_on": "2026-12-08",
    "company_page": "https://whoactuallymakes.com/makers/sm-global/",
    "label_group": "Kirkland Signature",
    "live": true

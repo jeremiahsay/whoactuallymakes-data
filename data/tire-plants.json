@@ -1,12 +1,12 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "source": {
   "publisher": "NHTSA",
   "name": "vPIC tire plant codes",
   "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
-  "list_changed": "2026-11-30",
-  "raw_sha256": "e11a41c3dc048980dc09b6dab1b583899671191bab95a4a885edd0255b4bf235"
+  "list_changed": "2026-12-07",
+  "raw_sha256": "029f9b14f0dc1475e57f8394313f7d422ca9171375224e395f67380951a981c9"
  },
  "rule": {
   "cite": "49 CFR 574.5",
@@ -8855,8 +8855,8 @@
   [
    "1PE",
    "PE",
-   "MRF LTD. TRICHY (BLAS TYRE PLANT)",
-   "Perambalur Dist",
+   "MRF LIMITED (TRICHY BIAS TYRE PLANT)",
+   "Perambalur",
    "Tamil Nadu",
    "India",
    "Active"

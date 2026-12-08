@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-06",
+ "generated": "2026-12-08",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18468,
+ "records": 18540,
  "datasets": [
   {
    "id": "claims",
@@ -35,7 +35,7 @@
    "rights": "Quoted words belong to their publishers; most records are US government work. CC BY covers our rows.",
    "based_on": [],
    "records": 747,
-   "updated": "2026-12-01",
+   "updated": "2026-12-08",
    "fields": [
     {
      "name": "claim_id",
@@ -151,8 +151,8 @@
      "summary": "The USGA and R&A list of conforming golf balls lists all three Kirkland Signature Performance + balls, white and yellow, under SM Global LLC as manufacturer. Costco sells today's ball as the Performance Plus V3.0; the list doesn't say which version each listing is.",
      "evidence_ids": "ev-usga-ks-golf-balls-sm-global | ev-costco-ks-golf-ball-v3",
      "evidence_urls": "https://www.usga.org/ConformingGolfBall/ | https://www.costco.com/p/-/kirkland-signature-v30-golf-ball-2-dozen/4000291493",
-     "last_checked": "2026-11-08",
-     "next_check": "2026-12-08",
+     "last_checked": "2026-12-08",
+     "next_check": "2027-01-07",
      "page": "https://whoactuallymakes.com/kirkland-signature/golf-balls/"
     },
     {
@@ -169,11 +169,11 @@
      "region": "USGA and R&A list (worldwide)",
      "variant": "Kirkland Signature Driver, 10.5 degrees",
      "on_label": "“Kirkland, Signature” and the loft on the sole",
-     "summary": "The USGA and R&A list of conforming driver heads lists the Kirkland Signature Driver (10.5 degrees) under SM Global, LLC as manufacturer, from the January 20, 2025 edition through the edition effective November 2, 2026.",
-     "evidence_ids": "ev-usga-cdh-2026-11-ks-driver | ev-usga-cdh-2025-01-ks-driver | ev-gm-ks-driver-2023-12",
-     "evidence_urls": "https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.golfmonthly.com/news/costco-kirkland-signature-driver-goes-on-sale",
-     "last_checked": "2026-11-08",
-     "next_check": "2026-12-08",
+     "summary": "The USGA and R&A list of conforming driver heads lists the Kirkland Signature Driver (10.5 degrees) under SM Global, LLC as manufacturer, from the January 20, 2025 edition through the edition effective December 7, 2026.",
+     "evidence_ids": "ev-usga-cdh-2026-12-ks-driver | ev-usga-cdh-2026-11-ks-driver | ev-usga-cdh-2025-01-ks-driver | ev-gm-ks-driver-2023-12",
+     "evidence_urls": "https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.usga.org/ConformingGolfClub/ConformingClubList_M.pdf | https://www.golfmonthly.com/news/costco-kirkland-signature-driver-goes-on-sale",
+     "last_checked": "2026-12-08",
+     "next_check": "2027-01-07",
      "page": "https://whoactuallymakes.com/kirkland-signature/golf-clubs/"
     },
     {
@@ -243,13 +243,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/claims.json",
-     "bytes": 674441,
-     "sha256": "170c1d0596a0cc05af90d40dbdf36beca3364e7cbdaf95186a3dcbdc240f7009"
+     "bytes": 674540,
+     "sha256": "46c6ab64bd1a2ce497fc1d5356c0b739dd91b5426aa75406cc66088f965e2818"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/claims.csv",
-     "bytes": 416780,
-     "sha256": "598b1da6f279688c8e30ba77aa7c621ef96eb4a19728873c4c76b6dae8e1dc30"
+     "bytes": 416879,
+     "sha256": "4e4c660737635092dc586e48f5fbc567a9a7bc6216d315fae4a13c370766c4bc"
     }
    }
   },
@@ -276,7 +276,7 @@
     "https://open.fda.gov/apis/drug/enforcement/"
    ],
    "records": 14,
-   "updated": "2026-12-01",
+   "updated": "2026-12-08",
    "fields": [
     {
      "name": "company_slug",
@@ -445,12 +445,12 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/companies.json",
      "bytes": 8216,
-     "sha256": "17f7dec62b6692be88376b8e7a133eda928a9371057466e2ba631ddf8d090f9d"
+     "sha256": "2a0391a8fadbf89988b16d561ba9138bfbbf62dd3e2d7054ba0a0291059f235b"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/companies.csv",
      "bytes": 3837,
-     "sha256": "46bb2f4113ecdc8cae183b664a060ad3508a43ce9cfaa481dd48e65cae277b92"
+     "sha256": "817b235b0ac5c86a5c557e265a693ef59fb6acb555a2a1dad0cc082558b01671"
     }
    }
   },
@@ -477,7 +477,7 @@
     "https://open.fda.gov/apis/drug/enforcement/"
    ],
    "records": 214,
-   "updated": "2026-12-01",
+   "updated": "2026-12-08",
    "fields": [
     {
      "name": "company_slug",
@@ -625,13 +625,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/company-labels.json",
-     "bytes": 124611,
-     "sha256": "877356d7c6ae193992dc8ee11038469b8b76621165ed057d3add4b2458caea00"
+     "bytes": 124678,
+     "sha256": "3df91f8bbc45f46c9e638aa87f070302942af053a49757f4ba1e8b1d87a98682"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/company-labels.csv",
-     "bytes": 75223,
-     "sha256": "eb46f41a956177f5aee7dddf971ded18b63e633336fe866640118f18b683bfe7"
+     "bytes": 75290,
+     "sha256": "0c1ff3ebdbe38766ab666928f1d2c4c9974e09273cb35b9da74895c5738c53ad"
     }
    }
   },
@@ -657,7 +657,7 @@
     "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-574/section-574.5"
    ],
    "records": 1249,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "fields": [
     {
      "name": "code",
@@ -745,13 +745,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-plants.json",
-     "bytes": 153452,
-     "sha256": "01e1833615b0171f12678ad9fdcad49ba8cea6359d83a63e8c3cc15baaa1ab13"
+     "bytes": 153450,
+     "sha256": "f2ee542099a56e239660256ffc5fa58990cb815622040fecc2ec1df7954d70b7"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-plants.csv",
-     "bytes": 91851,
-     "sha256": "bba72f46eb768ee29417c669964e7eca0fcd2a247fe43dada601d9257199361c"
+     "bytes": 91849,
+     "sha256": "25ec84de2f86ead80aec2c2ec0ef3df0776dc426f89319e8f064e4d842f1763e"
     }
    }
   },
@@ -779,7 +779,7 @@
     "https://tsdr.uspto.gov/"
    ],
    "records": 67,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "fields": [
     {
      "name": "brand",
@@ -948,7 +948,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-brands.json",
      "bytes": 241695,
-     "sha256": "528c0d9a6220bed0743e4dc451666972b1d46bd13bf3e42aaa785b7ca932a7c4"
+     "sha256": "1e5e7a8ea8167976a6316f847f8b39e98c295355d1eab7ab119892b7aff470a5"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-brands.csv",
@@ -1239,8 +1239,8 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22"
    ],
-   "records": 3257,
-   "updated": "2026-12-01",
+   "records": 3269,
+   "updated": "2026-12-08",
    "fields": [
     {
      "name": "id",
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2882298,
-     "sha256": "95b7a036245b39b7a40f4ba0fb9cd3b4d5451f8c07aca3211cf7d9b7a038b187"
+     "bytes": 2894291,
+     "sha256": "f70bd06b219cfdd1a331176a84868e0551d47156a941203b9e19fb619bbf182b"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2451506,
-     "sha256": "2c6a9082b52e6e6c8928f922154e6c85c8933aa5b7874b6eab050b7332b7bcd8"
+     "bytes": 2461895,
+     "sha256": "fb41f833cd272e17373498459efdcdde0a5b9f3ead369722b68b7ea673cf40dd"
     }
    }
   },
@@ -1457,7 +1457,7 @@
     "https://fsc.org/"
    ],
    "records": 458,
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "fields": [
     {
      "name": "id",
@@ -1605,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 512896,
-     "sha256": "08b137f99c2c2e4e4971b6dd4cbdcebd6286cd7647aaaa15340e4a170839f93f"
+     "bytes": 513057,
+     "sha256": "5b34182b5a388dae398e2e09d40b8e66e2599395b952d4aeb72264c01df52e36"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
      "bytes": 208205,
-     "sha256": "7dd62b320f0bd0f6aa5468ee003a42b038a10559751ac2da82f187058c94cc86"
+     "sha256": "976ac7c06dadeffcae6dc430c2b4841d54a6284d0ef8ae2b65983b0a2bfb867f"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 141,
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "fields": [
     {
      "name": "id",
@@ -1833,9 +1833,9 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-11-30",
-     "due": "2026-12-07",
-     "result": "1,249 entries; 2 changes since the previous pull"
+     "last": "2026-12-07",
+     "due": "2026-12-14",
+     "result": "1,249 entries; 1 change since the previous pull"
     },
     {
      "id": "nhtsa-tire-recalls",
@@ -1844,8 +1844,8 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-11-30",
-     "due": "2026-12-07",
+     "last": "2026-12-07",
+     "due": "2026-12-14",
      "result": "203 entries; no changes since the previous pull"
     },
     {
@@ -1866,9 +1866,9 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-11-30",
-     "due": "2026-12-07",
-     "result": "18 recalls waiting for review"
+     "last": "2026-12-07",
+     "due": "2026-12-14",
+     "result": "19 recalls waiting for review"
     },
     {
      "id": "edgar-ownership",
@@ -1877,21 +1877,21 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-01",
-     "due": "2026-12-08",
+     "last": "2026-12-07",
+     "due": "2026-12-14",
      "result": "0 filings waiting for review"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 530317,
-     "sha256": "cced28f4e8d7c472a237693b8b61dbcd36c408ec8dbda1fe7b6fddd106e6a4e6"
+     "bytes": 535096,
+     "sha256": "2c333638d05ee06ff4e4c0c586b078740372fa746f0c226673722983d4cd93f3"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 41519,
-     "sha256": "3718bdf7a9a4c2eef5660576b7808b71ab36357b14c6b1d66a53052ee2f3a8ce"
+     "bytes": 41759,
+     "sha256": "5e46af13ee027d38fa58e9128ecf15a6a1c80eaa5bf1985e18d3d6efe41801c2"
     }
    }
   },
@@ -1922,8 +1922,8 @@
     "https://www.costco.com/p/-/pampers-swaddlers-ultra-diapers-sizes-1---2/4000436297",
     "https://www.costco.com/p/-/pampers-swaddlers-ultra-diapers-sizes-3---7/4000423015"
    ],
-   "records": 90,
-   "updated": "2026-11-24",
+   "records": 150,
+   "updated": "2026-12-08",
    "fields": [
     {
      "name": "read_on",
@@ -2051,13 +2051,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/costco-diaper-prices.json",
-     "bytes": 28351,
-     "sha256": "2d8188703b8feb409807bdfeb34a7c6a2125c74d125f8cc403e16f07686a7a7c"
+     "bytes": 47198,
+     "sha256": "2c0fdc15ef41377ecb6c544a0d7546f4776f3e8b6b281407568a74e92eaa4050"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/costco-diaper-prices.csv",
-     "bytes": 12859,
-     "sha256": "98ce0a361eb6edb6cbe105dd1669ac854a41e691d667d827cb0fb66b9471c238"
+     "bytes": 21385,
+     "sha256": "9db7ab2efff1f4023fac486af06bb0a3b4101f52bd726bcec8ce719487cb0608"
     }
    }
   },
@@ -2080,7 +2080,7 @@
    "rights": "CC BY covers our table. Product names belong to their owners.",
    "based_on": [],
    "records": 63,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "fields": [
     {
      "name": "pair",
@@ -2264,7 +2264,7 @@
      "price_read_on": "2026-11-16",
      "evidence": "ev-wsbtv-ks-batteries-2016",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/batteries/#vs",
-     "read_on": "2026-11-30"
+     "read_on": "2026-12-07"
     },
     {
      "pair": "starbucks",
@@ -2289,14 +2289,14 @@
      "name_brand_label": "",
      "record": "Costco product listing",
      "record_covers": "One decaf",
-     "record_date": "2026-11-08",
+     "record_date": "2026-12-08",
      "price_unit": "",
      "kirkland_cents": "",
      "name_brand_cents": "",
      "price_read_on": "",
      "evidence": "ev-costco-ks-decaf-house-blend",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/coffee/",
-     "read_on": "2026-11-30"
+     "read_on": "2026-12-07"
     },
     {
      "pair": "buffalo-trace",
@@ -2328,7 +2328,7 @@
      "price_read_on": "",
      "evidence": "ev-ttb-ks-bourbon-small-batch-2026 | ev-ttb-ks-bourbon-bib-2026",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/bourbon/",
-     "read_on": "2026-11-30"
+     "read_on": "2026-12-07"
     },
     {
      "pair": "kleenex",
@@ -2357,10 +2357,10 @@
      "price_unit": "100 tissues",
      "kirkland_cents": 198.3,
      "name_brand_cents": 245.0,
-     "price_read_on": "2026-11-06",
+     "price_read_on": "2026-12-06",
      "evidence": "ev-costco-ks-facial-tissue-pack-fsc | ev-fsc-c068161-kimberly-clark | ev-fsc-std-50-001-labelling | ev-kmb-10k-2025-brands",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/toilet-paper/",
-     "read_on": "2026-11-30"
+     "read_on": "2026-12-07"
     },
     {
      "pair": "ocean-spray",
@@ -2392,19 +2392,19 @@
      "price_read_on": "",
      "evidence": "ev-costco-ocean-spray-bottle",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/rumors/#cranberry",
-     "read_on": "2026-11-30"
+     "read_on": "2026-12-07"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.json",
      "bytes": 70225,
-     "sha256": "465db1040cf35c6da1e3bb036f009a2060ff336fd18ac0b99d83397b61c6871e"
+     "sha256": "9da0c02ea367b30aa1dd4f29d10169ea3647a67d1686c5341f468ab3032b6b71"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.csv",
      "bytes": 28912,
-     "sha256": "cb59c29a80a5afbeaca78eaccd9bcafaa26b070f5a2e6ca6ea1dc330d4a51a6e"
+     "sha256": "20a8d1875c560b68222bf68609c273156d3bd2d27cab38103f91ffa7696afe46"
     }
    }
   },
@@ -2779,7 +2779,7 @@
     "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
    ],
    "records": 1190,
-   "updated": "2026-11-29",
+   "updated": "2026-12-08",
    "fields": [
     {
      "name": "model_year",
@@ -2938,7 +2938,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.json",
      "bytes": 532781,
-     "sha256": "77d85bdbfe28ff8e2a96d3094bd2647730b496ed48a2c9aff74547ddcf95b760"
+     "sha256": "d4f218dc366ad912d4f3547a905ad4150c4b6db1bb1d047050d0c600e917f947"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.csv",
