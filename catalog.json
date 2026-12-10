@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-08",
+ "generated": "2026-12-10",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18540,
+ "records": 18562,
  "datasets": [
   {
    "id": "claims",
@@ -1239,8 +1239,8 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22"
    ],
-   "records": 3269,
-   "updated": "2026-12-08",
+   "records": 3270,
+   "updated": "2026-12-10",
    "fields": [
     {
      "name": "id",
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2894291,
-     "sha256": "f70bd06b219cfdd1a331176a84868e0551d47156a941203b9e19fb619bbf182b"
+     "bytes": 2895460,
+     "sha256": "b2942e684733ea2300dbf563a390dd058389af13f9e6ed42d6c01f6926a86990"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2461895,
-     "sha256": "fb41f833cd272e17373498459efdcdde0a5b9f3ead369722b68b7ea673cf40dd"
+     "bytes": 2462929,
+     "sha256": "542d1721c6ebb28c7dcad0d9f9dc91eb3ff4c66a56982dbe12811ae6f59127e0"
     }
    }
   },
@@ -1776,8 +1776,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 141,
-   "updated": "2026-12-08",
+   "records": 140,
+   "updated": "2026-12-10",
    "fields": [
     {
      "name": "id",
@@ -1885,13 +1885,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 535096,
-     "sha256": "2c333638d05ee06ff4e4c0c586b078740372fa746f0c226673722983d4cd93f3"
+     "bytes": 535438,
+     "sha256": "53170c57d7eb07ff955e6478909de6445ac970e9768db6a20bea0c7b7772829a"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 41759,
-     "sha256": "5e46af13ee027d38fa58e9128ecf15a6a1c80eaa5bf1985e18d3d6efe41801c2"
+     "bytes": 41713,
+     "sha256": "e7c41ec91cfdeb9d03db395a7bf196f11e38df1919d1d3b0c6da6969e60ed2c5"
     }
    }
   },
@@ -2779,7 +2779,7 @@
     "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
    ],
    "records": 1190,
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "fields": [
     {
      "name": "model_year",
@@ -2938,7 +2938,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.json",
      "bytes": 532781,
-     "sha256": "d4f218dc366ad912d4f3547a905ad4150c4b6db1bb1d047050d0c600e917f947"
+     "sha256": "ac91b1993da40dc7eea560c92daed4cb9258491bcf427372684bd60a71a48dbc"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.csv",
@@ -2969,8 +2969,8 @@
    "based_on": [
     "https://cacertappliances.energy.ca.gov/Pages/Search/AdvancedSearch.aspx"
    ],
-   "records": 714,
-   "updated": "2026-11-10",
+   "records": 725,
+   "updated": "2026-12-10",
    "fields": [
     {
      "name": "model",
@@ -3075,7 +3075,7 @@
      "filer": "K-Tronics (SuZhou) Technology Co., Ltd",
      "type": "TV",
      "register_list": "Televisions (older test)",
-     "filed": "",
+     "filed": "2016-02-01",
      "screen_inches": 19,
      "width_px": "",
      "archived": false,
@@ -3098,13 +3098,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/insignia-register.json",
-     "bytes": 218128,
-     "sha256": "b92ab636c3c370f1454f8e0cb0e8aaf0defda7eb98d917c326c3dc91a71d2b6b"
+     "bytes": 221466,
+     "sha256": "1b80fc8ca4d2313388f78d1dfbd0f1103399eefdcd288b679db5e8e1c03f850a"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/insignia-register.csv",
-     "bytes": 110642,
-     "sha256": "01d7ca804b0a4497e50c9ddba3de735af76ae67f0ebc8dbb8ae126fa112e4122"
+     "bytes": 112307,
+     "sha256": "0000796f350ea179bfdbea839e056a2e458e32bb59a22a1255c1618d699b5bd5"
     }
    }
   },
@@ -3137,8 +3137,8 @@
    "based_on": [
     "https://cacertappliances.energy.ca.gov/Pages/Search/AdvancedSearch.aspx"
    ],
-   "records": 657,
-   "updated": "2026-11-10",
+   "records": 662,
+   "updated": "2026-12-10",
    "fields": [
     {
      "name": "store_brand",
@@ -3326,13 +3326,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/store-tools-register.json",
-     "bytes": 342655,
-     "sha256": "7ff71ba05c49a05d2704337cf4da43be0591aa81c9e84fe4021b536ceb6107d8"
+     "bytes": 345706,
+     "sha256": "2a074b4b9d075a7c955f8f94703ed212d65cb23df4de56ae5a6746cdd847f61c"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/store-tools-register.csv",
-     "bytes": 138756,
-     "sha256": "bbf72fcaab4e5b93b45c73763466cfc801c3ab15b6f9a47a529118ce4dc606e6"
+     "bytes": 140274,
+     "sha256": "fa7fff342d3d7e661adc1aa7fcb7fd624f19bdbd73d21041df44bdac93600cda"
     }
    }
   },
@@ -3367,7 +3367,7 @@
     "https://www.saferproducts.gov/"
    ],
    "records": 442,
-   "updated": "2026-11-10",
+   "updated": "2026-12-10",
    "fields": [
     {
      "name": "record",
@@ -3486,7 +3486,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/craftsman-records.json",
      "bytes": 156249,
-     "sha256": "e47d7a151e4b354a30198d4232dfdf223f8e015090df38fa88f05f5f349841d9"
+     "sha256": "90253001dd04bee5ce9eff04fe6b2921a7df2623e5ca3446c56be397ad330bc4"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/craftsman-records.csv",
@@ -3518,8 +3518,8 @@
    "based_on": [
     "https://cacertappliances.energy.ca.gov/Pages/Search/AdvancedSearch.aspx"
    ],
-   "records": 533,
-   "updated": "2026-11-10",
+   "records": 539,
+   "updated": "2026-12-10",
    "fields": [
     {
      "name": "model",
@@ -3627,13 +3627,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/onn-tv-register.json",
-     "bytes": 131615,
-     "sha256": "181fbaea061f89fb7a057a33a859e539f0817a6a4f22e7fe43ad5e7cd76e36b0"
+     "bytes": 132995,
+     "sha256": "52946d4764601033f6d03ac5544f79ccaa2ea833b2bb5bf8928588e0a4eaea78"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/onn-tv-register.csv",
-     "bytes": 57462,
-     "sha256": "700061a8fcfb83eb48fd19e12cb9ae28c76bd93cd2b0dc5d352103083691ef04"
+     "bytes": 58008,
+     "sha256": "42939b4fbf5ca1b8c93ee9f2d86f9edf8b70c6b1b2e712dedaf8bcc2a18a5d40"
     }
    }
   },

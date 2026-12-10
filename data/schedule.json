@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-08",
- "last_change": "2026-12-08",
+ "generated": "2026-12-10",
+ "last_change": "2026-12-10",
  "cadence_months": {
   "confirmed": 12,
   "documented": 6,
@@ -156,11 +156,11 @@
     "url": "https://www.toyota.com/owners/warranty-owners-manuals/"
    },
    "file_url": null,
-   "hand_note": "Toyota: see whether toyota.com has posted a 2026 RAV4 owner’s manual (none on Nov 12; its owners’ manuals page would not load in a browser on Nov 25). The table quotes the 2025 manual, re-read live on Nov 12. Honda done Nov 25: the live 2026 CR-V manual says the same as 2024. Nissan done Nov 4.",
+   "hand_note": "Toyota: see whether toyota.com has posted a 2026 RAV4 owner’s manual (none on Nov 12; its owners’ manuals page would not load in a browser on Nov 25). On Dec 10, in Chrome, the 2026 RAV4 page's Owner's Manual list said \"No Manuals Found for your vehicle.\" The table quotes the 2025 manual, re-read live on Nov 12. Honda done Nov 25: the live 2026 CR-V manual says the same as 2024. Nissan done Nov 4.",
    "once": true,
-   "last": "2026-11-25",
-   "due": "2026-12-10",
-   "result": "Every carmaker on the list has a row"
+   "last": "2026-12-10",
+   "due": "2027-01-11",
+   "result": "Toyota's manuals page loaded this time, and for the 2026 RAV4 it shows no owner's manual to download. The table keeps quoting the 2025 manual; we look again in January."
   },
   {
    "id": "maker-pages",
@@ -505,25 +505,6 @@
    "result": "47 rule texts on file"
   },
   {
-   "id": "usda-legend-read",
-   "what": "USDA's letter legend and size bands",
-   "gives": "USDA's own meanings for M, P, V, I and G and for plant sizes, on the USDA establishment number lookup. Until then the page shows counts from the list.",
-   "how": "hand",
-   "every_days": 0,
-   "source": {
-    "id": "usda-fsis-mpi",
-    "name": "USDA FSIS Meat, Poultry and Egg Product Inspection Directory",
-    "publisher": "US Department of Agriculture, Food Safety and Inspection Service",
-    "url": "https://www.fsis.usda.gov/inspection/establishments/meat-poultry-and-egg-product-inspection-directory"
-   },
-   "file_url": null,
-   "hand_note": "Do this with the next list: save the legend PDF and the data documentation in a browser, then update the letters table and the What we don't know section.",
-   "once": true,
-   "last": null,
-   "due": "2026-12-09",
-   "result": "Not read yet: on 2 Dec FSIS's directory page opened in a browser and listed both documentation PDFs, but they showed blank in the viewer and the Wayback Machine could not save them"
-  },
-  {
    "id": "sams-toilet-paper-offers",
    "what": "Sam's Club toilet paper prices for the Costco comparison",
    "gives": "The Sam's Club comparison on Costco toilet paper",
@@ -652,9 +633,9 @@
    "file_url": null,
    "hand_note": "The same NHTSA report, plus Toyota's two global plant lists, read in a browser because Toyota's newsroom turns away automated readers.",
    "once": false,
-   "last": "2026-11-09",
-   "due": "2026-12-09",
-   "result": null
+   "last": "2026-12-09",
+   "due": "2027-01-08",
+   "result": "Toyota's plant lists (dated May 8 and Nov 5) name the same models at every plant; NHTSA has put out no newer report"
   },
   {
    "id": "lexus-origin-reads",
@@ -823,9 +804,9 @@
    "file_url": null,
    "hand_note": "California's appliance register, searched for Insignia by product type. The export is saved and fingerprinted, so the page can show exactly what the register said.",
    "once": false,
-   "last": "2026-11-10",
-   "due": "2026-12-10",
-   "result": "714 filings, 34 companies named"
+   "last": "2026-12-10",
+   "due": "2027-01-09",
+   "result": "725 filings, 34 companies named"
   },
   {
    "id": "store-tools-register",
@@ -842,9 +823,9 @@
    "file_url": null,
    "hand_note": "California's appliance register, searched again for each store brand's battery chargers, saved with the date of the read.",
    "once": false,
-   "last": "2026-11-10",
-   "due": "2026-12-10",
-   "result": "657 filings, 32 companies named"
+   "last": "2026-12-10",
+   "due": "2027-01-09",
+   "result": "662 filings, 32 companies named; 5 new since 10 Nov"
   },
   {
    "id": "craftsman-records",
@@ -861,9 +842,9 @@
    "file_url": null,
    "hand_note": "California's charger register for Craftsman, the four CPSC recall searches, and Stanley Black & Decker's newest 10-Q or 10-K on Craftsman, MTD and Transform Holdco. The EPA archive for 1997 to 2010 doesn't change.",
    "once": false,
-   "last": "2026-11-10",
-   "due": "2026-12-10",
-   "result": "81 charger filings, 32 recalls, 332 engine rows, 11 Sears codes decoded"
+   "last": "2026-12-10",
+   "due": "2027-01-09",
+   "result": "81 charger filings, 32 recalls, 332 engine rows: nothing new since 10 Nov"
   },
   {
    "id": "onn-tv-register",
@@ -880,9 +861,9 @@
    "file_url": null,
    "hand_note": "California's TV lists for onn. (and every brand on the archived lists, for the comparison table), Walmart's newest 10-K or 10-Q on onn. and VIZIO, and the two onn. support sites, read in a browser.",
    "once": false,
-   "last": "2026-11-10",
-   "due": "2026-12-10",
-   "result": "324 Onn TV filings counted, 13 companies, 29 numbers filed by more than one"
+   "last": "2026-12-10",
+   "due": "2027-01-09",
+   "result": "330 Onn TV filings counted, 13 companies, 30 numbers filed by more than one"
   },
   {
    "id": "fcc-id-register",
@@ -899,9 +880,9 @@
    "file_url": null,
    "hand_note": "The FCC's open grantee register, downloaded fresh: if its newest registration date has moved past 22 Mar 2021, the page's wording about the cut-off changes. The FCC Covered List is re-read in a browser.",
    "once": false,
-   "last": "2026-11-10",
-   "due": "2026-12-10",
-   "result": "50,153 grantee codes, registered up to 22 Mar 2021; Covered List dated 6 Nov 2026"
+   "last": "2026-12-10",
+   "due": "2027-01-09",
+   "result": "50,153 grantee codes, still registered up to 22 Mar 2021; Covered List dated 2 Dec 2026"
   },
   {
    "id": "everstart-records",
@@ -13852,7 +13833,7 @@
   {
    "path": "/tire-date-code/",
    "changed": "2026-12-01",
-   "next": "2026-12-10",
+   "next": "2027-01-11",
    "tasks": [
     {
      "id": "tire-age-guidance",
@@ -13862,7 +13843,7 @@
     {
      "id": "tire-age-carmaker-followup",
      "what": "Tire age: Toyota’s 2026 RAV4 manual",
-     "due": "2026-12-10"
+     "due": "2027-01-11"
     },
     {
      "id": "federal-rule-texts",
@@ -13895,17 +13876,12 @@
   {
    "path": "/usda-establishment-number-lookup/",
    "changed": "2026-12-01",
-   "next": "2026-12-09",
+   "next": "2026-12-31",
    "tasks": [
     {
      "id": "usda-establishments",
      "what": "USDA meat, poultry and egg plant directory",
      "due": "2026-12-31"
-    },
-    {
-     "id": "usda-legend-read",
-     "what": "USDA's letter legend and size bands",
-     "due": "2026-12-09"
     },
     {
      "id": "federal-rule-texts",
@@ -14582,7 +14558,7 @@
   },
   {
    "path": "/how-we-know/",
-   "changed": "2026-12-08",
+   "changed": "2026-12-10",
    "next": "2027-01-07",
    "tasks": [],
    "claims": null,
@@ -14606,7 +14582,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-12-08",
+   "changed": "2026-12-10",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14750,7 +14726,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-12-08",
+   "changed": "2026-12-10",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -14916,13 +14892,13 @@
   },
   {
    "path": "/where-is-toyota-made/",
-   "changed": "2026-12-01",
-   "next": "2026-12-09",
+   "changed": "2026-12-09",
+   "next": "2027-01-08",
    "tasks": [
     {
      "id": "toyota-origin-reads",
      "what": "Where Toyotas are made: NHTSA report and Toyota plant lists",
-     "due": "2026-12-09"
+     "due": "2027-01-08"
     }
    ],
    "claims": 0,
@@ -14930,13 +14906,13 @@
   },
   {
    "path": "/insignia/",
-   "changed": "2026-11-10",
-   "next": "2026-12-10",
+   "changed": "2026-12-10",
+   "next": "2027-01-09",
    "tasks": [
     {
      "id": "insignia-register",
      "what": "California appliance register: Insignia filings",
-     "due": "2026-12-10"
+     "due": "2027-01-09"
     }
    ],
    "claims": 0,
@@ -14944,13 +14920,13 @@
   },
   {
    "path": "/store-brand-tools/",
-   "changed": "2026-12-01",
-   "next": "2026-12-10",
+   "changed": "2026-12-10",
+   "next": "2027-01-09",
    "tasks": [
     {
      "id": "store-tools-register",
      "what": "California appliance register: Hart, Hyper Tough, Husky and Harbor Freight battery chargers",
-     "due": "2026-12-10"
+     "due": "2027-01-09"
     }
    ],
    "claims": 0,
@@ -14958,13 +14934,13 @@
   },
   {
    "path": "/craftsman/",
-   "changed": "2026-11-10",
-   "next": "2026-12-10",
+   "changed": "2026-12-10",
+   "next": "2027-01-09",
    "tasks": [
     {
      "id": "craftsman-records",
      "what": "Craftsman records: California charger register, CPSC recalls and Stanley Black & Decker's newest SEC report",
-     "due": "2026-12-10"
+     "due": "2027-01-09"
     },
     {
      "id": "craftsman-com-origin",
@@ -14977,13 +14953,13 @@
   },
   {
    "path": "/onn-tv/",
-   "changed": "2026-11-10",
-   "next": "2026-12-10",
+   "changed": "2026-12-10",
+   "next": "2027-01-09",
    "tasks": [
     {
      "id": "onn-tv-register",
      "what": "Onn TV filings on California's appliance register, Walmart's newest SEC report and the Onn TV support sites",
-     "due": "2026-12-10"
+     "due": "2027-01-09"
     }
    ],
    "claims": 0,
@@ -14991,13 +14967,13 @@
   },
   {
    "path": "/fcc-id-lookup/",
-   "changed": "2026-11-10",
-   "next": "2026-12-10",
+   "changed": "2026-12-10",
+   "next": "2027-01-09",
    "tasks": [
     {
      "id": "fcc-id-register",
      "what": "The FCC's open grantee register, the FCC Covered List, and the FCC grant records the FCC ID page quotes",
-     "due": "2026-12-10"
+     "due": "2027-01-09"
     }
    ],
    "claims": 0,
@@ -16270,6 +16246,54 @@
  ],
  "done": [
   {
+   "on": "2026-12-10",
+   "task": "insignia-register",
+   "what": "Insignia on California's appliance register",
+   "result": "Best Buy filed eight Insignia models on the register's refrigerator and freezer list (NS-UZ18 and NS-UZ21) on 11 November under its own name, so no factory is named for them, and GD Midea filed the NS-AC07PMWH28 portable air conditioner the same day. Pulling the agency's exports instead of copying the results page also brought back two 2015 TCL rows and the filing dates of eleven others that last month's transcript had dropped: 725 filings now, from the same 34 companies."
+  },
+  {
+   "on": "2026-12-10",
+   "task": "onn-tv-register",
+   "what": "Onn TVs on California's register, Walmart's 10-Q and the onn. support sites",
+   "result": "Shenzhen MTC filed six more Onn TVs, the newest on 10 November, so 330 filings now count. One of them, the 32-inch 32S2V1, was already on file from KTC in July, which makes 30 model numbers with two makers. KTC also filed its first 37 Westinghouse sets on 25 November. Walmart's 30 November 10-Q names neither onn. nor VIZIO, and both support sites read exactly as in November."
+  },
+  {
+   "on": "2026-12-10",
+   "task": "tire-age-carmaker-followup",
+   "what": "Toyota's 2026 RAV4 owner's manual",
+   "result": "Toyota's manuals page loaded this time, and for the 2026 RAV4 it shows no owner's manual to download. The table keeps quoting the 2025 manual; we look again in January."
+  },
+  {
+   "on": "2026-12-10",
+   "task": "fcc-id-register",
+   "what": "The FCC's grantee register and Covered List",
+   "result": "The FCC's grantee download is the very file we saved in November, last updated 22 Mar 2021. Its Covered List gained an entry on 2 Dec, RETN US LLC's internet and network services. That is a service, not a device, so the makers and equipment types the page checks FCC IDs against stay the same."
+  },
+  {
+   "on": "2026-12-10",
+   "task": "craftsman-records",
+   "what": "Craftsman chargers, recalls and Stanley Black & Decker's filings",
+   "result": "No new Craftsman charger in California's register and no new Craftsman or Sears recall at CPSC. Stanley Black & Decker's only filing since its 4 Nov quarterly report is a 7 Dec note on selling Hustler mowers, which leaves Craftsman's ownership as the page tells it."
+  },
+  {
+   "on": "2026-12-10",
+   "task": "store-tools-register",
+   "what": "California's charger register for Hart, Hyper Tough, Husky and Harbor Freight's brands",
+   "result": "Five chargers were filed since November. Jiangmen Keye put three under Hyper Tough on 7 Dec and Ningbo Great Pod one on 23 Nov; Alliance Consumer Group, already Husky's busiest filer, filed its 43rd. Hart and every Harbor Freight brand have nothing new."
+  },
+  {
+   "on": "2026-12-09",
+   "task": "toyota-origin-reads",
+   "what": "Toyota's North America and Japan plant lists",
+   "result": "Kentucky through Guanajuato, then Motomachi through Toyota Auto Body: no model has moved plants. The 2027 parts-content filing still dates from June, with the Land Cruiser its only Toyota."
+  },
+  {
+   "on": "2026-12-09",
+   "task": "usda-legend-read",
+   "what": "What USDA's plant letters and size bands mean",
+   "result": "Page 2 of USDA's data guide settles the letters: M meat, P poultry, I imports, G eggs, V voluntary, which is what our counts pointed to. Page 3 defines size by headcount, so the size chart spells out 500, 10 and $2.5 million."
+  },
+  {
    "on": "2026-12-08",
    "task": "costco-coffee-listings",
    "what": "Nineteen Kirkland coffees on Costco.com",
@@ -16521,54 +16545,6 @@
    "task": "kirkland-laundry-reads",
    "what": "All eight Costco laundry listings and the Kirkland back-label photos, after Tide's coupon ended",
    "result": "Tide Original liquid $24.99 warehouse; Kirkland liquid and Free & Clear $14.89 with $3.60 off to Dec 20; Tide Pods Free & Gentle $23.99 on offer to Dec 20; Pacs, Powder and Plant-Based unchanged; labels opened (liquid, Pacs, Powder) name only Costco"
-  },
-  {
-   "on": "2026-11-16",
-   "task": "kirkland-battery-offer",
-   "what": "Kirkland AA 48-pack listing, the day after its $2 offer ended",
-   "result": "Back to $16.99 with no new offer, though the listing still prints the ended offer note; Duracell Coppertop AA 40 is now $18.49 on an offer to Dec 20"
-  },
-  {
-   "on": "2026-11-16",
-   "task": "kirkland-mattress-prices",
-   "what": "Kirkland Lakeridge mattress listings at ZIP 98101, the day after the Pillow Top offer ended",
-   "result": "Pillow Top back to $999.99 queen and $1,199.99 king or California king; Tight Top on a new offer to Dec 20 at $849.99 queen and $949.99 king or California king; law label PDF unchanged (same SHA-256), still Sealy Mattress"
-  },
-  {
-   "on": "2026-11-16",
-   "task": "name-brand-labels",
-   "what": "Weekly read of the name-brand labels the Kirkland comparison uses",
-   "result": "Label files refreshed"
-  },
-  {
-   "on": "2026-11-16",
-   "task": "kirkland-medicine-labels",
-   "what": "Weekly read of Kirkland medicine labels and FDA approval holders",
-   "result": "50 Costco labels; 0 to review"
-  },
-  {
-   "on": "2026-11-16",
-   "task": "openfda-leads",
-   "what": "Weekly search of FDA recall records for store brands",
-   "result": "0 new recalls found; 18 waiting for review"
-  },
-  {
-   "on": "2026-11-16",
-   "task": "nhtsa-tire-plants",
-   "what": "Weekly pull of NHTSA tire plant codes",
-   "result": "1,249 codes; 3 added, 1 changed"
-  },
-  {
-   "on": "2026-11-14",
-   "task": "wam-wayback-saves",
-   "what": "Checked the Wayback save job and the archive warnings",
-   "result": "Not finished: 1,169 evidence records still have no archive copy. The job had saved copies every hour but failed at its rebuild from 13 Nov 03:47 UTC, so none were applied (the car brands build needed pdftotext, which the jobs server lacks; fixed). Re-booked for 21 Nov"
-  },
-  {
-   "on": "2026-11-12",
-   "task": "tire-age-carmaker-followup",
-   "what": "Second re-check of the Honda and Toyota manuals behind the tire age table",
-   "result": "Toyota: 2025 RAV4 manual opened live at the address toyota.com now uses, byte for byte the copy we quoted, so the link was switched to it; no 2026 manual posted yet. Honda: manual server still down for maintenance, no archived 2026 copy. Re-booked for Nov 26."
   }
  ]
 }

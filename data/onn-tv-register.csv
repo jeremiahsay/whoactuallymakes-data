@@ -226,7 +226,11 @@ model,manufacturer_listed,brand_as_filed,register_list,filed,screen_inches,archi
 100150805,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2024-10-10,85,false,false,false
 100150805-CA,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2024-10-10,85,false,false,false
 1100012586,"Guangdong Changhong Electronics Co., LTD.",ONN,Federally tested TVs,2026-05-19,55,false,false,false
+32FHD,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-11-10,32,false,false,false
 32S2V1,"HUIZHOU KTC TECHNOLOGY CO., LTD.",ONN,Federally tested TVs,2026-07-03,32,false,false,false
+32S2V1,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-11-10,32,false,false,false
+32S2V1-CA,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-11-10,32,false,false,false
+32S3V1,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-11-10,32,false,false,false
 40S3VSB1,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-07-27,40,false,false,false
 42N4Y4P-F05,"Shenyang Tongfang Multimedia Co., Ltd.",ONN,TVs and signage displays,2015-01-14,42,false,false,true
 43S3VSB1,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-07-27,43,false,false,false
@@ -530,5 +534,7 @@ W4K75M-1012,"Moka Technology (Guangdong) Co., Ltd",ONN,Federally tested TVs,2026
 W4K75M-1030,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-08-25,75,false,false,false
 W4K85M-1030,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-03-11,85,false,false,false
 W4K85M-1030-CA,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-03-11,85,false,false,false
+WFD32M-1030,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-11-10,32,false,false,false
 WFD40M-1030,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-07-27,40,false,false,false
 WFD43S-0830,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2025-05-22,43,false,false,false
+WHD32M-1030,"Shenzhen MTC Co., Ltd.",ONN,Federally tested TVs,2026-11-10,32,false,false,false
