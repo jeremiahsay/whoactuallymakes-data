@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-10",
- "last_change": "2026-12-10",
+ "generated": "2026-12-12",
+ "last_change": "2026-12-12",
  "cadence_months": {
   "confirmed": 12,
   "documented": 6,
@@ -576,9 +576,9 @@
    "file_url": null,
    "hand_note": "Our server asks the Internet Archive to save a copy of every source we cite that has none yet, a few each hour. Costco and Sam's Club refuse archiving, and a few pages that saved as the wrong page need a copy found another way (for eCFR, the government's annual PDF edition).",
    "once": true,
-   "last": "2026-12-05",
-   "due": "2026-12-12",
-   "result": "It is: 43 sources were still waiting on 5 Dec, down from about 1,143 on 28 Nov. Eighteen records cited a page we had already read from an archive (a Wayback capture, the National Archives' web harvest or an archive.org item), and Wayback will not archive itself, so those links now count as their own archive copy. The 38 left are pages that turn the Archive away every time, mostly carmaker press sites, luxury-brand FAQs, Bloomberg and eBay listings; each needs its own decision on 12 Dec."
+   "last": "2026-12-12",
+   "due": "2027-01-12",
+   "result": "30 sources still without an archived copy"
   },
   {
    "id": "subaru-origin-reads",
@@ -899,9 +899,9 @@
    "file_url": null,
    "hand_note": "California's charger register for EverStart and EverStart maxx, Walmart's eight EverStart listings and the warranty sheet they link (in a browser), and a full-text search of SEC filings naming EverStart. A newly named battery maker is a correction, approved by the site owner.",
    "once": false,
-   "last": "2026-11-11",
-   "due": "2026-12-11",
-   "result": "62 EverStart charger filings (Baccus 57); 8 Walmart listings read; Clarios filings to 31 May 2024"
+   "last": "2026-12-12",
+   "due": "2027-01-11",
+   "result": "62 EverStart charger filings (Baccus 57); 8 Walmart listings read, prices unchanged; no SEC filing names EverStart after 31 May 2024"
   },
   {
    "id": "pokemon-cards-records",
@@ -1051,9 +1051,9 @@
    "file_url": null,
    "hand_note": "Keurig Dr Pepper's filings since our last read. If an 8-K or 10-Q changes the split's target date or the drinks company's name, the page quotes it. When the split completes, every KDP brand changes owner on both pages, as a correction approved by the site owner.",
    "once": false,
-   "last": "2026-11-13",
-   "due": "2026-12-13",
-   "result": null
+   "last": "2026-12-12",
+   "due": "2027-01-11",
+   "result": "Split still planned for early 2027; no final company names"
   },
   {
    "id": "acura-origin-reads",
@@ -14566,7 +14566,7 @@
   },
   {
    "path": "/sources/",
-   "changed": "2026-12-08",
+   "changed": "2026-12-12",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14582,7 +14582,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-12-10",
+   "changed": "2026-12-12",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -14707,7 +14707,7 @@
   },
   {
    "path": "/home/",
-   "changed": "2026-12-08",
+   "changed": "2026-12-12",
    "next": "2026-12-14",
    "tasks": [
     {
@@ -14726,7 +14726,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-12-10",
+   "changed": "2026-12-12",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -14981,13 +14981,13 @@
   },
   {
    "path": "/everstart/",
-   "changed": "2026-11-30",
-   "next": "2026-12-11",
+   "changed": "2026-12-12",
+   "next": "2027-01-11",
    "tasks": [
     {
      "id": "everstart-records",
      "what": "EverStart charger filings on California's appliance register, Walmart's EverStart listings and warranty sheet, and new SEC filings naming EverStart",
-     "due": "2026-12-11"
+     "due": "2027-01-11"
     }
    ],
    "claims": 0,
@@ -15095,7 +15095,7 @@
   {
    "path": "/who-owns-dr-pepper/",
    "changed": "2026-12-01",
-   "next": "2026-12-13",
+   "next": "2027-01-11",
    "tasks": [
     {
      "id": "soda-brands-records",
@@ -15105,7 +15105,7 @@
     {
      "id": "dr-pepper-split",
      "what": "Keurig Dr Pepper's newest 8-Ks and 10-Q (EDGAR, CIK 1418135)",
-     "due": "2026-12-13"
+     "due": "2027-01-11"
     }
    ],
    "claims": 0,
@@ -16246,6 +16246,27 @@
  ],
  "done": [
   {
+   "on": "2026-12-12",
+   "task": "wam-wayback-saves",
+   "what": "Internet Archive copies",
+   "result": "Thirty sources are left without an archived copy, eight fewer than a week ago. Ten are Kia pages and five are Volvo's; the Archive fails on them every time, so we will have to keep our own saved copies or do without.",
+   "status": "30 sources still without an archived copy"
+  },
+  {
+   "on": "2026-12-12",
+   "task": "dr-pepper-split",
+   "what": "Keurig Dr Pepper's split",
+   "result": "Dr Pepper's owner is still one company. On 30 November, naming four new directors, Keurig Dr Pepper again said \"early 2027\" for the split and kept the stand-in names Beverage Co. and Global Coffee Co. Its 9 December news was only the quarterly dividend, 23 cents a share.",
+   "status": "Split still planned for early 2027; no final company names"
+  },
+  {
+   "on": "2026-12-12",
+   "task": "everstart-records",
+   "what": "EverStart prices, warranty and charger filings",
+   "result": "An EverStart battery costs the same as a month ago in all eight lines we follow, from $51.37 for lawn and garden (out of stock at our Sacramento store) to $189 for Platinum AGM, and the warranty sheet hasn't changed. Walmart now titles the 24F Maxx \"minimum 725 CCA\" where it said 750. California still lists 62 charger filings, and no SEC filing has named the brand since Clarios's in May 2024.",
+   "status": "Eight prices unchanged; 62 charger filings; no new maker named"
+  },
+  {
    "on": "2026-12-10",
    "task": "insignia-register",
    "what": "Insignia on California's appliance register",
@@ -16331,21 +16352,9 @@
   },
   {
    "on": "2026-12-07",
-   "task": "name-brand-labels",
-   "what": "Weekly read of the name-brand labels the Kirkland comparison uses",
-   "result": "Label files refreshed"
-  },
-  {
-   "on": "2026-12-07",
    "task": "maker-pages",
    "what": "Monthly re-read of the company pages' registers and recalls",
    "result": "2 pet food register searches, 6 recall pulls"
-  },
-  {
-   "on": "2026-12-07",
-   "task": "kirkland-medicine-labels",
-   "what": "Weekly read of Kirkland medicine labels and FDA approval holders",
-   "result": "50 Costco labels; 0 to review"
   },
   {
    "on": "2026-12-07",
@@ -16358,12 +16367,6 @@
    "task": "edgar-ownership",
    "what": "Weekly check of SEC deal filings by the companies we cite",
    "result": "0 new deal filings from 89 companies; 0 waiting for review"
-  },
-  {
-   "on": "2026-12-07",
-   "task": "nhtsa-tire-recalls",
-   "what": "Weekly read of NHTSA tire recalls and their Part 573 reports",
-   "result": "203 tire recalls; 115 print a plant code; 0 new reports read"
   },
   {
    "on": "2026-12-07",
@@ -16451,30 +16454,6 @@
   },
   {
    "on": "2026-11-30",
-   "task": "name-brand-labels",
-   "what": "Weekly read of the name-brand labels the Kirkland comparison uses",
-   "result": "Label files refreshed"
-  },
-  {
-   "on": "2026-11-30",
-   "task": "kirkland-medicine-labels",
-   "what": "Weekly read of Kirkland medicine labels and FDA approval holders",
-   "result": "50 Costco labels; 0 to review"
-  },
-  {
-   "on": "2026-11-30",
-   "task": "openfda-leads",
-   "what": "Weekly search of FDA recall records for store brands",
-   "result": "0 new recalls found; 18 waiting for review"
-  },
-  {
-   "on": "2026-11-30",
-   "task": "nhtsa-tire-recalls",
-   "what": "Weekly read of NHTSA tire recalls and their Part 573 reports",
-   "result": "203 tire recalls; 115 print a plant code; 0 new reports read"
-  },
-  {
-   "on": "2026-11-30",
    "task": "nhtsa-tire-plants",
    "what": "Weekly pull of NHTSA tire plant codes",
    "result": "1,249 codes; 2 changed"
@@ -16496,24 +16475,6 @@
    "task": "costco-diaper-prices",
    "what": "Costco diaper listings, every size, read in a browser",
    "result": "Huggies offer over, no diaper offer: Kirkland 15.6 to 32.4 cents, Huggies 19.8 to 48.1, Pampers 20.5 to 46.8; Kudos $10 off to Dec 6; Pull-Ups and Easy Ups $8 off to Dec 20; wipes unchanged"
-  },
-  {
-   "on": "2026-11-24",
-   "task": "name-brand-labels",
-   "what": "Weekly read of the name-brand labels the Kirkland comparison uses",
-   "result": "Label files refreshed"
-  },
-  {
-   "on": "2026-11-24",
-   "task": "kirkland-medicine-labels",
-   "what": "Weekly read of Kirkland medicine labels and FDA approval holders",
-   "result": "50 Costco labels; 0 to review"
-  },
-  {
-   "on": "2026-11-24",
-   "task": "openfda-leads",
-   "what": "Weekly search of FDA recall records for store brands",
-   "result": "0 new recalls found; 18 waiting for review"
   },
   {
    "on": "2026-11-24",
@@ -16545,6 +16506,48 @@
    "task": "kirkland-laundry-reads",
    "what": "All eight Costco laundry listings and the Kirkland back-label photos, after Tide's coupon ended",
    "result": "Tide Original liquid $24.99 warehouse; Kirkland liquid and Free & Clear $14.89 with $3.60 off to Dec 20; Tide Pods Free & Gentle $23.99 on offer to Dec 20; Pacs, Powder and Plant-Based unchanged; labels opened (liquid, Pacs, Powder) name only Costco"
+  },
+  {
+   "on": "2026-11-16",
+   "task": "kirkland-battery-offer",
+   "what": "Kirkland AA 48-pack listing, the day after its $2 offer ended",
+   "result": "Back to $16.99 with no new offer, though the listing still prints the ended offer note; Duracell Coppertop AA 40 is now $18.49 on an offer to Dec 20"
+  },
+  {
+   "on": "2026-11-16",
+   "task": "kirkland-mattress-prices",
+   "what": "Kirkland Lakeridge mattress listings at ZIP 98101, the day after the Pillow Top offer ended",
+   "result": "Pillow Top back to $999.99 queen and $1,199.99 king or California king; Tight Top on a new offer to Dec 20 at $849.99 queen and $949.99 king or California king; law label PDF unchanged (same SHA-256), still Sealy Mattress"
+  },
+  {
+   "on": "2026-11-16",
+   "task": "openfda-leads",
+   "what": "Weekly search of FDA recall records for store brands",
+   "result": "0 new recalls found; 18 waiting for review"
+  },
+  {
+   "on": "2026-11-16",
+   "task": "nhtsa-tire-plants",
+   "what": "Weekly pull of NHTSA tire plant codes",
+   "result": "1,249 codes; 3 added, 1 changed"
+  },
+  {
+   "on": "2026-11-14",
+   "task": "wam-wayback-saves",
+   "what": "Checked the Wayback save job and the archive warnings",
+   "result": "Not finished: 1,169 evidence records still have no archive copy. The job had saved copies every hour but failed at its rebuild from 13 Nov 03:47 UTC, so none were applied (the car brands build needed pdftotext, which the jobs server lacks; fixed). Re-booked for 21 Nov"
+  },
+  {
+   "on": "2026-11-12",
+   "task": "tire-age-carmaker-followup",
+   "what": "Second re-check of the Honda and Toyota manuals behind the tire age table",
+   "result": "Toyota: 2025 RAV4 manual opened live at the address toyota.com now uses, byte for byte the copy we quoted, so the link was switched to it; no 2026 manual posted yet. Honda: manual server still down for maintenance, no archived 2026 copy. Re-booked for Nov 26."
+  },
+  {
+   "on": "2026-11-09",
+   "task": "costco-diaper-prices",
+   "what": "Costco Pull-Ups, Easy Ups and baby wipes, every size, read in a browser",
+   "result": "No change: training pants $39.99 at every size; Kirkland wipes $23.99 online, $19.99 at the warehouse"
   }
  ]
 }

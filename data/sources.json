@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-08",
+ "generated": "2026-12-12",
  "count": 458,
  "primary": 375,
  "by_hand": 68,
@@ -209,9 +209,9 @@
      "what": "The FCC's open grantee register, the FCC Covered List, and the FCC grant records the FCC ID page quotes",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-10",
-     "due": "2026-12-10",
-     "result": "50,153 grantee codes, registered up to 22 Mar 2021; Covered List dated 6 Nov 2026",
+     "last": "2026-12-10",
+     "due": "2027-01-09",
+     "result": "50,153 grantee codes, still registered up to 22 Mar 2021; Covered List dated 2 Dec 2026",
      "edition": null,
      "file_url": null,
      "hand_note": "The FCC's open grantee register, downloaded fresh: if its newest registration date has moved past 22 Mar 2021, the page's wording about the cut-off changes. The FCC Covered List is re-read in a browser."
@@ -490,17 +490,6 @@
      "edition": "2026-11-23",
      "file_url": "https://www.fsis.usda.gov/sites/default/files/media_file/documents/MPI_Directory_by_Establishment_Number.csv",
      "hand_note": "USDA's site turns away automated readers, so the directory file is downloaded in a normal browser. The plant lookup, charts and CSV update at the next build."
-    },
-    {
-     "what": "USDA's letter legend and size bands",
-     "how": "hand",
-     "every_days": 0,
-     "last": null,
-     "due": "2026-12-09",
-     "result": "Not read yet: on 2 Dec FSIS's directory page opened in a browser and listed both documentation PDFs, but they showed blank in the viewer and the Wayback Machine could not save them",
-     "edition": null,
-     "file_url": null,
-     "hand_note": "Do this with the next list: save the legend PDF and the data documentation in a browser, then update the letters table and the What we don't know section."
     }
    ]
   },
@@ -1038,9 +1027,9 @@
      "what": "California appliance register: Insignia filings",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-10",
-     "due": "2026-12-10",
-     "result": "714 filings, 34 companies named",
+     "last": "2026-12-10",
+     "due": "2027-01-09",
+     "result": "725 filings, 34 companies named",
      "edition": null,
      "file_url": null,
      "hand_note": "California's appliance register, searched for Insignia by product type. The export is saved and fingerprinted, so the page can show exactly what the register said."
@@ -1049,9 +1038,9 @@
      "what": "California appliance register: Hart, Hyper Tough, Husky and Harbor Freight battery chargers",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-10",
-     "due": "2026-12-10",
-     "result": "657 filings, 32 companies named",
+     "last": "2026-12-10",
+     "due": "2027-01-09",
+     "result": "662 filings, 32 companies named; 5 new since 10 Nov",
      "edition": null,
      "file_url": null,
      "hand_note": "California's appliance register, searched again for each store brand's battery chargers, saved with the date of the read."
@@ -1060,9 +1049,9 @@
      "what": "Craftsman records: California charger register, CPSC recalls and Stanley Black & Decker's newest SEC report",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-10",
-     "due": "2026-12-10",
-     "result": "81 charger filings, 32 recalls, 332 engine rows, 11 Sears codes decoded",
+     "last": "2026-12-10",
+     "due": "2027-01-09",
+     "result": "81 charger filings, 32 recalls, 332 engine rows: nothing new since 10 Nov",
      "edition": null,
      "file_url": null,
      "hand_note": "California's charger register for Craftsman, the four CPSC recall searches, and Stanley Black & Decker's newest 10-Q or 10-K on Craftsman, MTD and Transform Holdco. The EPA archive for 1997 to 2010 doesn't change."
@@ -1071,9 +1060,9 @@
      "what": "Onn TV filings on California's appliance register, Walmart's newest SEC report and the Onn TV support sites",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-10",
-     "due": "2026-12-10",
-     "result": "324 Onn TV filings counted, 13 companies, 29 numbers filed by more than one",
+     "last": "2026-12-10",
+     "due": "2027-01-09",
+     "result": "330 Onn TV filings counted, 13 companies, 30 numbers filed by more than one",
      "edition": null,
      "file_url": null,
      "hand_note": "California's TV lists for onn. (and every brand on the archived lists, for the comparison table), Walmart's newest 10-K or 10-Q on onn. and VIZIO, and the two onn. support sites, read in a browser."
@@ -1082,9 +1071,9 @@
      "what": "EverStart charger filings on California's appliance register, Walmart's EverStart listings and warranty sheet, and new SEC filings naming EverStart",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-11",
+     "last": "2026-12-12",
      "due": "2026-12-11",
-     "result": "62 EverStart charger filings (Baccus 57); 8 Walmart listings read; Clarios filings to 31 May 2024",
+     "result": "62 EverStart charger filings (Baccus 57); 8 Walmart listings read, prices unchanged; no SEC filing names EverStart after 31 May 2024",
      "edition": null,
      "file_url": null,
      "hand_note": "California's charger register for EverStart and EverStart maxx, Walmart's eight EverStart listings and the warranty sheet they link (in a browser), and a full-text search of SEC filings naming EverStart. A newly named battery maker is a correction, approved by the site owner."
@@ -2498,9 +2487,9 @@
      "what": "Where Toyotas are made: NHTSA report and Toyota plant lists",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-09",
-     "due": "2026-12-09",
-     "result": null,
+     "last": "2026-12-09",
+     "due": "2027-01-08",
+     "result": "Toyota's plant lists (dated May 8 and Nov 5) name the same models at every plant; NHTSA has put out no newer report",
      "edition": null,
      "file_url": null,
      "hand_note": "The same NHTSA report, plus Toyota's two global plant lists, read in a browser because Toyota's newsroom turns away automated readers."
@@ -3010,9 +2999,9 @@
      "what": "Keurig Dr Pepper's newest 8-Ks and 10-Q (EDGAR, CIK 1418135)",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-13",
-     "due": "2026-12-13",
-     "result": null,
+     "last": "2026-12-12",
+     "due": "2027-01-11",
+     "result": "Split still planned for early 2027; no final company names",
      "edition": null,
      "file_url": null,
      "hand_note": "Keurig Dr Pepper's filings since our last read. If an 8-K or 10-Q changes the split's target date or the drinks company's name, the page quotes it. When the split completes, every KDP brand changes owner on both pages, as a correction approved by the site owner."
@@ -3485,12 +3474,12 @@
      "what": "Tire age: Toyota’s 2026 RAV4 manual",
      "how": "hand",
      "every_days": 0,
-     "last": "2026-11-25",
-     "due": "2026-12-10",
-     "result": "Every carmaker on the list has a row",
+     "last": "2026-12-10",
+     "due": "2027-01-11",
+     "result": "Toyota's manuals page loaded this time, and for the 2026 RAV4 it shows no owner's manual to download. The table keeps quoting the 2025 manual; we look again in January.",
      "edition": null,
      "file_url": null,
-     "hand_note": "Toyota: see whether toyota.com has posted a 2026 RAV4 owner’s manual (none on Nov 12; its owners’ manuals page would not load in a browser on Nov 25). The table quotes the 2025 manual, re-read live on Nov 12. Honda done Nov 25: the live 2026 CR-V manual says the same as 2024. Nissan done Nov 4."
+     "hand_note": "Toyota: see whether toyota.com has posted a 2026 RAV4 owner’s manual (none on Nov 12; its owners’ manuals page would not load in a browser on Nov 25). On Dec 10, in Chrome, the 2026 RAV4 page's Owner's Manual list said \"No Manuals Found for your vehicle.\" The table quotes the 2025 manual, re-read live on Nov 12. Honda done Nov 25: the live 2026 CR-V manual says the same as 2024. Nissan done Nov 4."
     }
    ]
   },
@@ -3661,9 +3650,9 @@
      "what": "Internet Archive copies of every source we cite",
      "how": "hand",
      "every_days": 0,
-     "last": "2026-12-05",
-     "due": "2026-12-12",
-     "result": "It is: 43 sources were still waiting on 5 Dec, down from about 1,143 on 28 Nov. Eighteen records cited a page we had already read from an archive (a Wayback capture, the National Archives' web harvest or an archive.org item), and Wayback will not archive itself, so those links now count as their own archive copy. The 38 left are pages that turn the Archive away every time, mostly carmaker press sites, luxury-brand FAQs, Bloomberg and eBay listings; each needs its own decision on 12 Dec.",
+     "last": "2026-12-12",
+     "due": "2027-01-12",
+     "result": "30 sources still without an archived copy",
      "edition": null,
      "file_url": null,
      "hand_note": "Our server asks the Internet Archive to save a copy of every source we cite that has none yet, a few each hour. Costco and Sam's Club refuse archiving, and a few pages that saved as the wrong page need a copy found another way (for eCFR, the government's annual PDF edition)."
