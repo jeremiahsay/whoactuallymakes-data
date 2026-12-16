@@ -1,16 +1,16 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-07",
- "read": "2026-12-07",
- "next_read": "2027-03-07",
+ "generated": "2026-12-14",
+ "read": "2026-12-14",
+ "next_read": "2027-03-14",
  "recall_file": {
   "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
-  "retrieved": "2026-12-07",
-  "sha256": "25d638a450aeb45a44c98a0ad744f38aa775fc77dd0730def40f04916e08f698"
+  "retrieved": "2026-12-14",
+  "sha256": "5732902a3668a6773674893732221f4bb7c8abcf16cd5bb9f97da6000df85aab"
  },
  "plant_list": {
   "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
-  "changed": "2026-12-07"
+  "changed": "2026-12-14"
  },
  "stats": {
   "campaigns": 203,

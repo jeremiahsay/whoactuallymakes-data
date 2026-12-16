@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-12",
- "count": 458,
+ "generated": "2026-12-16",
+ "count": 462,
  "primary": 375,
  "by_hand": 68,
  "sources": [
@@ -109,7 +109,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Both chains' newest court disclosures and UK accounts, twice a year. If either names a new owner, the page's answer is rewritten and logged."
+     "hand_note": "Neither chain sells shares, so its owners come from US court disclosures and from the accounts its UK company files."
     },
     {
      "what": "Chanel Limited's group accounts at Companies House",
@@ -128,10 +128,10 @@
      "every_days": 90,
      "last": "2026-11-19",
      "due": "2027-02-17",
-     "result": "33 records read and saved on 19 Nov 2026 (scanned accounts read by OCR, five checked by eye against the page); every owner, UK company and plant checked against its saved copy by tools/build_chinese_cars_uk.py.",
+     "result": "Companies House accounts and control registers for ten brands sold in the UK, plus four 20-F filings, read on 19 Nov 2026. Scanned accounts went through OCR and five were also read by eye; every owner, UK company and plant on the page agrees with them.",
      "edition": null,
      "file_url": null,
-     "hand_note": "Companies House pages and the SEC are read by script, one document at a time with a declared user agent. The scanned accounts are read by OCR; quotes on the page were matched against that text, and the pages behind the MG, Omoda & Jaecoo, Xpeng, Lotus and Volvo quotes were checked by eye. Trade-press plant reports are labelled as reports. Re-read every three months, and when a UK company files a change of owner."
+     "hand_note": "Scanned accounts are turned into text by software, and we checked the pages behind the MG, Omoda & Jaecoo, Xpeng, Lotus and Volvo quotes by eye. Plant reports from the trade press are labelled as reports."
     }
    ]
   },
@@ -170,7 +170,7 @@
      "result": "27,570 entries; first pull",
      "edition": null,
      "file_url": "https://data.epa.gov/efservice/frs.frs_program_facility/pgm_sys_acrnm/equals/SSTS/0:9999/CSV",
-     "hand_note": "Read from EPA's facility registry every three months. The loader stops if a number doesn't fit EPA's pattern or the count jumps."
+     "hand_note": "Every establishment number is tested against EPA's own pattern, and a sudden jump in the count sends us back to look."
     }
    ]
   },
@@ -258,7 +258,7 @@
      "result": "FSC C108208 resolves to Georgia-Pacific LLC, FSC C104904 to Kruger Products, Inc., FSC C068161 to Kimberly-Clark Corporation; SFI-01596 unresolved",
      "edition": null,
      "file_url": null,
-     "hand_note": "Both are read in a browser, one code at a time: Costco's pack photos, then FSC's or SFI's public search. A new code changes the page. Retry SFI-01596 each time."
+     "hand_note": "Each pack photo carries an FSC or SFI code, looked up one by one. SFI-01596 didn't lead to a company last time, so we try it again at every read."
     }
    ]
   },
@@ -347,8 +347,8 @@
      "what": "NHTSA tire plant codes",
      "how": "script",
      "every_days": 7,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "1,249 entries; 1 change since the previous pull",
      "edition": null,
      "file_url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
@@ -396,18 +396,18 @@
      "result": "2 pet food register searches, 6 recall pulls",
      "edition": null,
      "file_url": null,
-     "hand_note": "Every week our script re-reads North Dakota's pet food register, so a registration that lapses shows within days; once a month it also re-reads FDA's recall records for every company. The companies' own pages are re-read each time a claim is checked."
+     "hand_note": "North Dakota's pet food register is read every week, so a registration that lapses shows within days. FDA's recall records are read once a month."
     },
     {
      "what": "North Dakota pet food register: registrations under PetSmart, Authority, Simply Nourish, Petco, International Pet Supplies, Costco Wholesale and Tractor Supply",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-15",
-     "due": "2026-12-15",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "22 new PetSmart products, no maker named; Petco unchanged",
      "edition": null,
      "file_url": null,
-     "hand_note": "Both chains’ own-brand food registrations, every month. A new shared firm shows up after it has been checked."
+     "hand_note": "North Dakota keeps a register of the pet foods sold there, including each chain's own brands. A firm registered for both would be a shared maker."
     }
    ]
   },
@@ -451,7 +451,7 @@
      "result": "SFI-01644 resolves to First Quality Enterprises, LLC, Valid to Jul 11, 2031",
      "edition": null,
      "file_url": null,
-     "hand_note": "Both sites are read in a browser: Costco's pack photos, then the number in SFI's public search. A new number, or one that hides the supplier, changes the page."
+     "hand_note": "Costco's pack photos show the number; the SFI's public search shows who holds it. Either one can change when the packaging does."
     }
    ]
   },
@@ -489,7 +489,7 @@
      "result": "7,264 entries; 188 changes since the previous pull",
      "edition": "2026-11-23",
      "file_url": "https://www.fsis.usda.gov/sites/default/files/media_file/documents/MPI_Directory_by_Establishment_Number.csv",
-     "hand_note": "USDA's site turns away automated readers, so the directory file is downloaded in a normal browser. The plant lookup, charts and CSV update at the next build."
+     "hand_note": "USDA's site turns away automated readers, so the directory is downloaded in a normal browser."
     }
    ]
   },
@@ -528,7 +528,7 @@
      "result": "December 7 edition, page 943: the 10.5-degree driver, SM Global, LLC",
      "edition": null,
      "file_url": null,
-     "hand_note": "usga.org refuses scripts. Open ConformingClubList_M.pdf in a browser, note its effective date, find SM Global, LLC (just before SMT Golf) and add a check to the driver claim."
+     "hand_note": "The driver sits under SM Global, LLC in the USGA's PDF. A left-handed version or a second loft would appear there first."
     }
    ]
   },
@@ -567,7 +567,7 @@
      "result": "Kirkland's four balls stay under SM Global LLC, which now has eight on the list; two marked Smyth are new",
      "edition": null,
      "file_url": null,
-     "hand_note": "usga.org refuses scripts. After the list's update on the first Wednesday of the month, search it for “Kirkland” and “SM Global” in a browser and add a check to each golf ball claim."
+     "hand_note": "The USGA updates its list on the first Wednesday of the month. We search it for Kirkland and for SM Global, the company behind the balls."
     }
    ]
   },
@@ -611,14 +611,14 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "The US trademark register's DOVE marks and both companies' own pages, twice a year. If a count or owner changes, the page rebuilds from the new numbers; if a product changes hands, its line is rewritten and logged."
+     "hand_note": "We count the live DOVE registrations class by class in the US trademark register and look for a product changing hands."
     },
     {
      "what": "Tire brand trademark owners (USPTO)",
      "how": "hand",
      "every_days": 90,
-     "last": "2026-12-07",
-     "due": "2027-03-07",
+     "last": "2026-12-14",
+     "due": "2027-03-14",
      "result": null,
      "edition": null,
      "file_url": null,
@@ -808,7 +808,7 @@
      "result": "22 notices (20 recalls, 1988-2021), all fire or overheating; eCFR as of Nov 9, 2026 keeps the 2027 limits (223 kWh, 3.3 gal)",
      "edition": null,
      "file_url": null,
-     "hand_note": "CPSC's recall database for any new recall with 'dishwasher' in its title or product, and the federal dishwasher limits (10 CFR 430.32(f)) and their April 23, 2027 date. A new recall or a changed limit goes on the page after the site owner approves the wording."
+     "hand_note": "Any recall with dishwasher in its title or product name, and whether the limits due on April 23, 2027 still stand."
     },
     {
      "what": "CPSC's recall database for any new household refrigerator, freezer or minifridge recall; eCFR 10 CFR 430.32(a) for any change to the refrigerator limits or the 2029/2030 dates; Hisense's recall page and Sub-Zero's age page",
@@ -819,15 +819,15 @@
      "result": "35 household recalls (24 fridge, 5 freezer, 6 minifridge, 1977-2026) plus 2 CPSC old-appliance warnings; eCFR as of Nov 9, 2026 keeps the 2029/2030 dates",
      "edition": null,
      "file_url": null,
-     "hand_note": "CPSC's recall database for any new household refrigerator, freezer or minifridge recall, and the federal refrigerator limits (10 CFR 430.32(a)) and their 2029 and 2030 dates. A new recall or a changed limit goes on the page after the site owner approves the wording."
+     "hand_note": "Minifridges count too. We also check that the new efficiency limits are still set for 2029 and 2030."
     },
     {
      "what": "CPSC recall database: recalls whose sold-at list names Home Depot, Lowe’s or both",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-15",
-     "due": "2026-12-15",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "127 recalls name both stores, one more than in November",
      "edition": null,
      "file_url": null,
      "hand_note": "CPSC’s recall list for both stores, every month."
@@ -836,9 +836,9 @@
      "what": "CPSC recall database: recalls whose sold-at list names TJ Maxx, Marshalls, both, HomeGoods, Ross or Burlington",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-16",
-     "due": "2026-12-16",
-     "result": null,
+     "last": "2026-12-16",
+     "due": "2027-01-15",
+     "result": "50 recalls name both chains, one more than in November",
      "edition": null,
      "file_url": null,
      "hand_note": "CPSC’s recall list for both stores, every month."
@@ -849,7 +849,7 @@
      "every_days": 90,
      "last": "2026-11-21",
      "due": "2027-02-19",
-     "result": "24 recalls saved on 21 Nov 2026 from CPSC's API; each label's model and date words checked against CPSC's own description.",
+     "result": "24 recalls on CPSC's list on 21 Nov 2026, each with its label wording checked against CPSC's description.",
      "edition": null,
      "file_url": null,
      "hand_note": "CPSC's recall list for these products is searched every three months."
@@ -871,7 +871,7 @@
      "every_days": 30,
      "last": "2026-11-26",
      "due": "2026-12-26",
-     "result": "No recall names any of the six (18 queries: description, title and product name; control query LR41 returned 3).",
+     "result": "No recall names any of the six.",
      "edition": null,
      "file_url": null,
      "hand_note": "CPSC's recall database is searched again for LR1130, AG10, LR54, SR1130, SR54 and L1131 every month."
@@ -1072,22 +1072,22 @@
      "how": "hand",
      "every_days": 30,
      "last": "2026-12-12",
-     "due": "2026-12-11",
+     "due": "2027-01-11",
      "result": "62 EverStart charger filings (Baccus 57); 8 Walmart listings read, prices unchanged; no SEC filing names EverStart after 31 May 2024",
      "edition": null,
      "file_url": null,
-     "hand_note": "California's charger register for EverStart and EverStart maxx, Walmart's eight EverStart listings and the warranty sheet they link (in a browser), and a full-text search of SEC filings naming EverStart. A newly named battery maker is a correction, approved by the site owner."
+     "hand_note": "No SEC filing has named EverStart since Clarios's in May 2024. Each month we search again, reopen Walmart's eight listings and check California's charger filings."
     },
     {
      "what": "California appliance register: approved battery chargers filed under Kobalt, Husky, Hart, Hyper Tough and Craftsman",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-15",
-     "due": "2026-12-15",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "Kobalt 123 filings, Husky 121; still four companies in common",
      "edition": null,
      "file_url": null,
-     "hand_note": "Every Kobalt and Husky charger filing, every month. A new shared maker shows up after it has been checked."
+     "hand_note": "Looking for a factory that files chargers for both Kobalt and Husky."
     },
     {
      "what": "California appliance register: DeWalt and Milwaukee battery chargers",
@@ -1196,9 +1196,9 @@
      "what": "Kirkland and Duracell battery prices at Costco",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-16",
-     "due": "2026-12-16",
-     "result": "Kirkland AA 48 $16.99 (its offer ended Nov 15, none since); Duracell Coppertop AA 40 $20.99, $18.49 on offer to Dec 20",
+     "last": "2026-12-16",
+     "due": "2027-01-15",
+     "result": "Kirkland AA 48 $16.99; Duracell Coppertop AA 40 $18.49, its offer extended to Dec 27",
      "edition": null,
      "file_url": null,
      "hand_note": "Costco blocks automated readers, so both listings are read one page at a time in a normal browser. The page's prices update from that read."
@@ -1234,7 +1234,7 @@
      "result": "11 packs; Charmin Ultra Strong is new and $6.50 off online to Dec 31; every November price held; cheapest by paper still Marathon $1.20 per 100 sq ft in the warehouse",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so each pack's listing is read one page at a time in a normal browser, switching warehouse when one shows no price. The page won't publish a dollar figure the read doesn't back. Sam's Club offers end Nov 18 and Nov 29."
+     "hand_note": "Each pack's listing is opened in a normal browser, since Costco blocks automated readers; where one warehouse shows no price we try the next."
     },
     {
      "what": "The eight Kirkland rumors: Lakeridge tag, cranberry bottle, foil box and prices, jelly beans in the US and UK, chocolate bags, plastic wrap, honey, flour",
@@ -1245,18 +1245,18 @@
      "result": "All eight verdicts hold; the heavy-duty foil box was redesigned without the Reynolds name; Reynolds Wrap's offer ended",
      "edition": null,
      "file_url": null,
-     "hand_note": "Read in a browser one listing at a time (ZIP 98101), including each back-panel photo and the product label PDF. If a new maker line appears, the verdict changes only after the site owner approves it."
+     "hand_note": "One listing at a time at ZIP 98101, back-panel photos and the product label PDF included. A verdict moves only on something printed on the pack."
     },
     {
      "what": "The two Kirkland Lakeridge mattresses: prices by size, offer dates, ratings and the law label link",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-16",
-     "due": "2026-12-16",
-     "result": "Pillow Top offer ended: queen $999.99; Tight Top now on offer, queen $849.99 to Dec 20; law label PDF unchanged (Sealy Mattress)",
+     "last": "2026-12-16",
+     "due": "2026-12-21",
+     "result": "Tight Top queen $849.99 to Dec 20; Pillow Top queen $999.99; tag still says Sealy Mattress",
      "edition": null,
      "file_url": null,
-     "hand_note": "Read in a browser at ZIP 98101. Click each size. Check the Product Label PDF: a new file or maker line changes the page. Read again the day after an offer ends."
+     "hand_note": "Every size at ZIP 98101, and the law label behind the Product Label link, which would show a new maker."
     },
     {
      "what": "Kirkland, Huggies Plus, Pampers Swaddlers Ultra, Pull-Ups, Easy Ups and baby wipes at Costco: every size, offers, ratings, Seattle shelf",
@@ -1267,7 +1267,7 @@
      "result": "Kudos is back to $47.99 in all six sizes; Pull-Ups and Easy Ups still $31.99, through Dec 20",
      "edition": null,
      "file_url": null,
-     "hand_note": "Read in a browser at ZIP 98101, size by size on all six listings plus Newborn. Offers are re-read the day after they end. The page won't publish if these prices and the Kirkland diaper page disagree."
+     "hand_note": "All six listings plus Newborn, size by size, at ZIP 98101. An offer gets a second look the day after it ends, to log the price going back up."
     },
     {
      "what": "Kirkland vs name brands: Bounty, Kleenex, Tide and Dawn shelf prices at ZIP 98101",
@@ -1289,18 +1289,18 @@
      "result": "15 links up 20 cents to $22.79, the 120-link case up $1 to $126.99, 12-link pack still $19.99; EST. 18532 still on the pack and case photos, 15-link seal still blank",
      "edition": null,
      "file_url": null,
-     "hand_note": "Read in a browser one listing at a time (ZIPs 98101 and 98115), zooming in on the USDA seal and date strip in each photo. Plant number EST. 45951 on a pack would prove Morris made it; that changes a stamp only after the site owner approves it."
+     "hand_note": "We zoom in on the USDA seal and date strip in each listing photo, at ZIPs 98101 and 98115. Plant number EST. 45951 on a pack would show Morris made it."
     },
     {
      "what": "Kirkland laundry detergent: prices of all eight Costco lines, the Tide offer dates, and the maker lines on each back label",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-16",
-     "due": "2026-12-16",
-     "result": "Kirkland liquids $14.89 warehouse with $3.60 off to Dec 20; Tide liquid back to $24.99; labels still name only Costco",
+     "last": "2026-12-16",
+     "due": "2026-12-21",
+     "result": "Kirkland liquid $14.89 in the warehouse to Dec 20, Tide $24.99; labels name only Costco",
      "edition": null,
      "file_url": null,
-     "hand_note": "Read in a browser, one listing at a time, ZIP 98101. Open each back-label photo. Any line reading Manufactured for, Made by, or a new address is a new lead on the maker; so is any change in the ingredient list. Tide's coupon ends 15 Nov, so read Tide's warehouse price on the first read after that."
+     "hand_note": "Back labels are where a maker would slip out: we read each photo for “Manufactured for”, a new address or a changed ingredient list."
     },
     {
      "what": "Costco's Kirkland coffee listings",
@@ -1355,7 +1355,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Both companies' newest court disclosures and the two Aldi groups' own pages, twice a year. If either names a new parent, the page's answer is rewritten and logged; the shared-maker counts follow our store pages."
+     "hand_note": "Each company must tell a federal court who its parent is when it is sued there. We read the latest of those statements from both."
     },
     {
      "what": "Xu Lun v. Milwaukee Electric Tool: the Seventh Circuit appeal (No. 25-3347)",
@@ -1468,7 +1468,7 @@
      "result": "DOE lifetimes 10.78 (microwave) to 18.4 (freezer) yrs from 2023-24 rules; GE chart is GE's; Whirlpool manual covers 2019-2022; LG, Frigidaire, Bosch third-party; Samsung no rule",
      "edition": null,
      "file_url": null,
-     "hand_note": "The Federal Register for each product's newest efficiency rule and the lifetime it assumes, GE's serial chart and label pages, and Whirlpool's technical manuals for year codes. A changed lifetime or rule is a correction approved by the site owner, and the page's diagrams are redrawn."
+     "hand_note": "DOE gives each kind of appliance an expected lifetime when it writes an efficiency rule, so a new rule can change our figure. GE's and Whirlpool's charts settle the year codes."
     },
     {
      "what": "The rules behind the HVAC age page: DOE's consumer furnace rule (2023) and central AC and heat pump rule (2016) with their technical support documents, EPA's Technology Transitions rule (May 2026) and HCFC phaseout page, Energy Trust of Oregon's two equipment-age field guides, and CPSC recalls that name HVAC serial numbers",
@@ -1476,7 +1476,7 @@
      "every_days": 90,
      "last": "2026-11-21",
      "due": "2027-02-19",
-     "result": "29 records read and saved on 21 Nov 2026; every line checked against the saved copy by tools/build_hvac_age.py, and 81 decoder checks passed (each family's own examples and every CPSC serial range against its sale dates).",
+     "result": "Two DOE efficiency rules, EPA's May 2026 refrigerant rule and Energy Trust of Oregon's field guides among 29 documents saved on 21 Nov 2026. The serial decoder passes 81 tests, including every serial range in a CPSC recall matched to its sale dates.",
      "edition": null,
      "file_url": null,
      "hand_note": "DOE's and EPA's rules, the field guides and CPSC's recall list behind this page are re-read every three months."
@@ -1513,8 +1513,8 @@
      "what": "Kirkland medicine labels and FDA approval holders",
      "how": "script",
      "every_days": 7,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "50 Costco labels; 0 to review",
      "edition": null,
      "file_url": null,
@@ -1524,8 +1524,8 @@
      "what": "Name-brand labels compared with Kirkland",
      "how": "script",
      "every_days": 7,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "Label files refreshed",
      "edition": null,
      "file_url": null,
@@ -1611,7 +1611,7 @@
      "result": "4 rule texts on file",
      "edition": null,
      "file_url": null,
-     "hand_note": "Re-read EPA's establishment Q&A, its active-establishments page and chapter 14 of the Label Review Manual; check each saved quote still stands and log any change on the corrections page."
+     "hand_note": "EPA's questions and answers on establishment numbers, its list of active establishments and chapter 14 of its label manual, each held against the sentence we quote."
     }
    ]
   },
@@ -1708,7 +1708,7 @@
      "result": "47 rule texts on file",
      "edition": null,
      "file_url": null,
-     "hand_note": "Re-read each rule on the eCFR, check our short quote still stands, and log any change on the corrections page."
+     "hand_note": "Each rule is opened on the eCFR and our short quote compared with the current wording."
     },
     {
      "what": "Clothing makers' own pages and store product feeds (36 brands), Pendleton's mill and Made in USA pages, the Levi Strauss and Kontoor 10-Ks, the textile rules (16 CFR 303.1, 303.20, 303.33, 303.34; 19 CFR 102.21) and the FTC's clothing cases and closing letters",
@@ -1716,7 +1716,7 @@
      "every_days": 30,
      "last": "2026-11-28",
      "due": "2026-12-28",
-     "result": "75 records read and saved on 28 Nov 2026; every quote, place and timeline line checked against the saved copy by tools/build_clothing_usa.py, and each store's listings counted from its saved feed.",
+     "result": "Thirty-six clothing brands' pages and store feeds, Pendleton's mill pages, the Levi Strauss and Kontoor 10-Ks and the textile labeling rules, 75 documents read on 28 Nov 2026. Each store's Made in USA listing count comes from its own product feed that day.",
      "edition": null,
      "file_url": null,
      "hand_note": "The clothing makers' own pages and store listings, their owners' filings and the FTC's clothing cases are re-read every month."
@@ -1835,7 +1835,7 @@
      "result": "2,561 entries; first pull",
      "edition": "2026-10-01",
      "file_url": "https://www.fda.gov/food/federal-state-local-tribal-and-territorial-cooperative-human-food-programs/interstate-milk-shippers-list",
-     "hand_note": "We check FDA's page for a new edition of the list every month and load it automatically. The loader stops if any line can't be read."
+     "hand_note": "We look at FDA's page once a month for a newer edition of the list."
     }
    ]
   },
@@ -1935,7 +1935,7 @@
      "result": "Five country charts, the odd-serial list and the serial-location article read from Fender's support feed; Fender's lookup notice and Fender Japan's support pages read in a browser. 162 rules, 139 chart rows, each checked against its saved article.",
      "edition": null,
      "file_url": null,
-     "hand_note": "Fender's dating articles for US, Mexican, Japanese, Korean and Indonesian instruments are read again and compared with our saved copies; new chart rows go into the decoder after the site owner approves them."
+     "hand_note": "The dating articles for US, Mexican, Japanese, Korean and Indonesian instruments, held against the copies we saved last time."
     },
     {
      "what": "Fender's amp dating charts",
@@ -1946,7 +1946,7 @@
      "result": "Fender's amp article (US) and Fender Japan's copy read from the help centres' public feeds: QA sticker A-K (1990-2000), tube chart A-S (1951-69), EIA 606 transformer rule; every letter checked against the saved copy.",
      "edition": null,
      "file_url": null,
-     "hand_note": "Fender's amp dating article, in English and Fender Japan's copy, is read again and compared with our saved copy; if Fender extends its QA sticker chart, the reader follows after the site owner approves."
+     "hand_note": "Will Fender ever extend its QA sticker chart? We compare the English article and Fender Japan's version with our saved copies."
     }
    ]
   },
@@ -1979,7 +1979,7 @@
      "result": "Gibson's serial guide read as it stands and in five Internet Archive copies (2012-2021); the Blue Book chapter Gibson hosted for pre-1975 numbers. 22 schemes, 106 1960s ranges, each line checked against its saved copy; 168 decoder checks.",
      "edition": null,
      "file_url": null,
-     "hand_note": "Gibson's serial guide is read again and compared with our saved copy; any change goes into the decoder, and into the list of what changed, after the site owner approves it."
+     "hand_note": "Gibson's guide, line by line, against the copy we saved last time."
     }
    ]
   },
@@ -2015,7 +2015,7 @@
      "every_days": 90,
      "last": "2026-11-19",
      "due": "2027-02-17",
-     "result": "30 records read and saved on 19 Nov 2026; every maker line, label place and Graco's worked example checked against the saved copy by tools/build_car_seat.py, and 65 calculator checks passed.",
+     "result": "Thirteen car seat makers' manuals and pages, NHTSA's after-crash page and the federal label rule (19 Nov 2026). Graco's worked example on our page matches Graco's own, and all 65 calculator tests pass.",
      "edition": null,
      "file_url": null,
      "hand_note": "The car seat makers' own pages and manuals, and NHTSA's crash page, are re-read every three months."
@@ -2095,7 +2095,7 @@
      "result": "Ten maker rules and three third-party rules read, with Ford and ACDelco added 7 Nov. Newer ODYSSEY sheets and Interstate's March 2025 warranty PDF refused our read",
      "edition": null,
      "file_url": null,
-     "hand_note": "Each maker's date code sheet is re-read in a browser, with the newer ODYSSEY sheets and the K0 line first. We also look for newer Ford and ACDelco warranty sheets, because ours date from 2005 and 2015. A rule change needs the site owner's approval."
+     "hand_note": "The newer ODYSSEY sheets and the K0 line come first. We also look for later Ford and ACDelco warranty sheets, because the ones we quote are from 2005 and 2015."
     }
    ]
   },
@@ -2144,7 +2144,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "The three companies' shareholder pages after each year-end, and each new NHTSA report. If a stake or a look-alike's country changes, the page won't rebuild until the lines that rely on it are rewritten."
+     "hand_note": "The three companies post new shareholder lists after each year-end. The look-alike models are checked in NHTSA's report, country by country."
     }
    ]
   },
@@ -2252,7 +2252,7 @@
      "every_days": 182,
      "last": "2026-11-17",
      "due": "2027-05-18",
-     "result": "Rolex's five production-site pages and Certified Pre-Owned page, Louis Vuitton's where-made and authenticity FAQs, and Louboutin's products FAQ read in Chrome; every quote checked against the saved copy.",
+     "result": "Rolex still names five production sites, and Louis Vuitton's and Louboutin's FAQs say what our label checker says.",
      "edition": null,
      "file_url": null,
      "hand_note": "The brands' own pages on where they make things are re-read every six months."
@@ -2283,9 +2283,9 @@
      "what": "Lowe’s Lowest Price Guarantee page and Home Depot’s price-match page",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-15",
-     "due": "2026-12-15",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "Lowe's terms unchanged; Home Depot's page still closed to us",
      "edition": null,
      "file_url": null,
      "hand_note": "Both stores’ price-match pages, every month."
@@ -2329,7 +2329,7 @@
      "every_days": 90,
      "last": "2026-11-21",
      "due": "2027-02-19",
-     "result": "16 rule records read and saved on 21 Nov 2026; every line checked against the saved copy by tools/build_is_it_due.py, and 47 date checks passed (Kidde's own code example, CPSC's collar example, the CFR's stamp example).",
+     "result": "Sixteen rule documents, gone through on 21 Nov 2026: NFPA 72 and NFPA 10, three cylinder rules in 49 CFR 180, and Kidde's and First Alert's pages. The date checker reads Kidde's own date code, CPSC's collar example and the CFR's stamp example correctly, 47 tests in all.",
      "edition": null,
      "file_url": null,
      "hand_note": "The fire codes, federal cylinder rules and makers' pages behind these pages are re-read every three months."
@@ -2371,7 +2371,7 @@
      "result": "4 rule texts on file",
      "edition": null,
      "file_url": null,
-     "hand_note": "The makers' charts are checked for newer editions twice a year; a new one replaces every match after the reader's checks pass."
+     "hand_note": "NGK's cross reference dates from 2019. We look for a newer edition of it, and of DENSO's and Bosch's catalogues."
     }
    ]
   },
@@ -2498,45 +2498,45 @@
      "what": "Who makes Lexus: NHTSA report and Toyota plant lists",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-13",
-     "due": "2026-12-13",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "RC and RC F ended with model year 2025; Shanghai plant's markets still unstated",
      "edition": null,
      "file_url": null,
-     "hand_note": "The same NHTSA report as Toyota. The page won't rebuild if a Lexus model is filed by anyone but Toyota, or if the count of US-built or Japan-only models changes, until the lines that rely on them are rewritten. Is the RC still sold, and are the Shanghai plant's cars for the US?"
+     "hand_note": "One open question: are the cars from the new Shanghai plant meant for the US? We also recount the US-built and Japan-only models."
     },
     {
      "what": "Who makes Acura: NHTSA report and Honda plant lists",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-13",
-     "due": "2026-12-13",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "TLX ended July 2025; 2027 MDX from East Liberty only; ADX plant still unnamed by Honda",
      "edition": null,
      "file_url": null,
-     "hand_note": "The same NHTSA report as the other car pages. The page won't rebuild if an Acura model is filed by anyone but Honda (GM for the ZDX), or if the count of US-built or Mexican-built models changes, until the lines that rely on them are rewritten. Is the TLX still sold, and does Honda itself name the ADX plant?"
+     "hand_note": "We look for any Acura filed by a company other than Honda (GM filed the ZDX), and for Honda itself naming the plant in Mexico that builds the ADX."
     },
     {
      "what": "Who makes Infiniti: NHTSA report and Nissan releases",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-13",
-     "due": "2026-12-13",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "Three future US-built SUVs announced; still two US models and one from Japan",
      "edition": null,
      "file_url": null,
-     "hand_note": "The same NHTSA report as the other car pages. The page won't rebuild if an Infiniti model is filed by anyone but Nissan, or if the count of US-built or Japan-built models changes, until the lines that rely on them are rewritten. Has Nissan itself said when the QX50 and QX55 ended?"
+     "hand_note": "Names or dates for the three SUVs INFINITI plans to build in Tennessee and Mississippi, and whether Nissan itself says when the QX50 and QX55 ended. We also recount which Infinitis are filed as US-built and which as Japan-built."
     },
     {
      "what": "Who makes Genesis: NHTSA report, Hyundai Alabama and Hyundai IR",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-13",
-     "due": "2026-12-13",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "Reports put new GV70s in Ulsan, not Alabama; both filings unchanged",
      "edition": null,
      "file_url": null,
-     "hand_note": "The same NHTSA report as the other car pages. The page won't rebuild if a Genesis model is filed by anyone but Hyundai, or if the count of Korea-built or Alabama-built models changes, until the lines that rely on them are rewritten. Why does the filing still list a Korea-built GV70, and which Korean plants build Genesis?"
+     "hand_note": "The first 2027 GV70 filing, which should show whether Hyundai now lists it from Korea alone, and Genesis's own words on leaving Alabama. So far we have press reports only."
     },
     {
      "what": "Who owns Jeep, Dodge and Ram: NHTSA report and Stellantis's annual 20-F",
@@ -2547,7 +2547,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "The same NHTSA report as the other car pages, and Stellantis's annual report each spring. The page won't rebuild if a model's country, the Jeep counts or the brand list changes until the lines that rely on them are rewritten. Which plant builds the Tonale, and where is the Recon assembled?"
+     "hand_note": "Which plant builds the Tonale, and where is the Recon assembled? Stellantis's annual report, out each spring, may answer both."
     },
     {
      "what": "Who makes Cadillac, Buick and GMC: NHTSA report, GM's 10-K and GM's plant statements",
@@ -2558,7 +2558,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "The same NHTSA report as the other car pages, and GM's annual report each winter. The page won't rebuild if a model's country or the Buick, Cadillac or Corvette figures change until the lines that rely on them are rewritten. Is the next Envision built in Kansas, and does GM ever confirm a Corvette brand?"
+     "hand_note": "Is the next Envision built in Kansas, and does GM ever call Corvette a brand of its own? GM's annual report comes out each winter."
     },
     {
      "what": "Who makes Mazda: NHTSA report, Mazda releases and shareholder list",
@@ -2641,8 +2641,8 @@
      "what": "NHTSA tire recalls and their Part 573 reports",
      "how": "script",
      "every_days": 7,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "203 entries; no changes since the previous pull",
      "edition": null,
      "file_url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
@@ -2657,7 +2657,7 @@
      "result": "One since 2010: East Penn 23E-044",
      "edition": null,
      "file_url": null,
-     "hand_note": "NHTSA's full recall file, filtered to equipment recalls of 12V starter batteries (not lithium, traction batteries or jump starters). A new recall goes on the page after the site owner approves it."
+     "hand_note": "NHTSA's full recall file, cut down to 12V starter batteries: no lithium, traction batteries or jump starters."
     }
    ]
   },
@@ -2696,7 +2696,7 @@
      "result": "10 rows and 12 carmakers from 25 documents",
      "edition": null,
      "file_url": null,
-     "hand_note": "We re-read each maker's and agency's page, check the quote still stands, keep a new dated copy, and log any change on the corrections page."
+     "hand_note": "We open each maker's and agency's page again, see that the sentence we quote is still there, and keep a dated copy."
     }
    ]
   },
@@ -2732,7 +2732,7 @@
      "every_days": 30,
      "last": "2026-11-21",
      "due": "2026-12-21",
-     "result": "26 records read and saved on 21 Nov 2026; every quote, place, New Balance model and timeline line checked against the saved copy by tools/build_shoes_usa.py.",
+     "result": "Eleven shoe and boot makers' pages, New Balance's Made in USA model list and three company 10-Ks, as they stood on 21 Nov 2026. The New Balance models listed, the factory places and the FTC timeline all match those documents.",
      "edition": null,
      "file_url": null,
      "hand_note": "The shoe makers' own pages, their owners' filings and the FTC's footwear cases are re-read every month."
@@ -2763,9 +2763,9 @@
      "what": "PetSmart’s Price Match Promise page and Petco’s help menu",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-15",
-     "due": "2026-12-15",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "PetSmart matches prices; Petco's help pages still say nothing",
      "edition": null,
      "file_url": null,
      "hand_note": "Both chains’ price-match pages, every month."
@@ -2801,7 +2801,7 @@
      "result": "Renata Scope of Supply, Consumer (PDF of 27 Jul 2026), Maxell's 2017 guide, Murata's selection guide, Duracell's 2024 specs chart and Ansmann's 5015473 sheet: 72 cells, 677 lookup names, 7 disagreements between charts.",
      "edition": null,
      "file_url": null,
-     "hand_note": "The battery makers' charts are re-read for new editions; a new one replaces the names after the lookup's checks pass."
+     "hand_note": "A later edition from any of the five makers could add a name, or drop one."
     }
    ]
   },
@@ -2955,8 +2955,8 @@
      "what": "SEC deal filings by the companies we cite",
      "how": "script",
      "every_days": 7,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "0 filings waiting for review",
      "edition": null,
      "file_url": null,
@@ -2982,7 +2982,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Each carmaker's newest annual filing or shareholder page, re-checked against every quote on the page, and NHTSA's newest parts-content report. A changed stake, a brand changing hands, or a deal closing (Bugatti, Lotus UK) is a correction approved by the site owner."
+     "hand_note": "Brands do change hands: the Bugatti and Lotus UK deals are the two we are waiting on. Each owner's latest filing is held against the quote on the page."
     },
     {
      "what": "Soda companies' annual filings and releases (Coca-Cola, PepsiCo, Keurig Dr Pepper, National Beverage, Coca-Cola Consolidated and Celsius 10-Ks; KDP 8-Ks) and the Coca-Cola US and KDP brand pages",
@@ -2993,7 +2993,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Each soda company's newest annual filing after the February 10-Ks, re-checked against every quote on the page. When Keurig Dr Pepper's split into a drinks company and a coffee company completes (targeted for early 2027), every KDP soda changes owner, and the page changes with it."
+     "hand_note": "Most soda companies file in February; Keurig Dr Pepper files whenever its split moves, and that will change the owner of every soda it sells."
     },
     {
      "what": "Keurig Dr Pepper's newest 8-Ks and 10-Q (EDGAR, CIK 1418135)",
@@ -3004,7 +3004,7 @@
      "result": "Split still planned for early 2027; no final company names",
      "edition": null,
      "file_url": null,
-     "hand_note": "Keurig Dr Pepper's filings since our last read. If an 8-K or 10-Q changes the split's target date or the drinks company's name, the page quotes it. When the split completes, every KDP brand changes owner on both pages, as a correction approved by the site owner."
+     "hand_note": "Has the target of early 2027 moved, and does the drinks company have a real name yet? When the split completes, every Keurig Dr Pepper soda gets a new owner on both pages."
     },
     {
      "what": "The annual filings and pages behind the same-company check that the car and soda hubs don't hold: Whirlpool, TJX, AB InBev, Constellation, UPS, CVS, Lowe's, Home Depot, Petco, Chewy and Unilever filings, Walgreens' merger 8-K, 39 USC 201, the DOVE chocolate, ALDI SÜD, aldi.com and Schwarz Group pages",
@@ -3015,7 +3015,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Each company's newest annual filing and the group pages, re-checked against every quote on the page. If an owner changes, the build stops until the pair's answer is rewritten and logged as a correction."
+     "hand_note": "Every quote on the page is compared with the newest filing behind it, company by company, to catch a sale, a merger or a new controlling holder."
     },
     {
      "what": "Are USPS and UPS the same company: UPS and USPS annual reports, UPS service pages, USPS Publication 199",
@@ -3026,7 +3026,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Both annual reports each year, UPS's service pages, and the Postal Service's tracking-number specification. If a deal ends or a figure changes, the page won't rebuild until the lines that rely on it are rewritten."
+     "hand_note": "Is the air cargo deal still running, and does UPS still hand parcels to the Postal Service for the last leg? Tracking-number formats come from the Postal Service's own specification."
     },
     {
      "what": "Are Pepsi and Coca-Cola the same company: both annual reports and proxy statements, PepsiCo's history story, the Justice Department releases",
@@ -3037,7 +3037,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Both companies' annual reports and proxy statements each year. If someone joins both boards, the page won't rebuild until its lines are rewritten."
+     "hand_note": "The proxy statements, filed each spring, name every director and large holder, so we can see whether anyone now sits on both boards."
     },
     {
      "what": "Are CVS and Walgreens the same company: CVS Health's 10-K, exhibit 21 and proxy statement; Walgreen Co.'s newest federal-court disclosure of its owners",
@@ -3048,7 +3048,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "CVS's newest SEC filings and Walgreens' newest court disclosures, twice a year. If either names a new owner, the page's answer is rewritten and logged."
+     "hand_note": "CVS reports to the SEC. Walgreens went private, so its owners now surface only when it files a disclosure in a federal court case."
     },
     {
      "what": "Are Lowe’s and Home Depot the same company: each company’s newest 10-K and proxy statement (holders over 5%, director nominees, pay peers), Stanley Black & Decker’s 10-K and TTI’s annual report",
@@ -3059,7 +3059,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Both companies’ newest annual report and proxy statement, twice a year. A new owner, holder or shared director is written up and logged."
+     "hand_note": "Proxy statements come out each spring with the directors and the holders of more than 5%. We compare the two lists name by name."
     },
     {
      "what": "Are Petco and PetSmart the same company: Petco’s newest 10-K and proxy statement (controller, voting power, pay peers) and Chewy’s newest 10-K and proxy (BC Partners’ stake, directors on PetSmart’s board, PetSmart dealings)",
@@ -3070,7 +3070,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "Petco’s and Chewy’s newest annual report and proxy statement, twice a year. A change of controller or of shared directors is written up and logged."
+     "hand_note": "Who controls Petco's votes, and how much of Chewy does PetSmart's owner BC Partners still hold? Both answers sit in annual filings."
     },
     {
      "what": "Are TJ Maxx and Marshalls the same company: TJX’s newest 10-K and proxy statement, Ross Stores’ and Burlington Stores’ newest 10-Ks",
@@ -3081,7 +3081,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "TJX’s, Ross’s and Burlington’s newest annual reports, twice a year. A change of owner or division is written up and logged."
+     "hand_note": "TJX reports TJ Maxx and Marshalls as one division, Marmaxx. We check that this still holds, with the newest store counts."
     },
     {
      "what": "Tapestry's annual report (Form 10-K)",
@@ -3249,7 +3249,7 @@
      "every_days": 30,
      "last": "2026-11-19",
      "due": "2026-12-19",
-     "result": "33 records read and saved on 19 Nov 2026; every quote, town, count, history line and Case dating row checked against the saved copy by tools/build_knives_usa.py.",
+     "result": "33 documents from 14 knife makers and the brands made abroad, including the USA-made catalogue counts at Spyderco, Gerber, Kershaw and Ontario (19 Nov 2026). Each quote, factory town and row of Case's year-dating chart matches the copy we kept.",
      "edition": null,
      "file_url": null,
      "hand_note": "The knife makers' own pages and their USA-made catalogue counts are re-read every month."
@@ -3357,9 +3357,9 @@
      "what": "TTB label approvals for Kirkland",
      "how": "script",
      "every_days": 7,
-     "last": "2026-12-06",
-     "due": "2026-12-13",
-     "result": "513 Kirkland approvals; 414 on the spirits pages, 8 not yet cited",
+     "last": "2026-12-16",
+     "due": "2026-12-23",
+     "result": "507 Kirkland approvals; 408 on the spirits pages, 8 not yet cited",
      "edition": null,
      "file_url": null,
      "hand_note": "A weekly read of TTB's label approvals for Kirkland (Sundays). TTB doesn't answer our servers, so it runs from a desktop computer. Each new label is read before it is added."
@@ -3401,7 +3401,7 @@
      "result": "TPCi 2022 release names Millennium (since 2015); Millennium says TPCi subsidiary, NC + Netherlands; Nintendo 32% (FY to Mar 2026); FSC Greensboro valid",
      "edition": null,
      "file_url": null,
-     "hand_note": "Millennium Print Group's site, The Pokémon Company's press site, Nintendo's newest securities report (its affiliate table) and FSC's certificate search. A new printer, or Nintendo's share changing, is a correction approved by the site owner."
+     "hand_note": "Does a second printer turn up, or does Nintendo's share of The Pokémon Company change? Its securities report carries the figure."
     }
    ]
   },
@@ -3479,7 +3479,7 @@
      "result": "Toyota's manuals page loaded this time, and for the 2026 RAV4 it shows no owner's manual to download. The table keeps quoting the 2025 manual; we look again in January.",
      "edition": null,
      "file_url": null,
-     "hand_note": "Toyota: see whether toyota.com has posted a 2026 RAV4 owner’s manual (none on Nov 12; its owners’ manuals page would not load in a browser on Nov 25). On Dec 10, in Chrome, the 2026 RAV4 page's Owner's Manual list said \"No Manuals Found for your vehicle.\" The table quotes the 2025 manual, re-read live on Nov 12. Honda done Nov 25: the live 2026 CR-V manual says the same as 2024. Nissan done Nov 4."
+     "hand_note": "On December 10 Toyota's site had no owner's manual for the 2026 RAV4, so the table still quotes the 2025 one."
     }
    ]
   },
@@ -3533,7 +3533,7 @@
      "result": null,
      "edition": null,
      "file_url": null,
-     "hand_note": "The FTC's Made in USA case list, the federal car parts report and the vodka label approvals, read monthly. The page won't rebuild if a count it relies on changes until the lines are rewritten."
+     "hand_note": "The FTC posts new cases and closing letters through the year. We also look for any of the 16 vodkas with a newer label approval."
     },
     {
      "what": "The FTC's RN database, searched by company name in a browser (ftc.gov refuses scripts), plus Canada's CA number page",
@@ -3541,7 +3541,7 @@
      "every_days": 90,
      "last": "2026-11-28",
      "due": "2027-02-26",
-     "result": "Rows for the companies in data/guidance/rn-lookup.json",
+     "result": "168 RN numbers found for 54 companies, searched one by one under each company's own names on 28 Nov 2026; every company had at least one.",
      "edition": null,
      "file_url": null,
      "hand_note": "We search the FTC's RN database by each company's name every three months and update the table."
@@ -3577,7 +3577,7 @@
      "result": "WIX's 2024 Interchange and Product Numeric Catalog (1,157 pages, last changed 2 Aug 2024): 52,236 oil filter rows, 46,636 numbers from 1,100 brands against 822 WIX filters; spin-on measurements for 418; 210 numbers listed against WIX filters that measure differently.",
      "edition": null,
      "file_url": null,
-     "hand_note": "WIX's catalog is checked for a newer edition; a new one replaces every match after the reader's checks pass."
+     "hand_note": "A newer WIX catalog would replace every match in the lookup at once."
     }
    ]
   },
@@ -3616,7 +3616,7 @@
      "result": "Nothing newer than the Nov 2016 WSB-TV report; three 2025–26 retellings read",
      "edition": null,
      "file_url": null,
-     "hand_note": "Search the web for who makes Kirkland batteries; open anything newer than 2016 and see what it cites. Only a Costco or Duracell statement, a pack marking or a filing lifts the stamp above Reported. Re-read the Kirkland AA listing on costco.com for a maker or country of origin."
+     "hand_note": "Most articles repeat one another, so we open anything new to see what it cites. A statement from Costco or Duracell, a marking on the pack or a filing would strengthen the answer; another retelling would not."
     }
    ]
   },
@@ -3689,12 +3689,12 @@
      "what": "Every CVS and Walgreens OTC drug label on file with FDA, and the Drugs@FDA holder of each application number on them",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-15",
-     "due": "2026-12-15",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "90 approvals shared; no medicine's answer changed",
      "edition": null,
      "file_url": null,
-     "hand_note": "Both chains' OTC labels and FDA's approval records, every month. A changed holder or a new label shows up on the page after it has been checked."
+     "hand_note": "Does any medicine appear at Walgreens and not under a shared approval? FDA's approval records name the holder behind each label."
     }
    ]
   },
@@ -3732,8 +3732,8 @@
      "what": "FDA recall records that mention store brands",
      "how": "script",
      "every_days": 7,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "19 recalls waiting for review",
      "edition": null,
      "file_url": null,
@@ -3743,12 +3743,12 @@
      "what": "Every FDA food recall whose product description names Lidl, Aldi, Great Value, Trader Joe's, Kirkland Signature or Member's Mark",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-15",
-     "due": "2026-12-15",
-     "result": null,
+     "last": "2026-12-15",
+     "due": "2027-01-14",
+     "result": "Lidl gelato recalled; no new Aldi recall; one Chilean berry firm now on the Great Value and Trader Joe's lists",
      "edition": null,
      "file_url": null,
-     "hand_note": "FDA's food recall records for each chain, every month. A new shared firm shows up on the page after it has been checked."
+     "hand_note": "A supplier that recalls the same food at two chains sells to both. We count how many Lidl shares with Aldi, and with Great Value for comparison."
     }
    ]
   },
@@ -5265,6 +5265,60 @@
      "label": "Chinese car brands in the UK",
      "url": "/chinese-car-brands-uk/",
      "note": "A plant or a UK sales change no filing we read covers"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "carpro",
+   "name": "CarPro",
+   "short": "CarPro",
+   "publisher": "CarPro",
+   "url": "https://www.carpro.com/",
+   "kind": "Press",
+   "primary": false,
+   "proves": "What the publication reported, and when.",
+   "cannot_prove": "That the report is right. We check it against a filing where one exists.",
+   "terms": {
+    "url": "https://www.carpro.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-12-15",
+    "due": "2027-12-15"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Genesis?",
+     "url": "/who-makes-genesis/",
+     "note": "Where the GV70 is built"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "carscoops",
+   "name": "CarScoops",
+   "short": "CarScoops",
+   "publisher": "CarScoops",
+   "url": "https://www.carscoops.com/",
+   "kind": "Press",
+   "primary": false,
+   "proves": "What the publication reported, and when.",
+   "cannot_prove": "That the report is right. We check it against a filing where one exists.",
+   "terms": {
+    "url": "https://www.carscoops.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-12-15",
+    "due": "2027-12-15"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Genesis?",
+     "url": "/who-makes-genesis/",
+     "note": "Where the GV70 is built"
     }
    ],
    "pulls": []
@@ -10160,6 +10214,33 @@
    "pulls": []
   },
   {
+   "id": "motor1",
+   "name": "Motor1",
+   "short": "Motor1",
+   "publisher": "Motorsport Network",
+   "url": "https://www.motor1.com/",
+   "kind": "Press",
+   "primary": false,
+   "proves": "What the publication reported, and when.",
+   "cannot_prove": "That the report is right. We check it against a filing where one exists.",
+   "terms": {
+    "url": "https://www.motor1.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-12-15",
+    "due": "2027-12-15"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Acura?",
+     "url": "/who-makes-acura/",
+     "note": "The end of the TLX"
+    }
+   ],
+   "pulls": []
+  },
+  {
    "id": "maker-motorcraft",
    "name": "Motorcraft website",
    "short": "Motorcraft",
@@ -11883,6 +11964,33 @@
    },
    "credit": null,
    "used_for": [],
+   "pulls": []
+  },
+  {
+   "id": "sedaily",
+   "name": "Seoul Economic Daily",
+   "short": "Seoul Economic Daily",
+   "publisher": "Seoul Economic Daily (Korea)",
+   "url": "https://en.sedaily.com/",
+   "kind": "Press",
+   "primary": false,
+   "proves": "What the publication reported, and when.",
+   "cannot_prove": "That the report is right. We check it against a filing where one exists.",
+   "terms": {
+    "url": "https://en.sedaily.com/",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-12-15",
+    "due": "2027-12-15"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who makes Genesis?",
+     "url": "/who-makes-genesis/",
+     "note": "Where the GV70 is built"
+    }
+   ],
    "pulls": []
   },
   {

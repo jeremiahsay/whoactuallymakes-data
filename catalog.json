@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-12",
+ "generated": "2026-12-16",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18563,
+ "records": 18579,
  "datasets": [
   {
    "id": "claims",
@@ -276,7 +276,7 @@
     "https://open.fda.gov/apis/drug/enforcement/"
    ],
    "records": 14,
-   "updated": "2026-12-08",
+   "updated": "2026-12-16",
    "fields": [
     {
      "name": "company_slug",
@@ -386,7 +386,7 @@
      "fda_recall_store_names": "",
      "plants": 2,
      "page": "https://whoactuallymakes.com/makers/duracell/",
-     "last_checked": "2026-12-01",
+     "last_checked": "2026-12-16",
      "next_check": "2027-05-04"
     },
     {
@@ -445,12 +445,12 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/companies.json",
      "bytes": 8216,
-     "sha256": "2a0391a8fadbf89988b16d561ba9138bfbbf62dd3e2d7054ba0a0291059f235b"
+     "sha256": "87eec92db7a28dfd3ec162a7527f78434cb3fec5dff77f897b2b66bf5ef472c4"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/companies.csv",
      "bytes": 3837,
-     "sha256": "817b235b0ac5c86a5c557e265a693ef59fb6acb555a2a1dad0cc082558b01671"
+     "sha256": "62198b023fb2c7d5a4db75ae94b3ab762689327a9364e3bdce4b13bdc76afde8"
     }
    }
   },
@@ -477,7 +477,7 @@
     "https://open.fda.gov/apis/drug/enforcement/"
    ],
    "records": 214,
-   "updated": "2026-12-08",
+   "updated": "2026-12-16",
    "fields": [
     {
      "name": "company_slug",
@@ -626,12 +626,12 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/company-labels.json",
      "bytes": 124678,
-     "sha256": "3df91f8bbc45f46c9e638aa87f070302942af053a49757f4ba1e8b1d87a98682"
+     "sha256": "1a321f6fce1362cf5bb9f4e87521d50bc5f100e463790f4c994b552c627b6f85"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/company-labels.csv",
      "bytes": 75290,
-     "sha256": "0c1ff3ebdbe38766ab666928f1d2c4c9974e09273cb35b9da74895c5738c53ad"
+     "sha256": "eaf92a85f8583de64a0c42b1a3fbf8021ceec68bf64c17f40757438d7501c82e"
     }
    }
   },
@@ -657,7 +657,7 @@
     "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-574/section-574.5"
    ],
    "records": 1249,
-   "updated": "2026-12-07",
+   "updated": "2026-12-14",
    "fields": [
     {
      "name": "code",
@@ -746,7 +746,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-plants.json",
      "bytes": 153450,
-     "sha256": "f2ee542099a56e239660256ffc5fa58990cb815622040fecc2ec1df7954d70b7"
+     "sha256": "33b063f57749ec491078fbffd213943b3f88c7e9f3081f3b7341d0eddcff59b0"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-plants.csv",
@@ -779,7 +779,7 @@
     "https://tsdr.uspto.gov/"
    ],
    "records": 67,
-   "updated": "2026-12-07",
+   "updated": "2026-12-14",
    "fields": [
     {
      "name": "brand",
@@ -948,7 +948,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-brands.json",
      "bytes": 241695,
-     "sha256": "1e5e7a8ea8167976a6316f847f8b39e98c295355d1eab7ab119892b7aff470a5"
+     "sha256": "4895bdd345b9b4df5dcfb0220bae27ad76be09668b5047b3ce14df04a9ff451a"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-brands.csv",
@@ -1197,6 +1197,7 @@
     "https://acdelcocanada.com/parts/batteries/battery-warranty",
     "https://acmeunited.gcs-web.com/node/7291",
     "https://acuranews.com/en-US/releases/production-start-of-acura-integra-signals-return-of-iconic-model-being-built-for-first-time-in-america",
+    "https://acuranews.com/en-US/releases/refreshed-2027-acura-mdx-arriving-with-enhanced-styling-premium-cabin-updates-and-new-urban-spec-trim",
     "https://annuaire-entreprises.data.gouv.fr/",
     "https://annualreport2020.volkswagenag.com/notes/basis-of-presentation/key-events.html",
     "https://annualreport2025.volkswagen-group.com/group-management-report/shares-and-bonds/shareholder-structure.html",
@@ -1236,11 +1237,10 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-1739-2014%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-1788-2016%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2014%22",
-    "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22",
-    "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2857-2015%22"
+    "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22"
    ],
-   "records": 3271,
-   "updated": "2026-12-12",
+   "records": 3278,
+   "updated": "2026-12-16",
    "fields": [
     {
      "name": "id",
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2896916,
-     "sha256": "3387915f4df8063bba2aa986713fae241e3d77407a50f20d82e570465e947b7a"
+     "bytes": 2904168,
+     "sha256": "fd1cdbce84bda7fcd6a36fb4be56c703d7863d5a03eaedbbce019610644823e3"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2464260,
-     "sha256": "78ee16f206fc5d71105b9b244a7cd449fc28c798d241a1ac60801c32c32a656c"
+     "bytes": 2470589,
+     "sha256": "f053d45c6a1331f498691feb56c542e9b38672984a03ba359a7ebc968503a6b7"
     }
    }
   },
@@ -1444,6 +1444,7 @@
     "https://disclosure2.edinet-fsa.go.jp/",
     "https://duckworthco.com/",
     "https://duracell.com/",
+    "https://en.sedaily.com/",
     "https://en.wikipedia.org/",
     "https://engineoil.api.org/Directory/EolcsSearch",
     "https://eur-lex.europa.eu/",
@@ -1453,11 +1454,10 @@
     "https://foodlion.com/",
     "https://forests.org/",
     "https://fortune.com/",
-    "https://freenotecloth.com/",
-    "https://fsc.org/"
+    "https://freenotecloth.com/"
    ],
-   "records": 458,
-   "updated": "2026-12-12",
+   "records": 462,
+   "updated": "2026-12-16",
    "fields": [
     {
      "name": "id",
@@ -1605,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 512507,
-     "sha256": "049e69c1e00874bd9ba9b803afb4741884152db06efcec7670b216c85e19bd8a"
+     "bytes": 512150,
+     "sha256": "9ea6ff9c65b0c6873c3393226076c0603dd71affe13860e5a180f76826823fd3"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
-     "bytes": 208163,
-     "sha256": "7ac3e7732283486c694ae9cec4638ac6029fec6839ea9d491bf8f48cccf8fe87"
+     "bytes": 209543,
+     "sha256": "81c245f0c86a1800f2db271a5dbe227b502a76ccf552856c25860a2849c24332"
     }
    }
   },
@@ -1631,8 +1631,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 173,
-   "updated": "2026-12-01",
+   "records": 178,
+   "updated": "2026-12-16",
    "fields": [
     {
      "name": "id",
@@ -1687,76 +1687,76 @@
    ],
    "preview": [
     {
-     "id": "c-2026-12-01-wine-unreadable-status",
-     "on": "2026-12-01",
-     "kind": "clarification",
-     "page": "/kirkland-signature/wine/",
-     "what": "Why the approval statuses didn't add up",
-     "was": "308 still approved of 324, with 15 surrendered or expired, leaving one unexplained",
-     "now": "The tile now says the last one has no status, because TTB's own page for it returns an error",
-     "why": "We opened that approval again on 1 Dec 2026 and TTB still shows an error page.",
-     "flagged_by": "Our own re-check",
-     "evidence": ""
-    },
-    {
-     "id": "c-2026-12-01-vwg-vpic-link",
-     "on": "2026-12-01",
+     "id": "c-2026-12-16-duracell-offer-longer",
+     "on": "2026-12-16",
      "kind": "update",
-     "page": "/who-makes-audi-porsche-bentley-and-lamborghini/",
-     "what": "The link behind the group's plant codes",
-     "was": "The bare decodevinvalues address, which returns no car",
-     "now": "A 2025 Audi WA1 pattern with plant character 2, which NHTSA places in San José Chiapa, Mexico",
-     "why": "Readers could not reproduce the decode from the old link.",
+     "page": "/kirkland-signature/batteries/",
+     "what": "Duracell Coppertop's sale price lasts a week longer",
+     "was": "$18.49 for 40 AA batteries until December 20, 2026",
+     "now": "$18.49 until December 27, 2026. The calculator goes back to $20.99 after that.",
+     "why": "Costco changed the end date printed on the listing.",
      "flagged_by": "Our own re-check",
      "evidence": ""
     },
     {
-     "id": "c-2026-12-01-vw-rows-matched",
-     "on": "2026-12-01",
-     "kind": "clarification",
-     "page": "/who-makes-audi-porsche-bentley-and-lamborghini/",
-     "what": "How the NHTSA rows were matched to models",
-     "was": "The table note said each multi-line row was matched to its model by hand against the PDF.",
-     "now": "It says each row was matched one by one against the PDF, and the build still stops on any new one.",
-     "why": "We are making the site's description of its own work consistent with the How we know page.",
+     "id": "c-2026-12-15-lexus-rc-ended",
+     "on": "2026-12-15",
+     "kind": "update",
+     "page": "/who-makes-lexus/",
+     "what": "Whether the Lexus RC is still made",
+     "was": "An open question, because the 2026 filing has no RC row",
+     "now": "Discontinued after the 2025 model year, along with the RC F",
+     "why": "Lexus said it in its own newsroom on January 16, 2025.",
      "flagged_by": "Our own re-check",
-     "evidence": ""
+     "evidence": "https://pressroom.lexus.com/2025-lexus-rc-and-rc-f-a-sonorous-swan-song/"
     },
     {
-     "id": "c-2026-12-01-vs-price-chart-dates",
-     "on": "2026-12-01",
-     "kind": "clarification",
-     "page": "/kirkland-vs-name-brands/",
-     "what": "The dates under the price chart",
-     "was": "Read Nov 30, 2026, the day the page's job ran, with the next check a month out",
-     "now": "The oldest shelf price behind the chart (Nov 5) and the soonest price re-read (Dec 5)",
-     "why": "No price changed. The stamp now says when the prices themselves were read.",
+     "id": "c-2026-12-15-infiniti-three-suvs",
+     "on": "2026-12-15",
+     "kind": "update",
+     "page": "/who-makes-infiniti/",
+     "what": "Infinitis planned for US plants",
+     "was": "Only the QX60 and QX65, at Smyrna, were named as US-built, with nothing on future models",
+     "now": "Adds three planned SUVs: a hybrid at Smyrna and two at Canton, Mississippi",
+     "why": "INFINITI announced them on December 11, 2026. They stay out of the model counts until they are built.",
      "flagged_by": "Our own re-check",
-     "evidence": ""
+     "evidence": "https://usa.infinitinews.com/en-US/releases/release-abf1b35ed3c4bc78f4a799cae903a3b8-infiniti-accelerates-product-renaissance-with-three-future-us-assembled-suvs"
     },
     {
-     "id": "c-2026-12-01-vs-name-brands-duracell-count",
-     "on": "2026-12-01",
-     "kind": "clarification",
-     "page": "/kirkland-vs-name-brands/",
-     "what": "What backs the count of tied pairs",
-     "was": "The opening answer and the first key tile counted every tied pair as resting on a record or a shared FDA number.",
-     "now": "They say that one of the twelve, Duracell, rests only on a news report. The count itself stays twelve of 63.",
-     "why": "The Duracell row carries a Reported stamp, from a 2016 TV segment, and our own rules say a press report alone isn't a record. The tile's wording implied a stronger footing than that row has.",
+     "id": "c-2026-12-15-genesis-gv70-left-alabama",
+     "on": "2026-12-15",
+     "kind": "correction",
+     "page": "/who-makes-genesis/",
+     "what": "Where new GV70s are built",
+     "was": "The answer said the GV70 is built in Montgomery, Alabama, with some filed from Korea",
+     "now": "Built in Alabama until 2026; press reports say new ones come from Ulsan, Korea",
+     "why": "Reports from July to November 2026 describe the move, and one road test gives a 2027 car's assembly point as Ulsan. Genesis's own announcement and the 2027 filing are still to be read.",
      "flagged_by": "Our own re-check",
-     "evidence": ""
+     "evidence": "https://en.sedaily.com/economy/2026/07/05/hyundai-to-reshore-genesis-production-from-alabama-to-ulsan | https://www.carpro.com/vehicle-reviews/2027-genesis-gv70-prestige-graphite-review | https://www.carscoops.com/2319437/plants-where-hyundai-builds-genesis-models/"
+    },
+    {
+     "id": "c-2026-12-15-acura-tlx-ended",
+     "on": "2026-12-15",
+     "kind": "update",
+     "page": "/who-makes-acura/",
+     "what": "Whether Acura still makes the TLX",
+     "was": "Listed among the things we did not know",
+     "now": "Production ended in July 2025",
+     "why": "Motor1 quotes Acura's press release saying so.",
+     "flagged_by": "Our own re-check",
+     "evidence": "https://www.motor1.com/news/766747/acura-tlx-discontinued/"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/corrections.json",
-     "bytes": 133383,
-     "sha256": "5ff94b15a05c0678f4bc1b1e80b3404e87808b42147417ce4be39870724e3b4a"
+     "bytes": 137109,
+     "sha256": "3202a172e3597b1c14353c6eb6bcaf748e26d68102cdbe0849ab7a7c4663c760"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/corrections.csv",
-     "bytes": 99668,
-     "sha256": "0e77a91449c133444e0c411a4a87169f9f63d06d7971e10803306a1814a3a0c9"
+     "bytes": 101966,
+     "sha256": "b0fd09ce406ae8a7918aa1e386aa872bba19a1572fc8eacff9b8edad473fc22b"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 140,
-   "updated": "2026-12-12",
+   "updated": "2026-12-16",
    "fields": [
     {
      "name": "id",
@@ -1833,8 +1833,8 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "1,249 entries; 1 change since the previous pull"
     },
     {
@@ -1844,8 +1844,8 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "203 entries; no changes since the previous pull"
     },
     {
@@ -1866,8 +1866,8 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "19 recalls waiting for review"
     },
     {
@@ -1877,21 +1877,21 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-07",
-     "due": "2026-12-14",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
      "result": "0 filings waiting for review"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 536816,
-     "sha256": "ea65b2474917c97d4b5674ae9f36a6269920eb4464d2a929b9d49d6e6d72e460"
+     "bytes": 559881,
+     "sha256": "997a5cc62d764200ba41164fbb297607db0a61e04e5451cae95494cf555260f2"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 41356,
-     "sha256": "7735370bd64d42f8834ea28a49aac239331954b617379e9c2dbf46c840177e66"
+     "bytes": 42320,
+     "sha256": "95d993f9da04fb6c3234f69b9d15af9502ab177eca3ca8b916726caf093b3239"
     }
    }
   },
@@ -2080,7 +2080,7 @@
    "rights": "CC BY covers our table. Product names belong to their owners.",
    "based_on": [],
    "records": 63,
-   "updated": "2026-12-07",
+   "updated": "2026-12-14",
    "fields": [
     {
      "name": "pair",
@@ -2261,10 +2261,10 @@
      "price_unit": "AA battery",
      "kirkland_cents": 35.4,
      "name_brand_cents": 52.5,
-     "price_read_on": "2026-11-16",
+     "price_read_on": "2026-12-16",
      "evidence": "ev-wsbtv-ks-batteries-2016",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/batteries/#vs",
-     "read_on": "2026-12-07"
+     "read_on": "2026-12-14"
     },
     {
      "pair": "starbucks",
@@ -2296,7 +2296,7 @@
      "price_read_on": "",
      "evidence": "ev-costco-ks-decaf-house-blend",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/coffee/",
-     "read_on": "2026-12-07"
+     "read_on": "2026-12-14"
     },
     {
      "pair": "buffalo-trace",
@@ -2328,7 +2328,7 @@
      "price_read_on": "",
      "evidence": "ev-ttb-ks-bourbon-small-batch-2026 | ev-ttb-ks-bourbon-bib-2026",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/bourbon/",
-     "read_on": "2026-12-07"
+     "read_on": "2026-12-14"
     },
     {
      "pair": "kleenex",
@@ -2360,7 +2360,7 @@
      "price_read_on": "2026-12-06",
      "evidence": "ev-costco-ks-facial-tissue-pack-fsc | ev-fsc-c068161-kimberly-clark | ev-fsc-std-50-001-labelling | ev-kmb-10k-2025-brands",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/toilet-paper/",
-     "read_on": "2026-12-07"
+     "read_on": "2026-12-14"
     },
     {
      "pair": "ocean-spray",
@@ -2392,19 +2392,19 @@
      "price_read_on": "",
      "evidence": "ev-costco-ocean-spray-bottle",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/rumors/#cranberry",
-     "read_on": "2026-12-07"
+     "read_on": "2026-12-14"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.json",
      "bytes": 70225,
-     "sha256": "9da0c02ea367b30aa1dd4f29d10169ea3647a67d1686c5341f468ab3032b6b71"
+     "sha256": "4908b628ad6b251aa72b6aaa35e285b7f6cfa4fadc09547a5b4d15e566b37aa1"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.csv",
      "bytes": 28912,
-     "sha256": "20a8d1875c560b68222bf68609c273156d3bd2d27cab38103f91ffa7696afe46"
+     "sha256": "28d74557aa61c38ce88a1ae6f6240c2414a4a77bb5e8d8ea4264b72105bd581c"
     }
    }
   },
@@ -2779,7 +2779,7 @@
     "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
    ],
    "records": 1190,
-   "updated": "2026-12-09",
+   "updated": "2026-12-15",
    "fields": [
     {
      "name": "model_year",
@@ -2938,7 +2938,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.json",
      "bytes": 532781,
-     "sha256": "ac91b1993da40dc7eea560c92daed4cb9258491bcf427372684bd60a71a48dbc"
+     "sha256": "ccdbad407fc72178d4da2cdadc451663783a4fe3a157e636974dc33a7c5bdf67"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.csv",

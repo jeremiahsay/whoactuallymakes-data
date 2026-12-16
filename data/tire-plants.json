@@ -1,12 +1,12 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "source": {
   "publisher": "NHTSA",
   "name": "vPIC tire plant codes",
   "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
-  "list_changed": "2026-12-07",
-  "raw_sha256": "029f9b14f0dc1475e57f8394313f7d422ca9171375224e395f67380951a981c9"
+  "list_changed": "2026-12-14",
+  "raw_sha256": "0aeefb1e5450afc1293b334d922b04dd5e29b86ee271d26a05c2cbaf5968ddcb"
  },
  "rule": {
   "cite": "49 CFR 574.5",

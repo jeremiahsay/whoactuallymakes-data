@@ -1,13 +1,106 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-01",
+ "generated": "2026-12-16",
  "started": "2026-11-02",
  "count": {
-  "correction": 73,
-  "update": 67,
+  "correction": 74,
+  "update": 71,
   "clarification": 33
  },
  "items": [
+  {
+   "id": "c-2026-12-16-duracell-offer-longer",
+   "on": "2026-12-16",
+   "kind": "update",
+   "page": "/kirkland-signature/batteries/",
+   "what": "Duracell Coppertop's sale price lasts a week longer",
+   "was": "$18.49 for 40 AA batteries until December 20, 2026",
+   "now": "$18.49 until December 27, 2026. The calculator goes back to $20.99 after that.",
+   "why": "Costco changed the end date printed on the listing.",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-15-lexus-rc-ended",
+   "on": "2026-12-15",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
+   "page": "/who-makes-lexus/",
+   "what": "Whether the Lexus RC is still made",
+   "was": "An open question, because the 2026 filing has no RC row",
+   "now": "Discontinued after the 2025 model year, along with the RC F",
+   "why": "Lexus said it in its own newsroom on January 16, 2025.",
+   "evidence": [
+    {
+     "title": "Lexus newsroom: 2025 RC and RC F",
+     "url": "https://pressroom.lexus.com/2025-lexus-rc-and-rc-f-a-sonorous-swan-song/"
+    }
+   ]
+  },
+  {
+   "id": "c-2026-12-15-infiniti-three-suvs",
+   "on": "2026-12-15",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
+   "page": "/who-makes-infiniti/",
+   "what": "Infinitis planned for US plants",
+   "was": "Only the QX60 and QX65, at Smyrna, were named as US-built, with nothing on future models",
+   "now": "Adds three planned SUVs: a hybrid at Smyrna and two at Canton, Mississippi",
+   "why": "INFINITI announced them on December 11, 2026. They stay out of the model counts until they are built.",
+   "evidence": [
+    {
+     "title": "INFINITI USA newsroom: three future US-assembled SUVs",
+     "url": "https://usa.infinitinews.com/en-US/releases/release-abf1b35ed3c4bc78f4a799cae903a3b8-infiniti-accelerates-product-renaissance-with-three-future-us-assembled-suvs"
+    }
+   ]
+  },
+  {
+   "id": "c-2026-12-15-genesis-gv70-left-alabama",
+   "on": "2026-12-15",
+   "kind": "correction",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
+   "page": "/who-makes-genesis/",
+   "what": "Where new GV70s are built",
+   "was": "The answer said the GV70 is built in Montgomery, Alabama, with some filed from Korea",
+   "now": "Built in Alabama until 2026; press reports say new ones come from Ulsan, Korea",
+   "why": "Reports from July to November 2026 describe the move, and one road test gives a 2027 car's assembly point as Ulsan. Genesis's own announcement and the 2027 filing are still to be read.",
+   "evidence": [
+    {
+     "title": "Seoul Economic Daily: Genesis production to move from Alabama to Ulsan",
+     "url": "https://en.sedaily.com/economy/2026/07/05/hyundai-to-reshore-genesis-production-from-alabama-to-ulsan"
+    },
+    {
+     "title": "CarPro: 2027 Genesis GV70 road test",
+     "url": "https://www.carpro.com/vehicle-reviews/2027-genesis-gv70-prestige-graphite-review"
+    },
+    {
+     "title": "CarScoops: the plants where Hyundai builds Genesis models",
+     "url": "https://www.carscoops.com/2319437/plants-where-hyundai-builds-genesis-models/"
+    }
+   ]
+  },
+  {
+   "id": "c-2026-12-15-acura-tlx-ended",
+   "on": "2026-12-15",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "better-record",
+   "page": "/who-makes-acura/",
+   "what": "Whether Acura still makes the TLX",
+   "was": "Listed among the things we did not know",
+   "now": "Production ended in July 2025",
+   "why": "Motor1 quotes Acura's press release saying so.",
+   "evidence": [
+    {
+     "title": "Motor1: Acura TLX discontinued",
+     "url": "https://www.motor1.com/news/766747/acura-tlx-discontinued/"
+    }
+   ]
+  },
   {
    "id": "c-2026-12-01-wine-unreadable-status",
    "on": "2026-12-01",
