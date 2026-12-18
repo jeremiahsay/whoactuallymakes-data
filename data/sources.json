@@ -1,8 +1,8 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-16",
- "count": 462,
- "primary": 375,
+ "generated": "2026-12-18",
+ "count": 463,
+ "primary": 376,
  "by_hand": 68,
  "sources": [
   {
@@ -50,7 +50,7 @@
      "result": "14 brands from 431 listings; 6 held by the store, 8 by Highline Warren",
      "edition": null,
      "file_url": null,
-     "hand_note": "API's public licence directory, searched in a browser one brand at a time."
+     "hand_note": "Each motor oil brand on the page is looked up in API's public directory, which shows who holds its licence."
     }
    ]
   },
@@ -214,7 +214,7 @@
      "result": "50,153 grantee codes, still registered up to 22 Mar 2021; Covered List dated 2 Dec 2026",
      "edition": null,
      "file_url": null,
-     "hand_note": "The FCC's open grantee register, downloaded fresh: if its newest registration date has moved past 22 Mar 2021, the page's wording about the cut-off changes. The FCC Covered List is re-read in a browser."
+     "hand_note": "The FCC's open grantee register, downloaded fresh: if its newest registration date has moved past 22 Mar 2021, the page's wording about the cut-off changes. We also read the FCC Covered List, which names the makers whose new equipment can't be approved."
     }
    ]
   },
@@ -489,7 +489,7 @@
      "result": "7,264 entries; 188 changes since the previous pull",
      "edition": "2026-11-23",
      "file_url": "https://www.fsis.usda.gov/sites/default/files/media_file/documents/MPI_Directory_by_Establishment_Number.csv",
-     "hand_note": "USDA's site turns away automated readers, so the directory is downloaded in a normal browser."
+     "hand_note": "USDA lists every inspected meat, poultry and egg plant by establishment number. Plants open, close and change hands, so we download the whole directory again each month."
     }
    ]
   },
@@ -1065,7 +1065,7 @@
      "result": "330 Onn TV filings counted, 13 companies, 30 numbers filed by more than one",
      "edition": null,
      "file_url": null,
-     "hand_note": "California's TV lists for onn. (and every brand on the archived lists, for the comparison table), Walmart's newest 10-K or 10-Q on onn. and VIZIO, and the two onn. support sites, read in a browser."
+     "hand_note": "California's TV lists for onn. (and every brand on the archived lists, for the comparison table), Walmart's newest 10-K or 10-Q on onn. and VIZIO, and the two onn. support sites."
     },
     {
      "what": "EverStart charger filings on California's appliance register, Walmart's EverStart listings and warranty sheet, and new SEC filings naming EverStart",
@@ -1134,10 +1134,10 @@
      "every_days": 30,
      "last": "2026-12-04",
      "due": "2027-01-03",
-     "result": "Prices held from November for all 19 warehouse items: standard $114.99 (group 34) to $129.99 (H5), AGM $179.99 except $184.99 for groups 34 and 51R, $15 core, identical at ZIPs 75254, 98101 and 10001. The AGM tiles also give a ship-to-home price, $199.99 for most sizes and $219.99 for H7 and H8. The 2012 Malibu 2.4L still returns no battery. The online-only Interstate AGM (item 1624802) was read on its own product page later the same day, after costco.com search had stayed on Loading: still $299.99, and still out of stock for delivery to 98101.",
+     "result": "Prices held from November for all 19 warehouse items: standard $114.99 (group 34) to $129.99 (H5), AGM $179.99 except $184.99 for groups 34 and 51R, $15 core, identical at ZIPs 75254, 98101 and 10001. The AGM tiles also give a ship-to-home price, $199.99 for most sizes and $219.99 for H7 and H8. The 2012 Malibu 2.4L still returns no battery. The online-only Interstate AGM (item 1624802) is still $299.99, and still out of stock for delivery to 98101.",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so the same cars are looked up in Costco's battery finder, one page at a time in a normal browser, so prices compare like for like."
+     "hand_note": "We look up the same cars in Costco's battery finder each month, so any price change is a real one and not a different battery."
     }
    ]
   },
@@ -1201,7 +1201,7 @@
      "result": "Kirkland AA 48 $16.99; Duracell Coppertop AA 40 $18.49, its offer extended to Dec 27",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so both listings are read one page at a time in a normal browser. The page's prices update from that read."
+     "hand_note": "Price and pack size for both batteries, plus the end date of any Duracell discount, since that decides which pack is cheaper per battery."
     },
     {
      "what": "Kirkland, Huggies and Pampers diaper prices at Costco",
@@ -1212,7 +1212,7 @@
      "result": "All seven Kirkland sizes at regular price, no offer: 16 to 32 cents a diaper",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so each size is read one page at a time in a normal browser. The same read re-checks the page's \"16 to 32 cents\" and $39.99 lines, and notes the dates of any new offer."
+     "hand_note": "Every size is opened on its own, because the price per diaper rises with the size. We also note when any offer starts and ends."
     },
     {
      "what": "Kirkland, Charmin and Bounty paper prices at Costco",
@@ -1223,7 +1223,7 @@
      "result": "Kirkland and Charmin prices unchanged, both Kirkland packs back on the Seattle shelf; Bounty $5.60 off to Dec 20",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco blocks automated readers, so each listing is read one page at a time in a normal browser, along with the Charmin and Bounty sections that repeat these prices. If the Seattle warehouse shows no price, we use another warehouse."
+     "hand_note": "Kirkland bath tissue and paper towels, priced against Charmin and Bounty on the same day. If the Seattle warehouse is out of a pack, we take the price from another one and say so."
     },
     {
      "what": "Every toilet paper pack at Costco, plus the Sam's Club comparison",
@@ -1234,7 +1234,7 @@
      "result": "11 packs; Charmin Ultra Strong is new and $6.50 off online to Dec 31; every November price held; cheapest by paper still Marathon $1.20 per 100 sq ft in the warehouse",
      "edition": null,
      "file_url": null,
-     "hand_note": "Each pack's listing is opened in a normal browser, since Costco blocks automated readers; where one warehouse shows no price we try the next."
+     "hand_note": "Sheets, rolls and price are read from every pack's own listing. Where one warehouse shows no price, we try the next."
     },
     {
      "what": "The eight Kirkland rumors: Lakeridge tag, cranberry bottle, foil box and prices, jelly beans in the US and UK, chocolate bags, plastic wrap, honey, flour",
@@ -1278,7 +1278,7 @@
      "result": "List prices unchanged in all four pairs; Tide, Kleenex and Bounty on offer to Dec 20",
      "edition": null,
      "file_url": null,
-     "hand_note": "Costco's search pages, read in a browser one at a time, for the shelf prices the comparison uses."
+     "hand_note": "The shelf prices behind the Kirkland comparison, taken from Costco's own search results."
     },
     {
      "what": "Costco hot dogs: prices of the 12-link pack and both Dinner Franks packs, and the USDA seal in each listing photo",
@@ -1311,7 +1311,7 @@
      "result": "19 listings read; Starbucks named on Decaf House Blend, now out of stock at 98101, and nowhere else",
      "edition": null,
      "file_url": null,
-     "hand_note": "Every Kirkland coffee listing in the page's table, read in a browser. We note any listing that starts or stops naming a roaster."
+     "hand_note": "Does any Kirkland coffee start, or stop, naming its roaster? Every listing in the page's table is opened to see."
     }
    ]
   },
@@ -2470,7 +2470,7 @@
      "result": "No change: NHTSA's 2027 report is the same June file, still without Subaru rows, and Subaru's releases since Nov 3 add no new assembly line; the Oct 22 Outback release says Gunma",
      "edition": null,
      "file_url": null,
-     "hand_note": "NHTSA's yearly parts-content report (where each model is assembled), saved in a browser because nhtsa.gov turns away automated readers, plus Subaru's newsroom for new model-year assembly lines. The Subaru and Kia pages rebuild from it."
+     "hand_note": "NHTSA's yearly parts-content report names the country each model is assembled in. Subaru's newsroom says when a new model year starts on a US line. The Subaru and Kia pages both use them."
     },
     {
      "what": "Where Kias are made: NHTSA report and Kia releases",
@@ -2492,7 +2492,7 @@
      "result": "Toyota's plant lists (dated May 8 and Nov 5) name the same models at every plant; NHTSA has put out no newer report",
      "edition": null,
      "file_url": null,
-     "hand_note": "The same NHTSA report, plus Toyota's two global plant lists, read in a browser because Toyota's newsroom turns away automated readers."
+     "hand_note": "The same NHTSA report for Toyota's models, plus Toyota's two lists of its plants around the world."
     },
     {
      "what": "Who makes Lexus: NHTSA report and Toyota plant lists",
@@ -2542,9 +2542,9 @@
      "what": "Who owns Jeep, Dodge and Ram: NHTSA report and Stellantis's annual 20-F",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-18",
-     "due": "2026-12-18",
-     "result": null,
+     "last": "2026-12-18",
+     "due": "2027-01-17",
+     "result": "Recon: Toluca, per Stellantis’s launch release; AALA files unchanged; Tonale plant still open",
      "edition": null,
      "file_url": null,
      "hand_note": "Which plant builds the Tonale, and where is the Recon assembled? Stellantis's annual report, out each spring, may answer both."
@@ -3202,7 +3202,7 @@
      "result": "All nine Member's Mark sizes and the wipes unchanged",
      "edition": null,
      "file_url": null,
-     "hand_note": "Read in a normal browser, one size at a time, at Sam's Club's Dallas club."
+     "hand_note": "Prices can differ between clubs, so we always read the Dallas one."
     },
     {
      "what": "Sam's Club toilet paper prices for the Costco comparison",
@@ -3213,7 +3213,7 @@
      "result": "Charmin Ultra Soft $24.38 to Dec 29; the other five packs unchanged",
      "edition": null,
      "file_url": null,
-     "hand_note": "Sam's Club's search page is read once in a normal browser, on the day we read Costco's prices, at the Dallas club."
+     "hand_note": "Sam's Club is read on the same day as Costco, at the Dallas club, so the two stores' prices are a fair match."
     }
    ]
   },
@@ -3440,7 +3440,7 @@
      "result": "Over 85 billion cards to end of March 2026; 16 languages; over 90 countries and regions",
      "edition": null,
      "file_url": null,
-     "hand_note": "The Pokémon Company updates this page once a year, usually by summer, with totals to the end of March. We read it in a browser and save a copy, so the production figures can be traced."
+     "hand_note": "The Pokémon Company updates this page once a year, usually by summer, with totals to the end of March. We save a copy each time, so the production figures can be traced."
     }
    ]
   },
@@ -3528,15 +3528,15 @@
      "what": "Made in USA: the FTC's Made in USA cases and closing letters, its rule and guide, NHTSA's parts report and the vodka label approvals",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-18",
-     "due": "2026-12-18",
-     "result": null,
+     "last": "2026-12-18",
+     "due": "2027-01-17",
+     "result": "No new FTC case or letter; Svedka and Grey Goose label lines unchanged",
      "edition": null,
      "file_url": null,
      "hand_note": "The FTC posts new cases and closing letters through the year. We also look for any of the 16 vodkas with a newer label approval."
     },
     {
-     "what": "The FTC's RN database, searched by company name in a browser (ftc.gov refuses scripts), plus Canada's CA number page",
+     "what": "The FTC's RN database, searched by company name, plus Canada's CA number page",
      "how": "hand",
      "every_days": 90,
      "last": "2026-11-28",
@@ -12288,6 +12288,33 @@
      "label": "Shoes made in the USA",
      "url": "/shoes-made-in-usa/",
      "note": "2026 recruit-shoe contracts to San Antonio Shoemakers and New Balance"
+    }
+   ],
+   "pulls": []
+  },
+  {
+   "id": "stellantis-media",
+   "name": "Stellantis Media",
+   "short": "Stellantis press release",
+   "publisher": "Stellantis N.V.",
+   "url": "https://www.media.stellantis.com/",
+   "kind": "Maker's own words",
+   "primary": true,
+   "proves": "What Stellantis itself announces about where a named model is to be built.",
+   "cannot_prove": "Where one car was built, or that plans in a launch release went ahead as written. It's the company's own statement.",
+   "terms": {
+    "url": "https://www.media.stellantis.com/uk-en/legal-notes",
+    "read": "A company's own page. We read it once, keep a dated copy, and re-read it in a browser each year. We never scrape it.",
+    "automated": true,
+    "checked": "2026-12-18",
+    "due": "2027-12-18"
+   },
+   "credit": null,
+   "used_for": [
+    {
+     "label": "Who owns Jeep, Dodge and Ram?",
+     "url": "/who-owns-jeep-dodge-and-ram/",
+     "note": "Where Stellantis said the Jeep Recon would be built"
     }
    ],
    "pulls": []
