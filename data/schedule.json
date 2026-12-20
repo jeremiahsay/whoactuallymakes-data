@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-18",
- "last_change": "2026-12-18",
+ "generated": "2026-12-19",
+ "last_change": "2026-12-19",
  "cadence_months": {
   "confirmed": 12,
   "documented": 6,
@@ -1716,9 +1716,9 @@
    "file_url": null,
    "hand_note": "The knife makers' own pages and their USA-made catalogue counts are re-read every month.",
    "once": false,
-   "last": "2026-11-19",
-   "due": "2026-12-19",
-   "result": "33 documents from 14 knife makers and the brands made abroad, including the USA-made catalogue counts at Spyderco, Gerber, Kershaw and Ontario (19 Nov 2026). Each quote, factory town and row of Case's year-dating chart matches the copy we kept."
+   "last": "2026-12-19",
+   "due": "2027-01-18",
+   "result": "Spyderco’s USA-made knives fell to 113 of 312 and Kershaw’s USA-made page rose to 79 of 259 shop items; Gerber (42 of 131) and Ontario (10 of 251) held. Every maker quote we could open still reads the same, and Case’s dating sheet is byte for byte our copy (19 Dec 2026)."
   },
   {
    "id": "carseat-maker-pages",
@@ -2122,7 +2122,7 @@
   },
   {
    "id": "button-batteries-ul4200a-rule",
-   "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
+   "what": "CPSC's UL 4200A-2026 button battery rule (91 FR 74086): a late withdrawal, a confirmation, or an answer on 2023-edition test reports",
    "gives": "The safety section on Button battery equivalents",
    "how": "hand",
    "every_days": 0,
@@ -2133,11 +2133,11 @@
     "url": "https://www.govinfo.gov/app/collection/fr"
    },
    "file_url": null,
-   "hand_note": "Whether the February 2027 button battery rule takes effect as published.",
+   "hand_note": "Whether CPSC still withdraws the February 2027 button battery rule, and how it treats products tested to the 2023 edition.",
    "once": true,
-   "last": null,
-   "due": "2026-12-19",
-   "result": null
+   "last": "2026-12-19",
+   "due": "2027-01-08",
+   "result": "No withdrawal; rule applies 13 Feb 2027; test-report question open"
   },
   {
    "id": "lr41-cpsc-recalls",
@@ -15345,7 +15345,7 @@
   },
   {
    "path": "/how-we-know/",
-   "changed": "2026-12-18",
+   "changed": "2026-12-19",
    "next": "2027-01-07",
    "tasks": [],
    "claims": null,
@@ -15353,7 +15353,7 @@
   },
   {
    "path": "/sources/",
-   "changed": "2026-12-18",
+   "changed": "2026-12-19",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15361,7 +15361,7 @@
   },
   {
    "path": "/corrections/",
-   "changed": "2026-12-16",
+   "changed": "2026-12-19",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15369,7 +15369,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-12-18",
+   "changed": "2026-12-19",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15494,7 +15494,7 @@
   },
   {
    "path": "/home/",
-   "changed": "2026-12-18",
+   "changed": "2026-12-19",
    "next": "2026-12-21",
    "tasks": [
     {
@@ -15513,7 +15513,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-12-18",
+   "changed": "2026-12-19",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -16278,13 +16278,13 @@
   },
   {
    "path": "/knives-made-in-usa/",
-   "changed": "2026-12-01",
-   "next": "2026-12-19",
+   "changed": "2026-12-19",
+   "next": "2027-01-18",
    "tasks": [
     {
      "id": "knives-maker-pages",
      "what": "Knife makers' own pages on where they make knives (Benchmade, Case, Cutco, Zero Tolerance, Kershaw, Buck, Gerber, Spyderco, Leatherman, KA-BAR, Ontario, Lamson, Dexter-Russell, Rada, and the brands made abroad), and the USA-made catalogue counts at Spyderco, Gerber, Kershaw and Ontario",
-     "due": "2026-12-19"
+     "due": "2027-01-18"
     }
    ],
    "claims": 0,
@@ -16664,8 +16664,8 @@
   },
   {
    "path": "/button-battery-equivalents/",
-   "changed": "2026-11-30",
-   "next": "2026-12-19",
+   "changed": "2026-12-19",
+   "next": "2027-01-08",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16674,8 +16674,8 @@
     },
     {
      "id": "button-batteries-ul4200a-rule",
-     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
-     "due": "2026-12-19"
+     "what": "CPSC's UL 4200A-2026 button battery rule (91 FR 74086): a late withdrawal, a confirmation, or an answer on 2023-edition test reports",
+     "due": "2027-01-08"
     }
    ],
    "claims": 0,
@@ -16683,8 +16683,8 @@
   },
   {
    "path": "/lr41-battery-equivalent/",
-   "changed": "2026-11-30",
-   "next": "2026-12-19",
+   "changed": "2026-12-19",
+   "next": "2026-12-26",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16693,8 +16693,8 @@
     },
     {
      "id": "button-batteries-ul4200a-rule",
-     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
-     "due": "2026-12-19"
+     "what": "CPSC's UL 4200A-2026 button battery rule (91 FR 74086): a late withdrawal, a confirmation, or an answer on 2023-edition test reports",
+     "due": "2027-01-08"
     },
     {
      "id": "lr41-cpsc-recalls",
@@ -16712,8 +16712,8 @@
   },
   {
    "path": "/lr1130-battery-equivalent/",
-   "changed": "2026-11-30",
-   "next": "2026-12-19",
+   "changed": "2026-12-19",
+   "next": "2026-12-26",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16722,8 +16722,8 @@
     },
     {
      "id": "button-batteries-ul4200a-rule",
-     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
-     "due": "2026-12-19"
+     "what": "CPSC's UL 4200A-2026 button battery rule (91 FR 74086): a late withdrawal, a confirmation, or an answer on 2023-edition test reports",
+     "due": "2027-01-08"
     },
     {
      "id": "lr1130-cpsc-recalls",
@@ -16741,8 +16741,8 @@
   },
   {
    "path": "/lr44-battery-equivalent/",
-   "changed": "2026-11-30",
-   "next": "2026-12-19",
+   "changed": "2026-12-19",
+   "next": "2026-12-26",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16751,8 +16751,8 @@
     },
     {
      "id": "button-batteries-ul4200a-rule",
-     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
-     "due": "2026-12-19"
+     "what": "CPSC's UL 4200A-2026 button battery rule (91 FR 74086): a late withdrawal, a confirmation, or an answer on 2023-edition test reports",
+     "due": "2027-01-08"
     },
     {
      "id": "lr44-cpsc-recalls",
@@ -16770,8 +16770,8 @@
   },
   {
    "path": "/cr2032-battery-equivalent/",
-   "changed": "2026-12-01",
-   "next": "2026-12-19",
+   "changed": "2026-12-19",
+   "next": "2026-12-30",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16780,8 +16780,8 @@
     },
     {
      "id": "button-batteries-ul4200a-rule",
-     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
-     "due": "2026-12-19"
+     "what": "CPSC's UL 4200A-2026 button battery rule (91 FR 74086): a late withdrawal, a confirmation, or an answer on 2023-edition test reports",
+     "due": "2027-01-08"
     },
     {
      "id": "cr2032-cpsc-recalls",
@@ -16799,8 +16799,8 @@
   },
   {
    "path": "/sr626sw-battery-equivalent/",
-   "changed": "2026-11-30",
-   "next": "2026-12-19",
+   "changed": "2026-12-19",
+   "next": "2026-12-30",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16809,8 +16809,8 @@
     },
     {
      "id": "button-batteries-ul4200a-rule",
-     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
-     "due": "2026-12-19"
+     "what": "CPSC's UL 4200A-2026 button battery rule (91 FR 74086): a late withdrawal, a confirmation, or an answer on 2023-edition test reports",
+     "due": "2027-01-08"
     },
     {
      "id": "sr626sw-cpsc-recalls",
@@ -17032,6 +17032,20 @@
   }
  ],
  "done": [
+  {
+   "on": "2026-12-19",
+   "task": "knives-maker-pages",
+   "what": "The knife makers’ own pages, and the USA-made counts in four of their stores",
+   "result": "Two store counts moved. Spyderco lists 113 USA-made knives among 312, where November had 121 among 325; the share slips from 37% to 36%. Kershaw’s USA-made page has one more item, 79, and its full shop eight fewer, 259, so its share edges up to 31%. Gerber still has 42 of 131 and Ontario 10 of 251. Benchmade, Case, Zero Tolerance, Rada, Leatherman, Dexter-Russell, Wüsthof, Zwilling, Shun, Victorinox and the rest say what they said last month. Buck, Cutco and KA-BAR block our visits, and no newer archive copy of their pages exists, so their rows rest on the copies we already hold.",
+   "status": "Spyderco 113 of 312, Kershaw 79 of 259; Gerber and Ontario unchanged; all quotes held"
+  },
+  {
+   "on": "2026-12-19",
+   "task": "button-batteries-ul4200a-rule",
+   "what": "Whether CPSC withdrew its UL 4200A-2026 rule for products with button and coin cells",
+   "result": "Comments closed on 18 December with three posted on the docket. A testing lab and a maker asked whether reports made to the 2023 edition still count once the rule applies, and a member of the public wrote in to support it. Nobody asked for a withdrawal and CPSC hasn’t published one, so the six battery pages now give 13 February 2027 as the date it applies. We look again in January in case a late comment changes that.",
+   "status": "No withdrawal; rule applies 13 Feb 2027; test-report question open"
+  },
   {
    "on": "2026-12-18",
    "task": "made-in-usa-reads",
@@ -17339,18 +17353,6 @@
    "task": "sams-toilet-paper-offers",
    "what": "Sam's Club toilet paper after the November offers",
    "result": "Marathon Jumbo Roll's offer ended and it is back to $26.77, though its card still shows the 1.5 cents per sq ft it showed at $24.98; Quilted Northern Ultra Soft & Strong is back to $24.48; POM is $24.98, down from $26.98, with no end date; Member's Mark, Charmin Ultra Soft and Scott 1000 unchanged"
-  },
-  {
-   "on": "2026-11-28",
-   "task": "wam-wayback-saves",
-   "what": "Which sources get archived first",
-   "result": "About two dozen pages the Archive never accepts, NHTSA's parts-content reports among them, were taking up every hourly turn. Pages not yet tried now go first, which gives 940 of the 1,143 waiting sources their first attempt."
-  },
-  {
-   "on": "2026-11-25",
-   "task": "tire-age-carmaker-followup",
-   "what": "Honda’s 2026 CR-V manual",
-   "result": "Honda’s 2026 CR-V manual gives the same advice word for word as the archived 2024 copy: a yearly inspection once tires reach five, and every tire, spare included, out of service 10 years after it was made. The Honda row now cites the 2026 manual. Toyota’s owners’ manuals page would not load, so the RAV4 half moves to Dec 10."
   }
  ]
 }

@@ -1,13 +1,117 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-16",
+ "generated": "2026-12-19",
  "started": "2026-11-02",
  "count": {
   "correction": 74,
-  "update": 71,
+  "update": 78,
   "clarification": 33
  },
  "items": [
+  {
+   "id": "c-2026-12-19-sr626sw-ul4200a-date",
+   "on": "2026-12-19",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/sr626sw-battery-equivalent/",
+   "what": "When the safety rule for watch-cell products takes hold",
+   "was": "Expected in February 2027, depending on what the comments said",
+   "now": "Set to apply from 13 February 2027, now that comments have closed without a withdrawal",
+   "why": "Read on regulations.gov and federalregister.gov on 19 December 2026, the day after comments closed.",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-19-lr44-ul4200a-date",
+   "on": "2026-12-19",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/lr44-battery-equivalent/",
+   "what": "The status of CPSC's rule for products that hold LR44 or AG13 cells",
+   "was": "Pending the 18 December 2026 comment deadline",
+   "now": "Applies from 13 February 2027, now that the deadline has passed",
+   "why": "The Federal Register has no withdrawal notice, and the docket shows no comment opposing the rule.",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-19-lr41-ul4200a-date",
+   "on": "2026-12-19",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/lr41-battery-equivalent/",
+   "what": "Whether the new standard for LR41-powered products, such as thermometers, is going ahead",
+   "was": "Expected on that date only if nobody filed a significant objection in time",
+   "now": "Going ahead on 13 February 2027: the comment window has shut and the rule stands",
+   "why": "Our check of the docket on 19 December found three comments, none seeking withdrawal.",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-19-lr1130-ul4200a-date",
+   "on": "2026-12-19",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/lr1130-battery-equivalent/",
+   "what": "The date the UL 4200A-2026 rule covers devices that run on LR1130 cells",
+   "was": "Conditional on comments received by 18 December 2026",
+   "now": "13 February 2027, with comments closed and no withdrawal",
+   "why": "CPSC let the comment deadline pass without withdrawing the rule.",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-19-knives-store-counts",
+   "on": "2026-12-19",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/knives-made-in-usa/",
+   "what": "How many of Spyderco’s and Kershaw’s knives their own stores list as made in the USA",
+   "was": "Spyderco 121 of 325 knives (37%); Kershaw 78 of 264 shop items (30%)",
+   "now": "Spyderco 113 of 312 (36%); Kershaw 79 of 259 (31%)",
+   "why": "Our monthly recount of each store’s public product lists on 19 December found both lists had changed.",
+   "evidence": [
+    {
+     "title": "Spyderco: USA-Made Knives collection, Dec 19, 2026",
+     "url": "https://spyderco.com/collections/usa-made-knives"
+    },
+    {
+     "title": "Kershaw: USA-made pocketknives, Dec 19, 2026",
+     "url": "https://kershaw.kaiusa.com/usa-made.html"
+    },
+    {
+     "title": "Kershaw: Shop all, Dec 19, 2026",
+     "url": "https://kershaw.kaiusa.com/view-all.html"
+    }
+   ]
+  },
+  {
+   "id": "c-2026-12-19-cr2032-ul4200a-date",
+   "on": "2026-12-19",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/cr2032-battery-equivalent/",
+   "what": "The rule for products that take a CR2032",
+   "was": "Due 13 February 2027 if no significant adverse comment came in by 18 December 2026",
+   "now": "Takes effect 13 February 2027, with no withdrawal once comments ended",
+   "why": "We read the docket and the Federal Register after comments closed.",
+   "evidence": []
+  },
+  {
+   "id": "c-2026-12-19-button-ul4200a-date",
+   "on": "2026-12-19",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/button-battery-equivalents/",
+   "what": "When the 2026 safety standard for products with button cells starts to apply",
+   "was": "13 February 2027, unless a significant adverse comment arrived by 18 December 2026; whether it would hold was listed as unknown",
+   "now": "On course for 13 February 2027. The unknown line now asks the question two commenters put to CPSC: whether a product tested to the 2023 edition needs a new report",
+   "why": "The comment period closed with three comments on the docket, none asking for withdrawal, and CPSC has published no withdrawal.",
+   "evidence": []
+  },
   {
    "id": "c-2026-12-16-duracell-offer-longer",
    "on": "2026-12-16",

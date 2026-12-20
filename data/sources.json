@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "count": 463,
  "primary": 376,
  "by_hand": 68,
@@ -1894,15 +1894,15 @@
    ],
    "pulls": [
     {
-     "what": "CPSC direct final rule on UL 4200A-2026 (91 FR 74086): did a significant adverse comment arrive?",
+     "what": "CPSC's UL 4200A-2026 button battery rule (91 FR 74086): a late withdrawal, a confirmation, or an answer on 2023-edition test reports",
      "how": "hand",
      "every_days": 0,
-     "last": null,
-     "due": "2026-12-19",
-     "result": null,
+     "last": "2026-12-19",
+     "due": "2027-01-08",
+     "result": "No withdrawal; rule applies 13 Feb 2027; test-report question open",
      "edition": null,
      "file_url": null,
-     "hand_note": "Whether the February 2027 button battery rule takes effect as published."
+     "hand_note": "Whether CPSC still withdraws the February 2027 button battery rule, and how it treats products tested to the 2023 edition."
     }
    ]
   },
@@ -3247,9 +3247,9 @@
      "what": "Knife makers' own pages on where they make knives (Benchmade, Case, Cutco, Zero Tolerance, Kershaw, Buck, Gerber, Spyderco, Leatherman, KA-BAR, Ontario, Lamson, Dexter-Russell, Rada, and the brands made abroad), and the USA-made catalogue counts at Spyderco, Gerber, Kershaw and Ontario",
      "how": "hand",
      "every_days": 30,
-     "last": "2026-11-19",
-     "due": "2026-12-19",
-     "result": "33 documents from 14 knife makers and the brands made abroad, including the USA-made catalogue counts at Spyderco, Gerber, Kershaw and Ontario (19 Nov 2026). Each quote, factory town and row of Case's year-dating chart matches the copy we kept.",
+     "last": "2026-12-19",
+     "due": "2027-01-18",
+     "result": "Spyderco’s USA-made knives fell to 113 of 312 and Kershaw’s USA-made page rose to 79 of 259 shop items; Gerber (42 of 131) and Ontario (10 of 251) held. Every maker quote we could open still reads the same, and Case’s dating sheet is byte for byte our copy (19 Dec 2026).",
      "edition": null,
      "file_url": null,
      "hand_note": "The knife makers' own pages and their USA-made catalogue counts are re-read every month."

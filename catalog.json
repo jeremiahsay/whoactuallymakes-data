@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18581,
+ "records": 18593,
  "datasets": [
   {
    "id": "claims",
@@ -1239,8 +1239,8 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2014%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22"
    ],
-   "records": 3279,
-   "updated": "2026-12-18",
+   "records": 3284,
+   "updated": "2026-12-19",
    "fields": [
     {
      "name": "id",
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2904977,
-     "sha256": "c27ca53b17b1e8636ca90fb90a93c8e3a1868c6c7278306b3026612aee7d363f"
+     "bytes": 2908567,
+     "sha256": "bd6dd785db4575ecc46e689cf040dd17efda9d9b81b253277a24eb631f96c341"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2471265,
-     "sha256": "f1f887241286db437b98c3b65629954f96b6eb4b3e33ec34a07c68c92507948d"
+     "bytes": 2474202,
+     "sha256": "c1424fe7ed385068bebae342cf04bb245068097ab7820430228170126094c36c"
     }
    }
   },
@@ -1457,7 +1457,7 @@
     "https://freenotecloth.com/"
    ],
    "records": 463,
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "fields": [
     {
      "name": "id",
@@ -1605,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 512978,
-     "sha256": "274f4bb33400a22155c2c62d94ada64125dd0f68e99fb871f241d0b22e31e19b"
+     "bytes": 513169,
+     "sha256": "d18840b0312ad3cda25f1ee9104a9bc3dd904214e3055cb248f2a5b8aec506d1"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
-     "bytes": 210026,
-     "sha256": "c4fd2fa537760b8996d8c19451cbca78eb2ac705a80c184a4a3373efd7bf67b6"
+     "bytes": 210029,
+     "sha256": "171bbf978a3c3e439194a3ee5cb2031c869f91bd1cdfe0e15dd312d214b1974f"
     }
    }
   },
@@ -1631,8 +1631,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 178,
-   "updated": "2026-12-16",
+   "records": 185,
+   "updated": "2026-12-19",
    "fields": [
     {
      "name": "id",
@@ -1687,76 +1687,76 @@
    ],
    "preview": [
     {
-     "id": "c-2026-12-16-duracell-offer-longer",
-     "on": "2026-12-16",
+     "id": "c-2026-12-19-sr626sw-ul4200a-date",
+     "on": "2026-12-19",
      "kind": "update",
-     "page": "/kirkland-signature/batteries/",
-     "what": "Duracell Coppertop's sale price lasts a week longer",
-     "was": "$18.49 for 40 AA batteries until December 20, 2026",
-     "now": "$18.49 until December 27, 2026. The calculator goes back to $20.99 after that.",
-     "why": "Costco changed the end date printed on the listing.",
+     "page": "/sr626sw-battery-equivalent/",
+     "what": "When the safety rule for watch-cell products takes hold",
+     "was": "Expected in February 2027, depending on what the comments said",
+     "now": "Set to apply from 13 February 2027, now that comments have closed without a withdrawal",
+     "why": "Read on regulations.gov and federalregister.gov on 19 December 2026, the day after comments closed.",
      "flagged_by": "Our own re-check",
      "evidence": ""
     },
     {
-     "id": "c-2026-12-15-lexus-rc-ended",
-     "on": "2026-12-15",
+     "id": "c-2026-12-19-lr44-ul4200a-date",
+     "on": "2026-12-19",
      "kind": "update",
-     "page": "/who-makes-lexus/",
-     "what": "Whether the Lexus RC is still made",
-     "was": "An open question, because the 2026 filing has no RC row",
-     "now": "Discontinued after the 2025 model year, along with the RC F",
-     "why": "Lexus said it in its own newsroom on January 16, 2025.",
+     "page": "/lr44-battery-equivalent/",
+     "what": "The status of CPSC's rule for products that hold LR44 or AG13 cells",
+     "was": "Pending the 18 December 2026 comment deadline",
+     "now": "Applies from 13 February 2027, now that the deadline has passed",
+     "why": "The Federal Register has no withdrawal notice, and the docket shows no comment opposing the rule.",
      "flagged_by": "Our own re-check",
-     "evidence": "https://pressroom.lexus.com/2025-lexus-rc-and-rc-f-a-sonorous-swan-song/"
+     "evidence": ""
     },
     {
-     "id": "c-2026-12-15-infiniti-three-suvs",
-     "on": "2026-12-15",
+     "id": "c-2026-12-19-lr41-ul4200a-date",
+     "on": "2026-12-19",
      "kind": "update",
-     "page": "/who-makes-infiniti/",
-     "what": "Infinitis planned for US plants",
-     "was": "Only the QX60 and QX65, at Smyrna, were named as US-built, with nothing on future models",
-     "now": "Adds three planned SUVs: a hybrid at Smyrna and two at Canton, Mississippi",
-     "why": "INFINITI announced them on December 11, 2026. They stay out of the model counts until they are built.",
+     "page": "/lr41-battery-equivalent/",
+     "what": "Whether the new standard for LR41-powered products, such as thermometers, is going ahead",
+     "was": "Expected on that date only if nobody filed a significant objection in time",
+     "now": "Going ahead on 13 February 2027: the comment window has shut and the rule stands",
+     "why": "Our check of the docket on 19 December found three comments, none seeking withdrawal.",
      "flagged_by": "Our own re-check",
-     "evidence": "https://usa.infinitinews.com/en-US/releases/release-abf1b35ed3c4bc78f4a799cae903a3b8-infiniti-accelerates-product-renaissance-with-three-future-us-assembled-suvs"
+     "evidence": ""
     },
     {
-     "id": "c-2026-12-15-genesis-gv70-left-alabama",
-     "on": "2026-12-15",
-     "kind": "correction",
-     "page": "/who-makes-genesis/",
-     "what": "Where new GV70s are built",
-     "was": "The answer said the GV70 is built in Montgomery, Alabama, with some filed from Korea",
-     "now": "Built in Alabama until 2026; press reports say new ones come from Ulsan, Korea",
-     "why": "Reports from July to November 2026 describe the move, and one road test gives a 2027 car's assembly point as Ulsan. Genesis's own announcement and the 2027 filing are still to be read.",
+     "id": "c-2026-12-19-lr1130-ul4200a-date",
+     "on": "2026-12-19",
+     "kind": "update",
+     "page": "/lr1130-battery-equivalent/",
+     "what": "The date the UL 4200A-2026 rule covers devices that run on LR1130 cells",
+     "was": "Conditional on comments received by 18 December 2026",
+     "now": "13 February 2027, with comments closed and no withdrawal",
+     "why": "CPSC let the comment deadline pass without withdrawing the rule.",
      "flagged_by": "Our own re-check",
-     "evidence": "https://en.sedaily.com/economy/2026/07/05/hyundai-to-reshore-genesis-production-from-alabama-to-ulsan | https://www.carpro.com/vehicle-reviews/2027-genesis-gv70-prestige-graphite-review | https://www.carscoops.com/2319437/plants-where-hyundai-builds-genesis-models/"
+     "evidence": ""
     },
     {
-     "id": "c-2026-12-15-acura-tlx-ended",
-     "on": "2026-12-15",
+     "id": "c-2026-12-19-knives-store-counts",
+     "on": "2026-12-19",
      "kind": "update",
-     "page": "/who-makes-acura/",
-     "what": "Whether Acura still makes the TLX",
-     "was": "Listed among the things we did not know",
-     "now": "Production ended in July 2025",
-     "why": "Motor1 quotes Acura's press release saying so.",
+     "page": "/knives-made-in-usa/",
+     "what": "How many of Spyderco’s and Kershaw’s knives their own stores list as made in the USA",
+     "was": "Spyderco 121 of 325 knives (37%); Kershaw 78 of 264 shop items (30%)",
+     "now": "Spyderco 113 of 312 (36%); Kershaw 79 of 259 (31%)",
+     "why": "Our monthly recount of each store’s public product lists on 19 December found both lists had changed.",
      "flagged_by": "Our own re-check",
-     "evidence": "https://www.motor1.com/news/766747/acura-tlx-discontinued/"
+     "evidence": "https://spyderco.com/collections/usa-made-knives | https://kershaw.kaiusa.com/usa-made.html | https://kershaw.kaiusa.com/view-all.html"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/corrections.json",
-     "bytes": 137109,
-     "sha256": "3202a172e3597b1c14353c6eb6bcaf748e26d68102cdbe0849ab7a7c4663c760"
+     "bytes": 141596,
+     "sha256": "d2de39c169a802326d0419a587d7c6e97852c102bd317f96470c2f13013eccad"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/corrections.csv",
-     "bytes": 101966,
-     "sha256": "b0fd09ce406ae8a7918aa1e386aa872bba19a1572fc8eacff9b8edad473fc22b"
+     "bytes": 105018,
+     "sha256": "e19a390766ca00c84eb8e9aa59e645e5989f9b60f102ea7abee9148817bc6def"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 140,
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "fields": [
     {
      "name": "id",
@@ -1885,13 +1885,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 561153,
-     "sha256": "02f9013a50da954a060316e9872207dcacf8cbb219238a57aa8130cf579c2dae"
+     "bytes": 562308,
+     "sha256": "76be2f9107f44fb93c64a67b64ee520d6224ef501f5bf1ae7a0a67f560e8d61f"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 42351,
-     "sha256": "e8412f4e0b120dfcbceecbd7a0feec869b2318c949df9488cca35ddd1bd6f1f2"
+     "bytes": 42498,
+     "sha256": "7ded8323c7d41b40bd254956a7478d76edff17b89bc2c2a09166c7b7eb09d426"
     }
    }
   },
