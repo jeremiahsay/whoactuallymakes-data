@@ -1,13 +1,57 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-19",
+ "generated": "2026-12-25",
  "started": "2026-11-02",
  "count": {
   "correction": 74,
-  "update": 78,
+  "update": 80,
   "clarification": 33
  },
  "items": [
+  {
+   "id": "c-2026-12-25-shoes-counts",
+   "on": "2026-12-25",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/shoes-made-in-usa/",
+   "what": "How many US-made styles New Balance and Danner list",
+   "was": "New Balance 10 shoe models; Danner 215 boots",
+   "now": "New Balance 11 shoe models, with the 990v3 added; Danner 213 boots",
+   "why": "Both stores’ US-made collections, read again on December 25.",
+   "evidence": [
+    {
+     "title": "New Balance: The Made in USA Collection",
+     "url": "https://www.newbalance.com/made-in-usa-and-uk/made-in-us/"
+    },
+    {
+     "title": "Danner: Boots Made in the USA, and its factory tour",
+     "url": "https://global.danner.com/feature/usa"
+    }
+   ]
+  },
+  {
+   "id": "c-2026-12-25-audi-georgia",
+   "on": "2026-12-25",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/who-makes-audi-porsche-bentley-and-lamborghini/",
+   "what": "Whether any Audi will be built in the United States",
+   "was": "The page didn’t mention the plan",
+   "now": "A plant in Georgia, approved on December 16, 2026, with production planned for the early 2030s",
+   "why": "Audi announced it on October 25 and Volkswagen’s supervisory board approved it on December 16; read in both companies’ releases on December 25.",
+   "evidence": [
+    {
+     "title": "Audi to establish first U.S. production site in Georgia, investing $4 billion and creating 4,500 jobs",
+     "url": "https://www.audi.com/en/media-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420"
+    },
+    {
+     "title": "Volkswagen Group: Supervisory Board approves Audi plant in the US state of Georgia",
+     "url": "https://www.volkswagen-group.com/en/press-releases/moving-forward-together-supervisory-board-approves-audi-plant-in-the-us-state-of-georgia-20914"
+    }
+   ]
+  },
   {
    "id": "c-2026-12-19-sr626sw-ul4200a-date",
    "on": "2026-12-19",

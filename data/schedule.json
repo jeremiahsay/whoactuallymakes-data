@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-19",
- "last_change": "2026-12-19",
+ "generated": "2026-12-25",
+ "last_change": "2026-12-25",
  "cadence_months": {
   "confirmed": 12,
   "documented": 6,
@@ -24,9 +24,9 @@
    "file_url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
    "hand_note": null,
    "once": false,
-   "last": "2026-12-14",
-   "due": "2026-12-21",
-   "result": "1,249 entries; 1 change since the previous pull"
+   "last": "2026-12-22",
+   "due": "2026-12-29",
+   "result": "1,249 entries; no changes since the previous pull"
   },
   {
    "id": "nhtsa-tire-recalls",
@@ -43,9 +43,9 @@
    "file_url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
    "hand_note": null,
    "once": false,
-   "last": "2026-12-14",
-   "due": "2026-12-21",
-   "result": "203 entries; no changes since the previous pull"
+   "last": "2026-12-22",
+   "due": "2026-12-29",
+   "result": "204 entries; no changes since the previous pull"
   },
   {
    "id": "usda-establishments",
@@ -82,8 +82,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-12-14",
-   "due": "2026-12-21",
+   "last": "2026-12-22",
+   "due": "2026-12-29",
    "result": "19 recalls waiting for review"
   },
   {
@@ -101,8 +101,8 @@
    "file_url": null,
    "hand_note": "Every week our script checks SEC filings from every company our records cite for a completed purchase or sale, a change of control, a merger or a delisting. Foreign companies' reports carry no item numbers, so for them only the merger, tender and delisting forms count.",
    "once": false,
-   "last": "2026-12-14",
-   "due": "2026-12-21",
+   "last": "2026-12-22",
+   "due": "2026-12-29",
    "result": "0 filings waiting for review"
   },
   {
@@ -120,8 +120,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-12-14",
-   "due": "2026-12-21",
+   "last": "2026-12-22",
+   "due": "2026-12-29",
    "result": "50 Costco labels; 0 to review"
   },
   {
@@ -234,9 +234,9 @@
    "file_url": null,
    "hand_note": "Every size is opened on its own, because the price per diaper rises with the size. We also note when any offer starts and ends.",
    "once": false,
-   "last": "2026-12-06",
-   "due": "2027-01-05",
-   "result": "All seven Kirkland sizes at regular price, no offer: 16 to 32 cents a diaper"
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "All seven Kirkland sizes at regular price: 16 to 32 cents a diaper"
   },
   {
    "id": "kirkland-diaper-sfi-code",
@@ -348,9 +348,9 @@
    "file_url": null,
    "hand_note": "Every size at ZIP 98101, and the law label behind the Product Label link, which would show a new maker.",
    "once": false,
-   "last": "2026-12-16",
-   "due": "2026-12-21",
-   "result": "Tight Top queen $849.99 to Dec 20; Pillow Top queen $999.99; tag still says Sealy Mattress"
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "Tight Top queen $949.99, Pillow Top queen $999.99, no offers; tag still says Sealy Mattress"
   },
   {
    "id": "costco-diaper-prices",
@@ -367,9 +367,9 @@
    "file_url": null,
    "hand_note": "All six listings plus Newborn, size by size, at ZIP 98101. An offer gets a second look the day after it ends, to log the price going back up.",
    "once": false,
-   "last": "2026-12-08",
-   "due": "2026-12-21",
-   "result": "Kudos is back to $47.99 in all six sizes; Pull-Ups and Easy Ups still $31.99, through Dec 20"
+   "last": "2026-12-25",
+   "due": "2027-01-19",
+   "result": "Huggies Plus and Pampers $10 off to Jan 18; Pull-Ups and Easy Ups back to $39.99"
   },
   {
    "id": "sams-diaper-prices",
@@ -462,8 +462,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-12-14",
-   "due": "2026-12-21",
+   "last": "2026-12-22",
+   "due": "2026-12-29",
    "result": "Label files refreshed"
   },
   {
@@ -557,9 +557,9 @@
    "file_url": null,
    "hand_note": "Back labels are where a maker would slip out: we read each photo for “Manufactured for”, a new address or a changed ingredient list.",
    "once": false,
-   "last": "2026-12-16",
-   "due": "2026-12-21",
-   "result": "Kirkland liquid $14.89 in the warehouse to Dec 20, Tide $24.99; labels name only Costco"
+   "last": "2026-12-25",
+   "due": "2027-01-19",
+   "result": "Kirkland liquid $16.99 in the warehouse, Tide $19.99 on offer to Jan 18"
   },
   {
    "id": "wam-wayback-saves",
@@ -671,8 +671,8 @@
    "file_url": null,
    "hand_note": "A weekly read of TTB's label approvals for Kirkland (Sundays). TTB doesn't answer our servers, so it runs from a desktop computer. Each new label is read before it is added.",
    "once": false,
-   "last": "2026-12-16",
-   "due": "2026-12-23",
+   "last": "2026-12-20",
+   "due": "2026-12-27",
    "result": "507 Kirkland approvals; 408 on the spirits pages, 8 not yet cited"
   },
   {
@@ -1146,9 +1146,9 @@
    "file_url": null,
    "hand_note": "Is the next Envision built in Kansas, and does GM ever call Corvette a brand of its own? GM's annual report comes out each winter.",
    "once": false,
-   "last": "2026-11-22",
-   "due": "2026-12-22",
-   "result": null
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "NHTSA’s 2027 report unchanged; GM’s 10-K due late January"
   },
   {
    "id": "same-company-records",
@@ -1809,10 +1809,10 @@
     "url": "https://www.fda.gov/food/federal-state-local-tribal-and-territorial-cooperative-human-food-programs/interstate-milk-shippers-list"
    },
    "file_url": "https://www.fda.gov/food/federal-state-local-tribal-and-territorial-cooperative-human-food-programs/interstate-milk-shippers-list",
-   "hand_note": "We look at FDA's page once a month for a newer edition of the list.",
+   "hand_note": "FDA replaced the PDF edition of this list with a searchable database in late November. The lookup keeps the 1 October edition until we read the database instead.",
    "once": false,
    "last": "2026-11-20",
-   "due": "2026-12-20",
+   "due": "2027-01-05",
    "result": "2,561 entries; first pull",
    "edition": "2026-10-01"
   },
@@ -1983,9 +1983,9 @@
    "file_url": null,
    "hand_note": "The shoe makers' own pages, their owners' filings and the FTC's footwear cases are re-read every month.",
    "once": false,
-   "last": "2026-11-21",
-   "due": "2026-12-21",
-   "result": "Eleven shoe and boot makers' pages, New Balance's Made in USA model list and three company 10-Ks, as they stood on 21 Nov 2026. The New Balance models listed, the factory places and the FTC timeline all match those documents."
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "11 New Balance models made in the US; Danner lists 213 US-built boots"
   },
   {
    "id": "shoes-qcew",
@@ -2021,8 +2021,8 @@
    "file_url": null,
    "hand_note": "Each brand's US trademark record is re-read at USPTO, and we search again for the brands whose tire trademark we haven't found yet.",
    "once": false,
-   "last": "2026-12-14",
-   "due": "2027-03-14",
+   "last": "2026-12-22",
+   "due": "2027-03-22",
    "result": null
   },
   {
@@ -2078,9 +2078,9 @@
    "file_url": null,
    "hand_note": "The same NHTSA report, plus Mazda's shareholder list and monthly production figures. Has Mazda said where the new CX-5 for North America is built?",
    "once": false,
-   "last": "2026-11-24",
-   "due": "2026-12-24",
-   "result": null
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "Toyota holds 5.1%; NHTSA’s report unchanged"
   },
   {
    "id": "oil-filter-wix-catalog",
@@ -2154,9 +2154,9 @@
    "file_url": null,
    "hand_note": "CPSC's recall database is searched again for LR41 and AG3 every month.",
    "once": false,
-   "last": "2026-11-26",
-   "due": "2026-12-26",
-   "result": "4 recalls name LR41 or AG3 cells (22024, 26274, 26305, 26424); recall 24161 matched AG3 only in a boiler model list and was left out."
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "4 recalls name LR41 or AG3 cells, none new"
   },
   {
    "id": "lr41-sheets",
@@ -2192,9 +2192,9 @@
    "file_url": null,
    "hand_note": "CPSC's recall database is searched again for LR1130, AG10, LR54, SR1130, SR54 and L1131 every month.",
    "once": false,
-   "last": "2026-11-26",
-   "due": "2026-12-26",
-   "result": "No recall names any of the six."
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "No recall names LR1130 or its equivalents"
   },
   {
    "id": "lr1130-sheets",
@@ -2230,9 +2230,9 @@
    "file_url": null,
    "hand_note": "CPSC's recall database is searched again for LR44 and its other names every month.",
    "once": false,
-   "last": "2026-11-26",
-   "due": "2026-12-26",
-   "result": "2 recalls name LR44: 26089 (Great Lakes Select battery packs, 2025) and 17166 (Hobby Lobby spinner toys, 2017)."
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "2 recalls name LR44, none new"
   },
   {
    "id": "lr44-sheets",
@@ -2629,9 +2629,9 @@
    "file_url": null,
    "hand_note": "The same NHTSA report as the other car pages, JLR's yearly accounts and Jaguar's own releases. When can the new Jaguar Type 01 be ordered, and where is it built?",
    "once": false,
-   "last": "2026-11-23",
-   "due": "2026-12-23",
-   "result": null
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "Jaguar Type 01 orders not open; NHTSA’s report unchanged"
   },
   {
    "id": "vw-group-reads",
@@ -2648,9 +2648,9 @@
    "file_url": null,
    "hand_note": "The same NHTSA report as the other car pages, and the Volkswagen, Porsche and Audi annual reports each spring.",
    "once": false,
-   "last": "2026-11-23",
-   "due": "2026-12-23",
-   "result": null
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "Audi’s Georgia plant approved Dec 16; NHTSA’s report unchanged"
   },
   {
    "id": "beer-brands-records",
@@ -2667,9 +2667,9 @@
    "file_url": null,
    "hand_note": "The brewers' annual reports and federal label approvals are re-read every month; a sale between reports shows up in our weekly check of SEC deal filings.",
    "once": false,
-   "last": "2026-11-23",
-   "due": "2026-12-23",
-   "result": null
+   "last": "2026-12-25",
+   "due": "2027-01-24",
+   "result": "No brand changed brewer; Mango Cart now also approved at Van Nuys"
   }
  ],
  "terms": [
@@ -14601,12 +14601,12 @@
   {
    "path": "/tire-dot-code-lookup/",
    "changed": "2026-12-14",
-   "next": "2026-12-21",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     },
     {
      "id": "federal-rule-texts",
@@ -14697,13 +14697,13 @@
   },
   {
    "path": "/costco-diapers/",
-   "changed": "2026-12-08",
-   "next": "2026-12-21",
+   "changed": "2026-12-25",
+   "next": "2027-01-05",
    "tasks": [
     {
      "id": "costco-diaper-prices",
      "what": "Kirkland, Huggies Plus, Pampers Swaddlers Ultra, Pull-Ups, Easy Ups and baby wipes at Costco: every size, offers, ratings, Seattle shelf",
-     "due": "2026-12-21"
+     "due": "2027-01-19"
     },
     {
      "id": "sams-diaper-prices",
@@ -14762,13 +14762,13 @@
   },
   {
    "path": "/kirkland-laundry-detergent/",
-   "changed": "2026-12-16",
-   "next": "2026-12-21",
+   "changed": "2026-12-25",
+   "next": "2027-01-19",
    "tasks": [
     {
      "id": "kirkland-laundry-reads",
      "what": "Kirkland laundry detergent: prices of all eight Costco lines, the Tide offer dates, and the maker lines on each back label",
-     "due": "2026-12-21"
+     "due": "2027-01-19"
     }
    ],
    "claims": 4,
@@ -14794,12 +14794,12 @@
   {
    "path": "/kirkland-signature/",
    "changed": "2026-12-16",
-   "next": "2026-12-23",
+   "next": "2026-12-27",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-23"
+     "due": "2026-12-27"
     }
    ],
    "claims": null,
@@ -14808,12 +14808,12 @@
   {
    "path": "/aldi/",
    "changed": "2026-11-09",
-   "next": "2026-12-21",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": 47,
@@ -14824,12 +14824,12 @@
   {
    "path": "/members-mark/",
    "changed": "2026-11-09",
-   "next": "2026-12-21",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     },
     {
      "id": "walmart-10k-sams-club",
@@ -14845,12 +14845,12 @@
   {
    "path": "/trader-joes/",
    "changed": "2026-11-11",
-   "next": "2026-12-21",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": 402,
@@ -14877,12 +14877,12 @@
   {
    "path": "/kirkland-signature/diapers/",
    "changed": "2026-12-06",
-   "next": "2027-01-05",
+   "next": "2027-01-24",
    "tasks": [
     {
      "id": "kirkland-diaper-prices",
      "what": "Kirkland, Huggies and Pampers diaper prices at Costco",
-     "due": "2027-01-05"
+     "due": "2027-01-24"
     },
     {
      "id": "kirkland-diaper-sfi-code",
@@ -14925,12 +14925,12 @@
   {
    "path": "/kirkland-signature/medicine/",
    "changed": "2026-11-07",
-   "next": "2026-12-21",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": 40,
@@ -14954,13 +14954,13 @@
   },
   {
    "path": "/kirkland-signature/mattress/",
-   "changed": "2026-12-16",
-   "next": "2026-12-21",
+   "changed": "2026-12-25",
+   "next": "2027-01-24",
    "tasks": [
     {
      "id": "kirkland-mattress-prices",
      "what": "The two Kirkland Lakeridge mattresses: prices by size, offer dates, ratings and the law label link",
-     "due": "2026-12-21"
+     "due": "2027-01-24"
     }
    ],
    "claims": 0,
@@ -15055,12 +15055,12 @@
   {
    "path": "/kirkland-signature/vodka/",
    "changed": "2026-12-01",
-   "next": "2026-12-23",
+   "next": "2026-12-27",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-23"
+     "due": "2026-12-27"
     }
    ],
    "claims": 5,
@@ -15071,12 +15071,12 @@
   {
    "path": "/kirkland-signature/tequila/",
    "changed": "2026-12-01",
-   "next": "2026-12-23",
+   "next": "2026-12-27",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-23"
+     "due": "2026-12-27"
     },
     {
      "id": "tequila-salisbury-appeal",
@@ -15092,12 +15092,12 @@
   {
    "path": "/kirkland-signature/bourbon/",
    "changed": "2026-12-01",
-   "next": "2026-12-23",
+   "next": "2026-12-27",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-23"
+     "due": "2026-12-27"
     }
    ],
    "claims": 3,
@@ -15107,8 +15107,8 @@
   },
   {
    "path": "/kirkland-vs-name-brands/",
-   "changed": "2026-12-14",
-   "next": "2026-12-21",
+   "changed": "2026-12-22",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "kirkland-vs-prices",
@@ -15118,7 +15118,7 @@
     {
      "id": "name-brand-labels",
      "what": "Name-brand labels compared with Kirkland",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": 0,
@@ -15240,7 +15240,7 @@
   {
    "path": "/makers/perrigo/",
    "changed": "2026-12-01",
-   "next": "2026-12-21",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15250,7 +15250,7 @@
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": 39,
@@ -15261,7 +15261,7 @@
   {
    "path": "/makers/lnk-international/",
    "changed": "2026-11-12",
-   "next": "2026-12-21",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15271,7 +15271,7 @@
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": 13,
@@ -15345,7 +15345,7 @@
   },
   {
    "path": "/how-we-know/",
-   "changed": "2026-12-19",
+   "changed": "2026-12-25",
    "next": "2027-01-07",
    "tasks": [],
    "claims": null,
@@ -15353,7 +15353,7 @@
   },
   {
    "path": "/sources/",
-   "changed": "2026-12-19",
+   "changed": "2026-12-25",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15361,7 +15361,7 @@
   },
   {
    "path": "/corrections/",
-   "changed": "2026-12-19",
+   "changed": "2026-12-25",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15369,7 +15369,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-12-19",
+   "changed": "2026-12-25",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15432,7 +15432,7 @@
   {
    "path": "/makers/misa-imports/",
    "changed": "2026-12-16",
-   "next": "2026-12-23",
+   "next": "2026-12-27",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15442,7 +15442,7 @@
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-23"
+     "due": "2026-12-27"
     }
    ],
    "claims": 3,
@@ -15474,7 +15474,7 @@
   {
    "path": "/makers/sun-products/",
    "changed": "2026-12-01",
-   "next": "2026-12-21",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15484,7 +15484,7 @@
     {
      "id": "kirkland-laundry-reads",
      "what": "Kirkland laundry detergent: prices of all eight Costco lines, the Tide offer dates, and the maker lines on each back label",
-     "due": "2026-12-21"
+     "due": "2027-01-19"
     }
    ],
    "claims": 2,
@@ -15494,8 +15494,8 @@
   },
   {
    "path": "/home/",
-   "changed": "2026-12-19",
-   "next": "2026-12-21",
+   "changed": "2026-12-25",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15505,7 +15505,7 @@
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": null,
@@ -15513,7 +15513,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-12-19",
+   "changed": "2026-12-25",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -15626,12 +15626,12 @@
   {
    "path": "/kirkland-signature/wine/",
    "changed": "2026-12-16",
-   "next": "2026-12-23",
+   "next": "2026-12-27",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-23"
+     "due": "2026-12-27"
     },
     {
      "id": "federal-rule-texts",
@@ -15645,12 +15645,12 @@
   {
    "path": "/kirkland-signature/beer/",
    "changed": "2026-11-08",
-   "next": "2026-12-23",
+   "next": "2026-12-27",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-23"
+     "due": "2026-12-27"
     },
     {
      "id": "federal-rule-texts",
@@ -15664,12 +15664,12 @@
   {
    "path": "/great-value/",
    "changed": "2026-11-09",
-   "next": "2026-12-21",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": 49,
@@ -16321,12 +16321,12 @@
   {
    "path": "/milk-plant-code-lookup/",
    "changed": "2026-11-20",
-   "next": "2026-12-20",
+   "next": "2027-01-05",
    "tasks": [
     {
      "id": "fda-ims",
      "what": "FDA Interstate Milk Shippers List",
-     "due": "2026-12-20"
+     "due": "2027-01-05"
     }
    ],
    "claims": 0,
@@ -16504,13 +16504,13 @@
   },
   {
    "path": "/shoes-made-in-usa/",
-   "changed": "2026-12-01",
-   "next": "2026-12-21",
+   "changed": "2026-12-25",
+   "next": "2027-01-24",
    "tasks": [
     {
      "id": "shoes-maker-pages",
      "what": "Shoe and boot makers' own pages on where they make them (New Balance, Red Wing, Danner, Quoddy, White's, Nicks, Thorogood, Okabashi, Rancourt, Lucchese, Origin), New Balance's Made in USA model list, the Caleres, Rocky Brands and Wolverine 10-Ks, and the FTC's footwear cases",
-     "due": "2026-12-21"
+     "due": "2027-01-24"
     },
     {
      "id": "shoes-qcew",
@@ -16523,13 +16523,13 @@
   },
   {
    "path": "/who-makes-cadillac-buick-and-gmc/",
-   "changed": "2026-11-22",
-   "next": "2026-12-22",
+   "changed": "2026-12-25",
+   "next": "2027-01-24",
    "tasks": [
     {
      "id": "gm-brands-reads",
      "what": "Who makes Cadillac, Buick and GMC: NHTSA report, GM's 10-K and GM's plant statements",
-     "due": "2026-12-22"
+     "due": "2027-01-24"
     }
    ],
    "claims": 0,
@@ -16537,23 +16537,23 @@
   },
   {
    "path": "/who-makes-tire-brands/",
-   "changed": "2026-12-14",
-   "next": "2026-12-21",
+   "changed": "2026-12-22",
+   "next": "2026-12-29",
    "tasks": [
     {
      "id": "nhtsa-tire-recalls",
      "what": "NHTSA tire recalls and their Part 573 reports",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     },
     {
      "id": "tire-brands-owners",
      "what": "Tire brand trademark owners (USPTO)",
-     "due": "2027-03-14"
+     "due": "2027-03-22"
     },
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-21"
+     "due": "2026-12-29"
     }
    ],
    "claims": 0,
@@ -16594,13 +16594,13 @@
   },
   {
    "path": "/who-makes-beer-brands/",
-   "changed": "2026-11-23",
-   "next": "2026-12-23",
+   "changed": "2026-12-25",
+   "next": "2027-01-24",
    "tasks": [
     {
      "id": "beer-brands-records",
      "what": "Who makes the beer brands: brewers' SEC filings, TTB label approvals and brewers' own pages",
-     "due": "2026-12-23"
+     "due": "2027-01-24"
     }
    ],
    "claims": 0,
@@ -16608,13 +16608,13 @@
   },
   {
    "path": "/who-makes-range-rover-land-rover-and-jaguar/",
-   "changed": "2026-12-01",
-   "next": "2026-12-23",
+   "changed": "2026-12-25",
+   "next": "2027-01-24",
    "tasks": [
     {
      "id": "jlr-reads",
      "what": "Who makes Range Rover, Land Rover and Jaguar: NHTSA report, JLR's UK accounts and Jaguar's releases",
-     "due": "2026-12-23"
+     "due": "2027-01-24"
     }
    ],
    "claims": 0,
@@ -16622,13 +16622,13 @@
   },
   {
    "path": "/who-makes-audi-porsche-bentley-and-lamborghini/",
-   "changed": "2026-12-01",
-   "next": "2026-12-23",
+   "changed": "2026-12-25",
+   "next": "2027-01-24",
    "tasks": [
     {
      "id": "vw-group-reads",
      "what": "Who makes Audi, Porsche, Bentley and Lamborghini: NHTSA report and the companies' reports",
-     "due": "2026-12-23"
+     "due": "2027-01-24"
     }
    ],
    "claims": 0,
@@ -16636,13 +16636,13 @@
   },
   {
    "path": "/who-makes-mazda/",
-   "changed": "2026-11-24",
-   "next": "2026-12-24",
+   "changed": "2026-12-25",
+   "next": "2027-01-24",
    "tasks": [
     {
      "id": "mazda-origin-reads",
      "what": "Who makes Mazda: NHTSA report, Mazda releases and shareholder list",
-     "due": "2026-12-24"
+     "due": "2027-01-24"
     }
    ],
    "claims": 0,
@@ -16684,7 +16684,7 @@
   {
    "path": "/lr41-battery-equivalent/",
    "changed": "2026-12-19",
-   "next": "2026-12-26",
+   "next": "2027-01-08",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16699,7 +16699,7 @@
     {
      "id": "lr41-cpsc-recalls",
      "what": "CPSC recalls naming LR41 or AG3 cells",
-     "due": "2026-12-26"
+     "due": "2027-01-24"
     },
     {
      "id": "lr41-sheets",
@@ -16713,7 +16713,7 @@
   {
    "path": "/lr1130-battery-equivalent/",
    "changed": "2026-12-19",
-   "next": "2026-12-26",
+   "next": "2027-01-08",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16728,7 +16728,7 @@
     {
      "id": "lr1130-cpsc-recalls",
      "what": "CPSC recalls naming LR1130, AG10, LR54, SR1130, SR54 or L1131 cells",
-     "due": "2026-12-26"
+     "due": "2027-01-24"
     },
     {
      "id": "lr1130-sheets",
@@ -16742,7 +16742,7 @@
   {
    "path": "/lr44-battery-equivalent/",
    "changed": "2026-12-19",
-   "next": "2026-12-26",
+   "next": "2027-01-08",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16757,7 +16757,7 @@
     {
      "id": "lr44-cpsc-recalls",
      "what": "CPSC recalls naming LR44, AG13, A76, SR44, L1154, LR1154, 357A or PX76A cells",
-     "due": "2026-12-26"
+     "due": "2027-01-24"
     },
     {
      "id": "lr44-sheets",
@@ -17033,6 +17033,103 @@
  ],
  "done": [
   {
+   "on": "2026-12-25",
+   "task": "beer-brands-records",
+   "what": "New beer labels approved since late November",
+   "result": "None of the brands has moved to another brewer. The one new brewery is for Mango Cart: Anheuser-Busch’s Van Nuys plant now has approvals for it, alongside the ones it already had elsewhere. No brewer on the page has filed a newer annual report. Tilray agreed on December 17 to buy Carlsberg’s Canadian business, which touches none of these US brands.",
+   "status": "No brand changed brewer; Mango Cart now also approved at Van Nuys"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "mazda-origin-reads",
+   "what": "Mazda’s November output and its biggest shareholders",
+   "result": "Japan built 59,531 Mazdas in November, almost half of them CX-5s, and 11,309 CX-50s were built overseas. None of its December releases says which plant builds the new CX-5 for North America. Toyota’s stake is 5.1%.",
+   "status": "Toyota holds 5.1%; NHTSA’s report unchanged"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "vw-group-reads",
+   "what": "Audi’s first American factory",
+   "result": "Volkswagen’s board approved it on December 16: a plant in middle Georgia for up to 200,000 cars a year. Building starts in 2027 and the first cars are due in the early 2030s. The page now answers whether any Audi will be made in the US. Until then, every new Audi sold there is an import.",
+   "status": "Audi’s Georgia plant approved Dec 16; NHTSA’s report unchanged"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "jlr-reads",
+   "what": "Can you order the new Jaguar yet?",
+   "result": "Not yet. None of the releases JLR has posted since the Type 01’s October launch opens orders, which it expects in early 2027. The Range Rover, Land Rover and Jaguar filings at NHTSA are the ones we already show.",
+   "status": "Jaguar Type 01 orders not open; NHTSA’s report unchanged"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "gm-brands-reads",
+   "what": "Where Cadillacs, Buicks and GMCs are built",
+   "result": "NHTSA has posted no newer parts report, so every plant and percentage on the page is current. GM did name a new president, Sterling Anderson, from January 11; its next annual report, due in late January, is when the brand and plant lists can change.",
+   "status": "NHTSA’s 2027 report unchanged; GM’s 10-K due late January"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "shoes-maker-pages",
+   "what": "Eleven US shoe and boot makers’ own words, a month on",
+   "result": "New Balance’s Made in USA collection has gained an 11th shoe, a 990v3 made with JJJJound. Danner lists 213 US-built boots, two fewer. Red Wing, Quoddy, White’s, Nicks, Thorogood, Okabashi, Rancourt, Lucchese and Origin claim just what they did in November. We found no announcement that New Balance’s Londonderry plant has opened, and Caleres, Rocky and Wolverine have filed no new annual report.",
+   "status": "11 New Balance models made in the US; Danner lists 213 US-built boots"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "lr44-cpsc-recalls",
+   "what": "Recalls involving LR44 cells",
+   "result": "Two, as before: the 2025 Great Lakes Select battery packs and Hobby Lobby’s 2017 spinner toys.",
+   "status": "2 recalls name LR44, none new"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "lr1130-cpsc-recalls",
+   "what": "Whether any product with an LR1130 cell has been recalled",
+   "result": "Still none, under LR1130 or any of its other names.",
+   "status": "No recall names LR1130 or its equivalents"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "lr41-cpsc-recalls",
+   "what": "Recalls involving LR41 or AG3 cells",
+   "result": "CPSC has added none in the past month. The four on the page are still the only ones that name either cell; a boiler recall also turns up because AG3 is part of a model number.",
+   "status": "4 recalls name LR41 or AG3 cells, none new"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "kirkland-mattress-prices",
+   "what": "The Tight Top’s price once its offer ended",
+   "result": "The Tight Top went back to $949.99 for a queen and $1,149.99 for a king. That is $50 less than the Pillow Top in either size. The law label file Costco links is the very same one, naming Sealy Mattress.",
+   "status": "Tight Top queen $949.99, Pillow Top queen $999.99, no offers; tag still says Sealy Mattress"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "kirkland-laundry-reads",
+   "what": "Kirkland and Tide detergent prices after the December 20 offers",
+   "result": "Kirkland liquid, scented and Free & Clear, now costs $16.99 in the warehouse with no offer on, $1.50 less than its regular price in the autumn. Tide has a new offer to January 18: $5 off the liquid, at $19.99 in the warehouse, and $6 off Spring Meadow Pods, at $25.49. We read prices only this time; the back labels were last read on December 16.",
+   "status": "Kirkland liquid $16.99 in the warehouse, Tide $19.99 on offer to Jan 18"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "kirkland-diaper-prices",
+   "what": "Kirkland’s seven diaper sizes against the two brands on sale",
+   "result": "Kirkland hasn’t needed to move: $24.99 for sizes 1 and 2, $39.99 for 3 to 6 and $34.99 for size 7, or 16 to 32 cents each. In the two smallest sizes the Huggies offer undercuts it by about a cent a diaper.",
+   "status": "All seven Kirkland sizes at regular price: 16 to 32 cents a diaper"
+  },
+  {
+   "on": "2026-12-25",
+   "task": "costco-diaper-prices",
+   "what": "Costco diaper boxes, now that Huggies and Pampers are on offer",
+   "result": "Huggies Plus and Pampers Swaddlers Ultra are both $10 off a box from December 21 to January 18, limit 3 of each. That puts size 1 Huggies at 15 cents a diaper, a cent under Kirkland; from size 3 up, Kirkland is still the cheaper box per diaper. Pull-Ups and Easy Ups went back to $39.99 when their offer ended on December 20.",
+   "status": "Huggies Plus and Pampers $10 off to Jan 18; Pull-Ups and Easy Ups back to $39.99"
+  },
+  {
+   "on": "2026-12-22",
+   "task": "fda-ims",
+   "what": "FDA’s page for the Interstate Milk Shippers List, looking for an edition newer than 1 October",
+   "result": "FDA no longer posts the list as a quarterly PDF. Since 28 November its page leads to a searchable database, which shows 2,556 US shippers against the 2,561 in our October copy. Our download can’t read the database yet, so the milk plant lookup keeps the 1 October list while we change how we read it."
+  },
+  {
    "on": "2026-12-19",
    "task": "knives-maker-pages",
    "what": "The knife makers’ own pages, and the USA-made counts in four of their stores",
@@ -17269,90 +17366,6 @@
    "task": "kia-origin-reads",
    "what": "Kia assembly: NHTSA's 2027 filing and kiamedia.com",
    "result": "Kia priced its first Seltos Hybrid on Dec 3, from $28,390, without saying where it is built; the release's footnote of US-assembled models still runs EV6, EV9, Sportage, gas Sorento and Telluride. The Sportage Hybrid's other plant hasn't been named, and NHTSA's 2027 file dates from June."
-  },
-  {
-   "on": "2026-12-08",
-   "task": "costco-diaper-prices",
-   "what": "Costco diapers after the Kudos offer",
-   "result": "The Kudos discount ran out on Dec 6 as printed, and all six sizes are $47.99 again: 34 cents a diaper at size 1, 60 at size 6. Pull-Ups and Easy Ups hold at $31.99 until Dec 20. The Kirkland, Huggies and Pampers boxes cost what they did two days earlier."
-  },
-  {
-   "on": "2026-12-07",
-   "task": "costco-hot-dogs-reads",
-   "what": "Costco hot dog packs: prices and the USDA seal in each listing photo",
-   "result": "Both food-court packs on Business Center went up: the 15-link Dinner Franks from $22.59 to $22.79 and the 120-link case from $125.99 to $126.99, read at ZIP 98115. The 12-link pack is still $19.99 at the Seattle warehouse. The seals say what they said in November: EST. 18532, Tracy, on the 12-link pack and the case label, and nothing printed in the seal on any of the 15-link pack's three photos, so no stamp moves and nothing points to Morris."
-  },
-  {
-   "on": "2026-12-07",
-   "task": "subaru-origin-reads",
-   "what": "Where Subarus are made: NHTSA's yearly report and Subaru's newsroom",
-   "result": "Nothing moves. NHTSA's 2027 parts-content report is still the June 8 file, so it has no Subaru rows yet, and the 2026 report is the October file the page already uses. Subaru's releases from Nov 3 to Dec 3 cover sales, awards and BRZ tS pricing and name no new assembly line; its Oct 22 Outback pricing release still says the 2027 Outback is assembled in Gunma, Japan, as the page does."
-  },
-  {
-   "on": "2026-12-06",
-   "task": "sams-toilet-paper-offers",
-   "what": "Sam's Club toilet paper beside the Costco read",
-   "result": "Charmin Ultra Soft has Instant Savings, $24.38 instead of $29.38 until Dec 29; Sam's card still prints its regular 3.9 cents per sq ft, so the table uses 3.2. Member's Mark, Marathon Jumbo Roll, Quilted Northern, POM and Scott 1000 unchanged. Sam's Club also sells Charmin Ultra Strong, 32 rolls of 209, at $29.98."
-  },
-  {
-   "on": "2026-12-06",
-   "task": "kirkland-vs-prices",
-   "what": "Shelf prices for the Bounty, Kleenex, Tide and Dawn pairs",
-   "result": "List prices held in all four pairs. Three of the name brands are on manufacturer's savings until Dec 20: Tide Pods Free & Gentle $6 off, Kleenex Ultra Soft $4.50 off and Bounty $5.60 off. Kleenex on offer, $20.49 for 1,020 tissues, comes within a few cents per 100 of Kirkland's $19.99 for 1,008. The rows keep list prices and name the offer and its end date. Dawn Platinum is still $13.99 against $9.99."
-  },
-  {
-   "on": "2026-12-06",
-   "task": "sams-diaper-prices",
-   "what": "Member's Mark diapers and wipes at Sam's Club, Dallas",
-   "result": "All nine sizes, Newborn to 8, and the 1,152-count wipes cost what they did on Nov 6."
-  },
-  {
-   "on": "2026-12-06",
-   "task": "kirkland-rumors-reads",
-   "what": "The eight Kirkland rumors: gallery photos, the Lakeridge law tag and the foil and juice prices",
-   "result": "No verdict moves. The Lakeridge tag PDF hashes the same as in November, and the cranberry, chocolate chip, honey, flour and plastic wrap photos are the same files. Costco swapped the photos of its 18-inch heavy duty foil: the new box carries no Reynolds name and its back says only Distributed by Costco, Made in the USA with imported materials. The 12-inch box still prints Reynolds Foodservice Foil, RK611, so the page now leads with it and dates the RK624 box to November. Reynolds Wrap's $7 offer ended, which puts it at $7.24 per 100 sq ft against Kirkland's $5.50. Cranberry juice went up ten cents in the warehouse, to $8.59. Still no Kirkland jelly beans on costco.com."
-  },
-  {
-   "on": "2026-12-06",
-   "task": "costco-diaper-prices",
-   "what": "Costco diapers, training pants and wipes, size by size, a day early",
-   "result": "Every box price matches Nov 24. Kudos' $10 offer runs through today, so tomorrow's read is still booked to log it ending. Pull-Ups and Easy Ups stay $31.99 in every size until Dec 20; Pull-Ups 2T-3T is still out of stock at Seattle. Kirkland and RICO wipes unchanged."
-  },
-  {
-   "on": "2026-12-06",
-   "task": "kirkland-diaper-prices",
-   "what": "Kirkland diapers, every size, with Huggies Plus and Pampers Swaddlers Ultra beside them",
-   "result": "Kirkland is at regular price in all seven sizes, $24.99 for sizes 1 and 2, $39.99 for 3 to 6 and $34.99 for size 7, and neither name brand has an offer. The 16 to 32 cents line on the page still holds. Size 1-2 reviews went from 141 to 184 since Nov 5."
-  },
-  {
-   "on": "2026-12-06",
-   "task": "kirkland-tissue-prices",
-   "what": "Kirkland bath tissue, Ultra Soft, paper towels, Charmin and Bounty at Costco",
-   "result": "Same prices as Nov 5 for all five list prices. Bounty Advanced has $5.60 manufacturer's savings from Nov 16 to Dec 20, $27.39 online and $22.89 in the warehouse, so the towel table shows it under the list price until then. The note that Charmin was out of stock online came off the price table: it's orderable again."
-  },
-  {
-   "on": "2026-12-06",
-   "task": "costco-toilet-paper-prices",
-   "what": "Every toilet paper listing at Costco, Seattle warehouse",
-   "result": "A new pack is on the shelf: Charmin Ultra Strong, 30 rolls of 220 sheets, $36.99 online with $6.50 off from Dec 1 to 31 and no warehouse price. The other ten packs kept their November prices. Seattle now stocks both Kirkland packs (it had run out of both on Nov 5), and Charmin Ultra Soft can be ordered online again."
-  },
-  {
-   "on": "2026-12-05",
-   "task": "wam-wayback-saves",
-   "what": "Archived copies of the pages we cite",
-   "result": "Of the pages we cite, 43 still had no archived copy on 5 Dec, down from about 1,143 on 28 Nov. Eighteen records cited a page we had already read from an archive (a Wayback capture, the National Archives' web harvest or an archive.org item), and Wayback will not archive itself, so those links now count as their own archive copy. The 38 left are pages that turn the Archive away every time, mostly carmaker press sites, luxury-brand FAQs, Bloomberg and eBay listings."
-  },
-  {
-   "on": "2026-12-04",
-   "task": "costco-car-battery-prices",
-   "what": "Costco car battery prices by group size, for 15 cars in Dallas, Seattle and New York",
-   "result": "Prices held from November for all 19 warehouse items: standard $114.99 (group 34) to $129.99 (H5), AGM $179.99 except $184.99 for groups 34 and 51R, $15 core, identical at ZIPs 75254, 98101 and 10001. The AGM tiles also give a ship-to-home price, $199.99 for most sizes and $219.99 for H7 and H8. The 2012 Malibu 2.4L still returns no battery. The online-only Interstate AGM (item 1624802) is still $299.99, and still out of stock for delivery to 98101."
-  },
-  {
-   "on": "2026-11-30",
-   "task": "sams-toilet-paper-offers",
-   "what": "Sam's Club toilet paper after the November offers",
-   "result": "Marathon Jumbo Roll's offer ended and it is back to $26.77, though its card still shows the 1.5 cents per sq ft it showed at $24.98; Quilted Northern Ultra Soft & Strong is back to $24.48; POM is $24.98, down from $26.98, with no end date; Member's Mark, Charmin Ultra Soft and Scott 1000 unchanged"
   }
  ]
 }

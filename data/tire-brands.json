@@ -1,24 +1,24 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-14",
- "read": "2026-12-14",
- "next_read": "2027-03-14",
+ "generated": "2026-12-22",
+ "read": "2026-12-22",
+ "next_read": "2027-03-22",
  "recall_file": {
   "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
-  "retrieved": "2026-12-14",
-  "sha256": "5732902a3668a6773674893732221f4bb7c8abcf16cd5bb9f97da6000df85aab"
+  "retrieved": "2026-12-22",
+  "sha256": "5ab3222845778bd380088d066b611132f60931e0b38fd099b7fb7ea21bb022b3"
  },
  "plant_list": {
   "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
   "changed": "2026-12-14"
  },
  "stats": {
-  "campaigns": 203,
+  "campaigns": 204,
   "with_plants": 115,
   "from_year": "2010",
   "brands_shown": 67,
   "featured": 37,
-  "file_brands": 112,
+  "file_brands": 113,
   "with_factory": 48,
   "with_owner": 42,
   "owner_no_factory": 14,
@@ -7234,6 +7234,14 @@
    ],
    "recall_n": 1,
    "last": "2020"
+  },
+  {
+   "name": "Greenball Corporation",
+   "filers": [
+    "Greenball Corporation"
+   ],
+   "recall_n": 1,
+   "last": "2026"
   },
   {
    "name": "Innova",

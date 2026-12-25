@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-19",
+ "generated": "2026-12-25",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18593,
+ "records": 18628,
  "datasets": [
   {
    "id": "claims",
@@ -626,12 +626,12 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/company-labels.json",
      "bytes": 124678,
-     "sha256": "1a321f6fce1362cf5bb9f4e87521d50bc5f100e463790f4c994b552c627b6f85"
+     "sha256": "024796db15b922f62cdab22119f059175579ac1de5dbd2761d783cf161f1e97d"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/company-labels.csv",
      "bytes": 75290,
-     "sha256": "eaf92a85f8583de64a0c42b1a3fbf8021ceec68bf64c17f40757438d7501c82e"
+     "sha256": "28f6bfb9e7f38dd0491feb82b76c6e072092113a96d97554d8aea04f8497a92b"
     }
    }
   },
@@ -779,7 +779,7 @@
     "https://tsdr.uspto.gov/"
    ],
    "records": 67,
-   "updated": "2026-12-14",
+   "updated": "2026-12-22",
    "fields": [
     {
      "name": "brand",
@@ -947,8 +947,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-brands.json",
-     "bytes": 241695,
-     "sha256": "4895bdd345b9b4df5dcfb0220bae27ad76be09668b5047b3ce14df04a9ff451a"
+     "bytes": 241825,
+     "sha256": "9e45f06d079a8aece7818a358097e18627178a54de07afe5b1cb5f4bc5241d2b"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-brands.csv",
@@ -1239,8 +1239,8 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2014%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22"
    ],
-   "records": 3284,
-   "updated": "2026-12-19",
+   "records": 3287,
+   "updated": "2026-12-25",
    "fields": [
     {
      "name": "id",
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2908567,
-     "sha256": "bd6dd785db4575ecc46e689cf040dd17efda9d9b81b253277a24eb631f96c341"
+     "bytes": 2913729,
+     "sha256": "999496e6d3be63a0d2a9f09448b5c39edd5a369af815bb849f38a30872f165c4"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2474202,
-     "sha256": "c1424fe7ed385068bebae342cf04bb245068097ab7820430228170126094c36c"
+     "bytes": 2478967,
+     "sha256": "715c4179fe0da910b1fc5b9297a8c7296db4e975f06c800ef550055259f23ee6"
     }
    }
   },
@@ -1457,7 +1457,7 @@
     "https://freenotecloth.com/"
    ],
    "records": 463,
-   "updated": "2026-12-19",
+   "updated": "2026-12-25",
    "fields": [
     {
      "name": "id",
@@ -1605,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 513169,
-     "sha256": "d18840b0312ad3cda25f1ee9104a9bc3dd904214e3055cb248f2a5b8aec506d1"
+     "bytes": 513194,
+     "sha256": "8a63c931b37b074bf09cf3ece94c8c7238f840485f4e0b2620771d4f0c5d19ae"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
      "bytes": 210029,
-     "sha256": "171bbf978a3c3e439194a3ee5cb2031c869f91bd1cdfe0e15dd312d214b1974f"
+     "sha256": "a64706f0731058075e12e3d3d3747363f2fc440e42814e6ca2ee5dcfb5894960"
     }
    }
   },
@@ -1631,8 +1631,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 185,
-   "updated": "2026-12-19",
+   "records": 187,
+   "updated": "2026-12-25",
    "fields": [
     {
      "name": "id",
@@ -1687,6 +1687,30 @@
    ],
    "preview": [
     {
+     "id": "c-2026-12-25-shoes-counts",
+     "on": "2026-12-25",
+     "kind": "update",
+     "page": "/shoes-made-in-usa/",
+     "what": "How many US-made styles New Balance and Danner list",
+     "was": "New Balance 10 shoe models; Danner 215 boots",
+     "now": "New Balance 11 shoe models, with the 990v3 added; Danner 213 boots",
+     "why": "Both stores’ US-made collections, read again on December 25.",
+     "flagged_by": "Our own re-check",
+     "evidence": "https://www.newbalance.com/made-in-usa-and-uk/made-in-us/ | https://global.danner.com/feature/usa"
+    },
+    {
+     "id": "c-2026-12-25-audi-georgia",
+     "on": "2026-12-25",
+     "kind": "update",
+     "page": "/who-makes-audi-porsche-bentley-and-lamborghini/",
+     "what": "Whether any Audi will be built in the United States",
+     "was": "The page didn’t mention the plan",
+     "now": "A plant in Georgia, approved on December 16, 2026, with production planned for the early 2030s",
+     "why": "Audi announced it on October 25 and Volkswagen’s supervisory board approved it on December 16; read in both companies’ releases on December 25.",
+     "flagged_by": "Our own re-check",
+     "evidence": "https://www.audi.com/en/media-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420 | https://www.volkswagen-group.com/en/press-releases/moving-forward-together-supervisory-board-approves-audi-plant-in-the-us-state-of-georgia-20914"
+    },
+    {
      "id": "c-2026-12-19-sr626sw-ul4200a-date",
      "on": "2026-12-19",
      "kind": "update",
@@ -1721,42 +1745,18 @@
      "why": "Our check of the docket on 19 December found three comments, none seeking withdrawal.",
      "flagged_by": "Our own re-check",
      "evidence": ""
-    },
-    {
-     "id": "c-2026-12-19-lr1130-ul4200a-date",
-     "on": "2026-12-19",
-     "kind": "update",
-     "page": "/lr1130-battery-equivalent/",
-     "what": "The date the UL 4200A-2026 rule covers devices that run on LR1130 cells",
-     "was": "Conditional on comments received by 18 December 2026",
-     "now": "13 February 2027, with comments closed and no withdrawal",
-     "why": "CPSC let the comment deadline pass without withdrawing the rule.",
-     "flagged_by": "Our own re-check",
-     "evidence": ""
-    },
-    {
-     "id": "c-2026-12-19-knives-store-counts",
-     "on": "2026-12-19",
-     "kind": "update",
-     "page": "/knives-made-in-usa/",
-     "what": "How many of Spyderco’s and Kershaw’s knives their own stores list as made in the USA",
-     "was": "Spyderco 121 of 325 knives (37%); Kershaw 78 of 264 shop items (30%)",
-     "now": "Spyderco 113 of 312 (36%); Kershaw 79 of 259 (31%)",
-     "why": "Our monthly recount of each store’s public product lists on 19 December found both lists had changed.",
-     "flagged_by": "Our own re-check",
-     "evidence": "https://spyderco.com/collections/usa-made-knives | https://kershaw.kaiusa.com/usa-made.html | https://kershaw.kaiusa.com/view-all.html"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/corrections.json",
-     "bytes": 141596,
-     "sha256": "d2de39c169a802326d0419a587d7c6e97852c102bd317f96470c2f13013eccad"
+     "bytes": 143531,
+     "sha256": "21922d52f1188f289495116da788cf19616da83a141da3e784e168b026d77112"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/corrections.csv",
-     "bytes": 105018,
-     "sha256": "e19a390766ca00c84eb8e9aa59e645e5989f9b60f102ea7abee9148817bc6def"
+     "bytes": 106160,
+     "sha256": "d2bda366239cc911a01df2d0d0f42bce02d52135786f365a7b1e99676199db5a"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 140,
-   "updated": "2026-12-19",
+   "updated": "2026-12-25",
    "fields": [
     {
      "name": "id",
@@ -1833,9 +1833,9 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-14",
-     "due": "2026-12-21",
-     "result": "1,249 entries; 1 change since the previous pull"
+     "last": "2026-12-22",
+     "due": "2026-12-29",
+     "result": "1,249 entries; no changes since the previous pull"
     },
     {
      "id": "nhtsa-tire-recalls",
@@ -1844,9 +1844,9 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-14",
-     "due": "2026-12-21",
-     "result": "203 entries; no changes since the previous pull"
+     "last": "2026-12-22",
+     "due": "2026-12-29",
+     "result": "204 entries; no changes since the previous pull"
     },
     {
      "id": "usda-establishments",
@@ -1866,8 +1866,8 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-14",
-     "due": "2026-12-21",
+     "last": "2026-12-22",
+     "due": "2026-12-29",
      "result": "19 recalls waiting for review"
     },
     {
@@ -1877,21 +1877,21 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-14",
-     "due": "2026-12-21",
+     "last": "2026-12-22",
+     "due": "2026-12-29",
      "result": "0 filings waiting for review"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 562308,
-     "sha256": "76be2f9107f44fb93c64a67b64ee520d6224ef501f5bf1ae7a0a67f560e8d61f"
+     "bytes": 561604,
+     "sha256": "04f9670c5b3f24fcb40433a2c2238cb8eb13e4455dd1f845b6823130ca777cd6"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 42498,
-     "sha256": "7ded8323c7d41b40bd254956a7478d76edff17b89bc2c2a09166c7b7eb09d426"
+     "bytes": 42435,
+     "sha256": "06b36149e538d5a5a525d3f4abd289789aa9ccc9ad30875bbf35176be8c7e28e"
     }
    }
   },
@@ -1922,8 +1922,8 @@
     "https://www.costco.com/p/-/pampers-swaddlers-ultra-diapers-sizes-1---2/4000436297",
     "https://www.costco.com/p/-/pampers-swaddlers-ultra-diapers-sizes-3---7/4000423015"
    ],
-   "records": 150,
-   "updated": "2026-12-08",
+   "records": 180,
+   "updated": "2026-12-25",
    "fields": [
     {
      "name": "read_on",
@@ -2051,13 +2051,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/costco-diaper-prices.json",
-     "bytes": 47198,
-     "sha256": "2c0fdc15ef41377ecb6c544a0d7546f4776f3e8b6b281407568a74e92eaa4050"
+     "bytes": 56642,
+     "sha256": "c3bc7325ad1e0eaf6b64c49f124b263c5c23a1fe5aa0798101343f7b963699a6"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/costco-diaper-prices.csv",
-     "bytes": 21385,
-     "sha256": "9db7ab2efff1f4023fac486af06bb0a3b4101f52bd726bcec8ce719487cb0608"
+     "bytes": 25683,
+     "sha256": "b6ba59a2933efbba506f8d8250592d8d20b2a9c08f2c55aa685dee247aecc06f"
     }
    }
   },
@@ -2080,7 +2080,7 @@
    "rights": "CC BY covers our table. Product names belong to their owners.",
    "based_on": [],
    "records": 63,
-   "updated": "2026-12-14",
+   "updated": "2026-12-22",
    "fields": [
     {
      "name": "pair",
@@ -2264,7 +2264,7 @@
      "price_read_on": "2026-12-16",
      "evidence": "ev-wsbtv-ks-batteries-2016",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/batteries/#vs",
-     "read_on": "2026-12-14"
+     "read_on": "2026-12-22"
     },
     {
      "pair": "starbucks",
@@ -2296,7 +2296,7 @@
      "price_read_on": "",
      "evidence": "ev-costco-ks-decaf-house-blend",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/coffee/",
-     "read_on": "2026-12-14"
+     "read_on": "2026-12-22"
     },
     {
      "pair": "buffalo-trace",
@@ -2328,7 +2328,7 @@
      "price_read_on": "",
      "evidence": "ev-ttb-ks-bourbon-small-batch-2026 | ev-ttb-ks-bourbon-bib-2026",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/bourbon/",
-     "read_on": "2026-12-14"
+     "read_on": "2026-12-22"
     },
     {
      "pair": "kleenex",
@@ -2360,7 +2360,7 @@
      "price_read_on": "2026-12-06",
      "evidence": "ev-costco-ks-facial-tissue-pack-fsc | ev-fsc-c068161-kimberly-clark | ev-fsc-std-50-001-labelling | ev-kmb-10k-2025-brands",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/toilet-paper/",
-     "read_on": "2026-12-14"
+     "read_on": "2026-12-22"
     },
     {
      "pair": "ocean-spray",
@@ -2392,19 +2392,19 @@
      "price_read_on": "",
      "evidence": "ev-costco-ocean-spray-bottle",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/rumors/#cranberry",
-     "read_on": "2026-12-14"
+     "read_on": "2026-12-22"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.json",
      "bytes": 70225,
-     "sha256": "4908b628ad6b251aa72b6aaa35e285b7f6cfa4fadc09547a5b4d15e566b37aa1"
+     "sha256": "0a39c37ee49a0ceb0a2e5fb0f7a5d55967c94e0c5c989eea4a521d4e80c88db0"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.csv",
      "bytes": 28912,
-     "sha256": "28d74557aa61c38ce88a1ae6f6240c2414a4a77bb5e8d8ea4264b72105bd581c"
+     "sha256": "0576b07913e02025b1479156c3a5734c26de3871c665608133d00ad90a29c9d5"
     }
    }
   },
@@ -2779,7 +2779,7 @@
     "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
    ],
    "records": 1190,
-   "updated": "2026-12-15",
+   "updated": "2026-12-25",
    "fields": [
     {
      "name": "model_year",
@@ -2938,7 +2938,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.json",
      "bytes": 532781,
-     "sha256": "ccdbad407fc72178d4da2cdadc451663783a4fe3a157e636974dc33a7c5bdf67"
+     "sha256": "5a76b71e4024cfdd9c928997f135d806e4ae16fda029538568770223267fc154"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.csv",
