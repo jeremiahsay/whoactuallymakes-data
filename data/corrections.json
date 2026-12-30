@@ -1,13 +1,49 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-25",
+ "generated": "2026-12-30",
  "started": "2026-11-02",
  "count": {
   "correction": 74,
-  "update": 80,
+  "update": 82,
   "clarification": 33
  },
  "items": [
+  {
+   "id": "c-2026-12-30-cr2032-banner-recall",
+   "on": "2026-12-30",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/cr2032-battery-equivalent/",
+   "what": "US recalls whose notice names a CR2032",
+   "was": "15 recalls, 12 of them sold on Amazon",
+   "now": "16 recalls, 13 of them sold on Amazon",
+   "why": "CPSC recall 27149, published December 17, 2026: party banners whose light strips hold two CR2032s within a child’s reach.",
+   "evidence": [
+    {
+     "title": "CPSC recall 27149: There For You Light-Up Party Banners",
+     "url": "https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
+    }
+   ]
+  },
+  {
+   "id": "c-2026-12-29-dewalt-blade-recall",
+   "on": "2026-12-29",
+   "kind": "update",
+   "flagged_by": "Our own re-check",
+   "event": "none",
+   "page": "/where-are-dewalt-tools-made/",
+   "what": "DeWalt recalls that name a country, and how many name Vietnam",
+   "was": "20 recalls, one of them naming Vietnam",
+   "now": "21 recalls, two of them naming Vietnam",
+   "why": "CPSC published recall 27141 on December 17, 2026: about 1.13 million DWA11060 and DWA11080 saw blades that can shed teeth.",
+   "evidence": [
+    {
+     "title": "CPSC recall API: every recall naming Milwaukee or DeWalt",
+     "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=DeWalt"
+    }
+   ]
+  },
   {
    "id": "c-2026-12-25-shoes-counts",
    "on": "2026-12-25",

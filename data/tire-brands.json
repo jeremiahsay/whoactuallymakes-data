@@ -1,16 +1,16 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-22",
- "read": "2026-12-22",
- "next_read": "2027-03-22",
+ "generated": "2026-12-28",
+ "read": "2026-12-28",
+ "next_read": "2027-03-28",
  "recall_file": {
   "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
-  "retrieved": "2026-12-22",
-  "sha256": "5ab3222845778bd380088d066b611132f60931e0b38fd099b7fb7ea21bb022b3"
+  "retrieved": "2026-12-28",
+  "sha256": "39c4027e65518f22a35c2cd57226a2136f09cd9177472965b0e43aa88e2995a4"
  },
  "plant_list": {
   "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
-  "changed": "2026-12-14"
+  "changed": "2026-12-28"
  },
  "stats": {
   "campaigns": 204,
@@ -25,9 +25,9 @@
   "sentury_brands": 10,
   "sentury_plants": 3,
   "zc_plants": 6,
-  "plants_total": 1249,
-  "plants_active": 1181,
-  "plants_china": 527,
+  "plants_total": 1252,
+  "plants_active": 1184,
+  "plants_china": 529,
   "plants_us": 89
  },
  "ask": [

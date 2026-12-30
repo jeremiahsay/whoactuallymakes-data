@@ -309,6 +309,9 @@ code,old_code,name,city,state,country,status
 0AV,,"Hebei Pan Tuo Rubber Products Co., Ltd.",Xingtai,Hebei,China,Active
 0AW,,"QINGDAO DONGHENGDA RUBBER PRODUCTS CO., LTD.",Qingdao,Shandong,China,Active
 0AX,,CENTRE DE RECHERCHE ET DE TECHNOLOGIES DE LADOUX,Cebazat,Auvergne-Rhône-Alpes,France,Active
+0AY,,KUNMING YUNREN TYRE MANUFACTURE CO,Kunming City,Yunnan,China,Active
+0B0,,"QINGDAO ZIHAI RUBBER CO .,LTD",Qingdao,Shandong,China,Active
+0B1,,Factory of MENA Tyres Company,King Abdullah Economic City,Makkah,Saudi Arabia,Active
 101,01,CHINA MANUFACTURERS ALLIANCE,Valencia,California,United States,Active
 102,02,CAOXIAN GUIDESTONE TYRE CO. LTD.,Caoxian,Shandong,China,Closed
 103,03,TANGSHAN LINGFENG TIRE CO.,Tangshan,Hebei,China,Active
@@ -1004,7 +1007,7 @@ code,old_code,name,city,state,country,status
 1R5,R5,"SHANDONG HENGYU RUBBER CO., LTD.",Dongying,Shandong,China,Active
 1R6,R6,"QINGDAO CHONGKUN INDUSTRIAL DEVELOPMENT CO., LTD.",Qingdao,Shandong Province,China,Active
 1R7,R7,"CORPORACION DE OCCIDENTE, SA DE CV",El Salto,Jalisco,Mexico,Active
-1R8,R8,"SUMITOMO RUBBER (THAILAND) CO., LTD.",Amphur Pluakdaeng,Rayong,Thailand,Active
+1R8,R8,"SUMITOMO RUBBER (THAILAND) CO., LTD.-7/232",Amata City,Rayong,Thailand,Active
 1R9,R9,"TAIZHOU JULUN TYRE CO., LTD.","Lunan,Luqiao,Taizhou",Zhejiang,China,Active
 1RA,RA,"TAIZHOU RENLI TIRE CO., LTD.",Taizhou,Zhejing,China,Active
 1RB,RB,"BRIDGESTONE NEUMATICOS DE MONTERREY, S.A. DE C.V./ MONTERREY",Cinega De Flores,Nuevo Leon,Mexico,Active
@@ -1095,7 +1098,7 @@ code,old_code,name,city,state,country,status
 1V7,V7,VSESOJUZNOE OJEDINERIE AVTOEXPORT,Voronezh,,Russia,Active
 1V8,V8,MICHELIN INDIA PVT. LTD.,Sipcot Industrialgummidipoondi Taluk Tiruvallur,,India,Active
 1V9,V9,M & H TIRE COMPANY,Gardner,Massachusetts,United States,Active
-1VA,VA,"SUMITOMO RUBBER (THAILAND) CO., LTD.","Amphur Pluakdaeng, Rayong",,Thailand,Active
+1VA,VA,"SUMITOMO RUBBER (THAILAND) CO., LTD.-7/373",Amata City,Rayong,Thailand,Active
 1VB,VB,"ANHUI DARUI RUBBER CO., LTD",Wuhu,Anhui,China,Active
 1VC,VC,"SHANDONG HENGRONG RUBBER TECHNOLOGY CO., LTD",Dongying,Shandong,China,Active
 1VD,VD,"QINGDAO HONGCHI TYRE CO., LTD.","Pingdu, Qingdao",Shandong,China,Active

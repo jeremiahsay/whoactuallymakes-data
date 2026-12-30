@@ -1,6 +1,6 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-27",
+ "generated": "2026-12-30",
  "title": "Who Actually Makes open data",
  "url": "https://whoactuallymakes.com/data/",
  "licence": {
@@ -14,7 +14,7 @@
   "mirror": "https://github.com/jeremiahsay/whoactuallymakes-data"
  },
  "count": 22,
- "records": 18628,
+ "records": 18633,
  "datasets": [
   {
    "id": "claims",
@@ -626,12 +626,12 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/company-labels.json",
      "bytes": 124678,
-     "sha256": "024796db15b922f62cdab22119f059175579ac1de5dbd2761d783cf161f1e97d"
+     "sha256": "4dcf1abcc40654c9f353e150e5e0ae028da8ad479e353f8af047cd8a3ae723ad"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/company-labels.csv",
      "bytes": 75290,
-     "sha256": "28f6bfb9e7f38dd0491feb82b76c6e072092113a96d97554d8aea04f8497a92b"
+     "sha256": "5c028618734e56df7d5fd884cb3e8aa34d6ee380cff38b6d888574cbdffce6bd"
     }
    }
   },
@@ -656,8 +656,8 @@
     "https://vpic.nhtsa.dot.gov/api/",
     "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-574/section-574.5"
    ],
-   "records": 1249,
-   "updated": "2026-12-14",
+   "records": 1252,
+   "updated": "2026-12-28",
    "fields": [
     {
      "name": "code",
@@ -745,13 +745,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-plants.json",
-     "bytes": 153450,
-     "sha256": "33b063f57749ec491078fbffd213943b3f88c7e9f3081f3b7341d0eddcff59b0"
+     "bytes": 153824,
+     "sha256": "84e933fd1d431939556ec1df182af363968267481acd27298c60390ee57ce9d9"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-plants.csv",
-     "bytes": 91849,
-     "sha256": "25ec84de2f86ead80aec2c2ec0ef3df0776dc426f89319e8f064e4d842f1763e"
+     "bytes": 92073,
+     "sha256": "858fb674d455207f589823ef3d3311c2342db9cead234f0c3c19ff33949037ae"
     }
    }
   },
@@ -779,7 +779,7 @@
     "https://tsdr.uspto.gov/"
    ],
    "records": 67,
-   "updated": "2026-12-22",
+   "updated": "2026-12-28",
    "fields": [
     {
      "name": "brand",
@@ -948,7 +948,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/tire-brands.json",
      "bytes": 241825,
-     "sha256": "9e45f06d079a8aece7818a358097e18627178a54de07afe5b1cb5f4bc5241d2b"
+     "sha256": "da52c7ab93ee028669ad3364966bae69de925e28ec741742ab5934eb8710dce5"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/tire-brands.csv",
@@ -1239,8 +1239,8 @@
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2014%22",
     "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22F-2077-2019%22"
    ],
-   "records": 3287,
-   "updated": "2026-12-25",
+   "records": 3288,
+   "updated": "2026-12-30",
    "fields": [
     {
      "name": "id",
@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2914232,
-     "sha256": "7fee7c08b4b2aae4208a8f8d4fe6c63d828030e817d8e056846495c407bc26fb"
+     "bytes": 2915573,
+     "sha256": "aba277d0d9100a58eedb72f7125b60c64c599bb27fdc5a1576f6ac531800f93c"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2479480,
-     "sha256": "d7140173cdd3587eec7bd17173ba93ae0c9d18379241ce0a5ceb566c3b49a8a9"
+     "bytes": 2480690,
+     "sha256": "4455068c09b0320ca97b37ee2c2d9ce2330fce537334f9606003b1f4973b8bdf"
     }
    }
   },
@@ -1457,7 +1457,7 @@
     "https://freenotecloth.com/"
    ],
    "records": 463,
-   "updated": "2026-12-25",
+   "updated": "2026-12-30",
    "fields": [
     {
      "name": "id",
@@ -1605,13 +1605,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/sources.json",
-     "bytes": 513194,
-     "sha256": "8a63c931b37b074bf09cf3ece94c8c7238f840485f4e0b2620771d4f0c5d19ae"
+     "bytes": 513030,
+     "sha256": "d7963f9c997512173eb74d3f05b615ecd046f20f9a1c89302e5f62380dcf8bcc"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/sources.csv",
      "bytes": 210029,
-     "sha256": "a64706f0731058075e12e3d3d3747363f2fc440e42814e6ca2ee5dcfb5894960"
+     "sha256": "1c0d63d52273b5848833a2f6fc7436d3dbb2a4240ae8b1e66ecd9b951d340c96"
     }
    }
   },
@@ -1631,8 +1631,8 @@
    ],
    "rights": "CC BY covers the whole file.",
    "based_on": [],
-   "records": 187,
-   "updated": "2026-12-25",
+   "records": 189,
+   "updated": "2026-12-30",
    "fields": [
     {
      "name": "id",
@@ -1687,6 +1687,30 @@
    ],
    "preview": [
     {
+     "id": "c-2026-12-30-cr2032-banner-recall",
+     "on": "2026-12-30",
+     "kind": "update",
+     "page": "/cr2032-battery-equivalent/",
+     "what": "US recalls whose notice names a CR2032",
+     "was": "15 recalls, 12 of them sold on Amazon",
+     "now": "16 recalls, 13 of them sold on Amazon",
+     "why": "CPSC recall 27149, published December 17, 2026: party banners whose light strips hold two CR2032s within a child’s reach.",
+     "flagged_by": "Our own re-check",
+     "evidence": "https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
+    },
+    {
+     "id": "c-2026-12-29-dewalt-blade-recall",
+     "on": "2026-12-29",
+     "kind": "update",
+     "page": "/where-are-dewalt-tools-made/",
+     "what": "DeWalt recalls that name a country, and how many name Vietnam",
+     "was": "20 recalls, one of them naming Vietnam",
+     "now": "21 recalls, two of them naming Vietnam",
+     "why": "CPSC published recall 27141 on December 17, 2026: about 1.13 million DWA11060 and DWA11080 saw blades that can shed teeth.",
+     "flagged_by": "Our own re-check",
+     "evidence": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=DeWalt"
+    },
+    {
      "id": "c-2026-12-25-shoes-counts",
      "on": "2026-12-25",
      "kind": "update",
@@ -1721,42 +1745,18 @@
      "why": "Read on regulations.gov and federalregister.gov on 19 December 2026, the day after comments closed.",
      "flagged_by": "Our own re-check",
      "evidence": ""
-    },
-    {
-     "id": "c-2026-12-19-lr44-ul4200a-date",
-     "on": "2026-12-19",
-     "kind": "update",
-     "page": "/lr44-battery-equivalent/",
-     "what": "The status of CPSC's rule for products that hold LR44 or AG13 cells",
-     "was": "Pending the 18 December 2026 comment deadline",
-     "now": "Applies from 13 February 2027, now that the deadline has passed",
-     "why": "The Federal Register has no withdrawal notice, and the docket shows no comment opposing the rule.",
-     "flagged_by": "Our own re-check",
-     "evidence": ""
-    },
-    {
-     "id": "c-2026-12-19-lr41-ul4200a-date",
-     "on": "2026-12-19",
-     "kind": "update",
-     "page": "/lr41-battery-equivalent/",
-     "what": "Whether the new standard for LR41-powered products, such as thermometers, is going ahead",
-     "was": "Expected on that date only if nobody filed a significant objection in time",
-     "now": "Going ahead on 13 February 2027: the comment window has shut and the rule stands",
-     "why": "Our check of the docket on 19 December found three comments, none seeking withdrawal.",
-     "flagged_by": "Our own re-check",
-     "evidence": ""
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/corrections.json",
-     "bytes": 143531,
-     "sha256": "21922d52f1188f289495116da788cf19616da83a141da3e784e168b026d77112"
+     "bytes": 145073,
+     "sha256": "6c03493cdc554581f9c160d8920211796e963615dbef28a69c6ad8776f56e4bd"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/corrections.csv",
-     "bytes": 106160,
-     "sha256": "d2bda366239cc911a01df2d0d0f42bce02d52135786f365a7b1e99676199db5a"
+     "bytes": 107165,
+     "sha256": "9b0ec28cb7f5492cefe88c6a33683d15045039f712d4d4bdd9a71d0dc1efacc5"
     }
    }
   },
@@ -1777,7 +1777,7 @@
    "rights": "CC BY covers the whole file.",
    "based_on": [],
    "records": 140,
-   "updated": "2026-12-27",
+   "updated": "2026-12-30",
    "fields": [
     {
      "name": "id",
@@ -1833,9 +1833,9 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-22",
-     "due": "2026-12-29",
-     "result": "1,249 entries; no changes since the previous pull"
+     "last": "2026-12-28",
+     "due": "2027-01-04",
+     "result": "1,252 entries; 5 changes since the previous pull"
     },
     {
      "id": "nhtsa-tire-recalls",
@@ -1844,8 +1844,8 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-22",
-     "due": "2026-12-29",
+     "last": "2026-12-28",
+     "due": "2027-01-04",
      "result": "204 entries; no changes since the previous pull"
     },
     {
@@ -1855,9 +1855,9 @@
      "how": "hand",
      "every_days": 30,
      "once": false,
-     "last": "2026-12-01",
-     "due": "2026-12-31",
-     "result": "7,264 entries; 188 changes since the previous pull"
+     "last": "2026-12-30",
+     "due": "2027-01-29",
+     "result": "7,263 entries; 172 changes since the previous pull"
     },
     {
      "id": "openfda-leads",
@@ -1866,8 +1866,8 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-22",
-     "due": "2026-12-29",
+     "last": "2026-12-28",
+     "due": "2027-01-04",
      "result": "19 recalls waiting for review"
     },
     {
@@ -1877,21 +1877,21 @@
      "how": "script",
      "every_days": 7,
      "once": false,
-     "last": "2026-12-22",
-     "due": "2026-12-29",
+     "last": "2026-12-28",
+     "due": "2027-01-04",
      "result": "0 filings waiting for review"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/schedule.json",
-     "bytes": 561604,
-     "sha256": "71aa47cc1f351f8fb0c8ece5117178fce79dc98cacb8743853900ea758b48028"
+     "bytes": 561778,
+     "sha256": "488f65c15424191b922e481dee4eab6fcfd6cfd9fa5618146159ace659d1ed0c"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/schedule.csv",
-     "bytes": 42435,
-     "sha256": "06b36149e538d5a5a525d3f4abd289789aa9ccc9ad30875bbf35176be8c7e28e"
+     "bytes": 42223,
+     "sha256": "226150a2cf2ed3d64220c78daa06234b5143140a7277e15db48a6797143088c3"
     }
    }
   },
@@ -2080,7 +2080,7 @@
    "rights": "CC BY covers our table. Product names belong to their owners.",
    "based_on": [],
    "records": 63,
-   "updated": "2026-12-22",
+   "updated": "2026-12-28",
    "fields": [
     {
      "name": "pair",
@@ -2264,7 +2264,7 @@
      "price_read_on": "2026-12-16",
      "evidence": "ev-wsbtv-ks-batteries-2016",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/batteries/#vs",
-     "read_on": "2026-12-22"
+     "read_on": "2026-12-28"
     },
     {
      "pair": "starbucks",
@@ -2296,7 +2296,7 @@
      "price_read_on": "",
      "evidence": "ev-costco-ks-decaf-house-blend",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/coffee/",
-     "read_on": "2026-12-22"
+     "read_on": "2026-12-28"
     },
     {
      "pair": "buffalo-trace",
@@ -2328,7 +2328,7 @@
      "price_read_on": "",
      "evidence": "ev-ttb-ks-bourbon-small-batch-2026 | ev-ttb-ks-bourbon-bib-2026",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/bourbon/",
-     "read_on": "2026-12-22"
+     "read_on": "2026-12-28"
     },
     {
      "pair": "kleenex",
@@ -2360,7 +2360,7 @@
      "price_read_on": "2026-12-06",
      "evidence": "ev-costco-ks-facial-tissue-pack-fsc | ev-fsc-c068161-kimberly-clark | ev-fsc-std-50-001-labelling | ev-kmb-10k-2025-brands",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/toilet-paper/",
-     "read_on": "2026-12-22"
+     "read_on": "2026-12-28"
     },
     {
      "pair": "ocean-spray",
@@ -2392,19 +2392,19 @@
      "price_read_on": "",
      "evidence": "ev-costco-ocean-spray-bottle",
      "answer_page": "https://whoactuallymakes.com/kirkland-signature/rumors/#cranberry",
-     "read_on": "2026-12-22"
+     "read_on": "2026-12-28"
     }
    ],
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.json",
      "bytes": 70225,
-     "sha256": "0a39c37ee49a0ceb0a2e5fb0f7a5d55967c94e0c5c989eea4a521d4e80c88db0"
+     "sha256": "4b0ff3bef5eec0464f562c1a029671cb4cb3b56e9913f4ff0b0dd2af88ab2e4d"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/kirkland-vs-pairs.csv",
      "bytes": 28912,
-     "sha256": "0576b07913e02025b1479156c3a5734c26de3871c665608133d00ad90a29c9d5"
+     "sha256": "a8621a9ab0d37b3aeb84bdcc4cfe9091fca775cd19ffb0364b7ea1644f11afce"
     }
    }
   },
@@ -2554,8 +2554,8 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.json",
-     "bytes": 95001,
-     "sha256": "56c28419bdf9d2722a0955c140522a5e14055c16b117d81fd508d99316e196ff"
+     "bytes": 95191,
+     "sha256": "bef2d0688b48b5fe8dd741752a92ff3b4aac9e7bdf243a3b96b66fbfe0c96f14"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/battery-date-codes.csv",
@@ -2586,8 +2586,8 @@
    "based_on": [
     "https://www.fsis.usda.gov/inspection/establishments/meat-poultry-and-egg-product-inspection-directory"
    ],
-   "records": 7264,
-   "updated": "2026-12-01",
+   "records": 7263,
+   "updated": "2026-12-30",
    "fields": [
     {
      "name": "code",
@@ -2745,13 +2745,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/usda-establishments.json",
-     "bytes": 1672083,
-     "sha256": "5a734b7a5e749f8a6a47c30bf9b0bd89db91661c80a5e674730bde7c48ca33ad"
+     "bytes": 1672462,
+     "sha256": "900e51bf4e5dbb211af5a797680b1a5790dcfb6973a3e2ec7efbd9b9176cf6ba"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/usda-establishments.csv",
-     "bytes": 1489735,
-     "sha256": "4b8c21e2557c889949f4c181b4061b2bb43aa53c595b3f538407082f166fdbd2"
+     "bytes": 1490152,
+     "sha256": "2d11e7f25ef4aa939f85b769e4ff755f89db6026009fcf1b2021188cadff7132"
     }
    }
   },
@@ -2779,7 +2779,7 @@
     "https://www.nhtsa.gov/part-583-american-automobile-labeling-act-reports"
    ],
    "records": 1190,
-   "updated": "2026-12-25",
+   "updated": "2026-12-29",
    "fields": [
     {
      "name": "model_year",
@@ -2938,7 +2938,7 @@
     "json": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.json",
      "bytes": 532781,
-     "sha256": "5a76b71e4024cfdd9c928997f135d806e4ae16fda029538568770223267fc154"
+     "sha256": "6aa9dcffad62b0b3f98277d058c3bd06b1f75b7c66583ea9c02c9125ec89e846"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/car-origin-filings.csv",

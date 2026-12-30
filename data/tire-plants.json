@@ -1,18 +1,18 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-14",
+ "generated": "2026-12-28",
  "source": {
   "publisher": "NHTSA",
   "name": "vPIC tire plant codes",
   "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
-  "list_changed": "2026-12-14",
-  "raw_sha256": "0aeefb1e5450afc1293b334d922b04dd5e29b86ee271d26a05c2cbaf5968ddcb"
+  "list_changed": "2026-12-28",
+  "raw_sha256": "1acb63ec19efd0f731bedfd17b80ed8fdb8e8fbd8e10cf2121d8034078de06ef"
  },
  "rule": {
   "cite": "49 CFR 574.5",
   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-574/section-574.5"
  },
- "count": 1249,
+ "count": 1252,
  "cols": [
   "code",
   "old_code",
@@ -2811,6 +2811,33 @@
    "Cebazat",
    "Auvergne-Rhône-Alpes",
    "France",
+   "Active"
+  ],
+  [
+   "0AY",
+   "",
+   "KUNMING YUNREN TYRE MANUFACTURE CO",
+   "Kunming City",
+   "Yunnan",
+   "China",
+   "Active"
+  ],
+  [
+   "0B0",
+   "",
+   "QINGDAO ZIHAI RUBBER CO .,LTD",
+   "Qingdao",
+   "Shandong",
+   "China",
+   "Active"
+  ],
+  [
+   "0B1",
+   "",
+   "Factory of MENA Tyres Company",
+   "King Abdullah Economic City",
+   "Makkah",
+   "Saudi Arabia",
    "Active"
   ],
   [
@@ -9071,8 +9098,8 @@
   [
    "1R8",
    "R8",
-   "SUMITOMO RUBBER (THAILAND) CO., LTD.",
-   "Amphur Pluakdaeng",
+   "SUMITOMO RUBBER (THAILAND) CO., LTD.-7/232",
+   "Amata City",
    "Rayong",
    "Thailand",
    "Active"
@@ -9890,9 +9917,9 @@
   [
    "1VA",
    "VA",
-   "SUMITOMO RUBBER (THAILAND) CO., LTD.",
-   "Amphur Pluakdaeng, Rayong",
-   "",
+   "SUMITOMO RUBBER (THAILAND) CO., LTD.-7/373",
+   "Amata City",
+   "Rayong",
    "Thailand",
    "Active"
   ],

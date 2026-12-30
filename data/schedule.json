@@ -1,7 +1,7 @@
 {
  "schema": "wam-data/v1",
- "generated": "2026-12-27",
- "last_change": "2026-12-25",
+ "generated": "2026-12-30",
+ "last_change": "2026-12-30",
  "cadence_months": {
   "confirmed": 12,
   "documented": 6,
@@ -24,9 +24,9 @@
    "file_url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetEquipmentPlantCodes?year=2016&equipmentType=1&reportType=All&format=json",
    "hand_note": null,
    "once": false,
-   "last": "2026-12-22",
-   "due": "2026-12-29",
-   "result": "1,249 entries; no changes since the previous pull"
+   "last": "2026-12-28",
+   "due": "2027-01-04",
+   "result": "1,252 entries; 5 changes since the previous pull"
   },
   {
    "id": "nhtsa-tire-recalls",
@@ -43,8 +43,8 @@
    "file_url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
    "hand_note": null,
    "once": false,
-   "last": "2026-12-22",
-   "due": "2026-12-29",
+   "last": "2026-12-28",
+   "due": "2027-01-04",
    "result": "204 entries; no changes since the previous pull"
   },
   {
@@ -62,10 +62,10 @@
    "file_url": "https://www.fsis.usda.gov/sites/default/files/media_file/documents/MPI_Directory_by_Establishment_Number.csv",
    "hand_note": "USDA lists every inspected meat, poultry and egg plant by establishment number. Plants open, close and change hands, so we download the whole directory again each month.",
    "once": false,
-   "last": "2026-12-01",
-   "due": "2026-12-31",
-   "result": "7,264 entries; 188 changes since the previous pull",
-   "edition": "2026-11-23"
+   "last": "2026-12-30",
+   "due": "2027-01-29",
+   "result": "7,263 entries; 172 changes since the previous pull",
+   "edition": "2026-12-28"
   },
   {
    "id": "openfda-leads",
@@ -82,8 +82,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-12-22",
-   "due": "2026-12-29",
+   "last": "2026-12-28",
+   "due": "2027-01-04",
    "result": "19 recalls waiting for review"
   },
   {
@@ -101,8 +101,8 @@
    "file_url": null,
    "hand_note": "Every week our script checks SEC filings from every company our records cite for a completed purchase or sale, a change of control, a merger or a delisting. Foreign companies' reports carry no item numbers, so for them only the merger, tender and delisting forms count.",
    "once": false,
-   "last": "2026-12-22",
-   "due": "2026-12-29",
+   "last": "2026-12-28",
+   "due": "2027-01-04",
    "result": "0 filings waiting for review"
   },
   {
@@ -120,8 +120,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-12-22",
-   "due": "2026-12-29",
+   "last": "2026-12-28",
+   "due": "2027-01-04",
    "result": "50 Costco labels; 0 to review"
   },
   {
@@ -462,8 +462,8 @@
    "file_url": null,
    "hand_note": null,
    "once": false,
-   "last": "2026-12-22",
-   "due": "2026-12-29",
+   "last": "2026-12-28",
+   "due": "2027-01-04",
    "result": "Label files refreshed"
   },
   {
@@ -671,9 +671,9 @@
    "file_url": null,
    "hand_note": "A weekly read of TTB's label approvals for Kirkland (Sundays). TTB doesn't answer our servers, so it runs from a desktop computer. Each new label is read before it is added.",
    "once": false,
-   "last": "2026-12-20",
-   "due": "2026-12-27",
-   "result": "507 Kirkland approvals; 408 on the spirits pages, 8 not yet cited"
+   "last": "2026-12-27",
+   "due": "2027-01-03",
+   "result": "508 Kirkland approvals; 409 on the spirits pages, 9 not yet cited"
   },
   {
    "id": "usga-balls-kirkland",
@@ -1809,11 +1809,11 @@
     "url": "https://www.fda.gov/food/federal-state-local-tribal-and-territorial-cooperative-human-food-programs/interstate-milk-shippers-list"
    },
    "file_url": "https://www.fda.gov/food/federal-state-local-tribal-and-territorial-cooperative-human-food-programs/interstate-milk-shippers-list",
-   "hand_note": "FDA replaced the PDF edition of this list with a searchable database in late November. The lookup keeps the 1 October edition until we read the database instead.",
+   "hand_note": "FDA’s list page now opens a searchable database, and the quarterly PDFs sit on a separate archive page. October 2026 is the newest PDF there, and it is the one this lookup uses. We look for the January edition next.",
    "once": false,
    "last": "2026-11-20",
    "due": "2027-01-05",
-   "result": "2,561 entries; first pull",
+   "result": "2,561 entries; no changes since the previous pull",
    "edition": "2026-10-01"
   },
   {
@@ -2021,8 +2021,8 @@
    "file_url": null,
    "hand_note": "Each brand's US trademark record is re-read at USPTO, and we search again for the brands whose tire trademark we haven't found yet.",
    "once": false,
-   "last": "2026-12-22",
-   "due": "2027-03-22",
+   "last": "2026-12-28",
+   "due": "2027-03-28",
    "result": null
   },
   {
@@ -2268,9 +2268,9 @@
    "file_url": null,
    "hand_note": "CPSC's recall database is searched again for Milwaukee and DeWalt each month, and any new recall added with the country it names.",
    "once": false,
-   "last": "2026-11-28",
-   "due": "2026-12-28",
-   "result": "36 recalls returned (6 Milwaukee and 28 DeWalt listed; 2 Eaton switch recalls skipped); 20 DeWalt and 2 Milwaukee since 2005 name a country"
+   "last": "2026-12-29",
+   "due": "2027-01-28",
+   "result": "37 recalls returned; DeWalt 29 listed (21 name a country), Milwaukee 6"
   },
   {
    "id": "tool-origin-makers",
@@ -2287,9 +2287,9 @@
    "file_url": null,
    "hand_note": "The brands' own US-made pages are read again every three months, and the owners' annual reports when they are filed.",
    "once": false,
-   "last": "2026-11-28",
-   "due": "2026-12-28",
-   "result": "TTI 2025: Milwaukee in Vietnam, Mexico and the US; SBD 2025 10-K: power tool production shifting to Mexico; DeWalt's USA page lists 6 products"
+   "last": "2026-12-29",
+   "due": "2027-01-28",
+   "result": "DeWalt's USA page: same six products; Milwaukee pliers page unchanged"
   },
   {
    "id": "tool-origin-cec",
@@ -2306,9 +2306,9 @@
    "file_url": null,
    "hand_note": "California's appliance register is searched again every three months for DeWalt- and Milwaukee-brand chargers, saved with the date of the read.",
    "once": false,
-   "last": "2026-11-28",
-   "due": "2026-12-28",
-   "result": "DeWalt 370 filings (62 Stanley Black & Decker, 250 E-filliate, 5 other filers); Milwaukee 92 (91 Milwaukee Electric Tool, 1 Techtronic Industries (Dongguan), 2956-20)"
+   "last": "2026-12-29",
+   "due": "2027-01-28",
+   "result": "DeWalt 370 filings, Milwaukee 92; approved lists identical to 28 Nov"
   },
   {
    "id": "tool-origin-lun",
@@ -2325,9 +2325,9 @@
    "file_url": null,
    "hand_note": "The court docket of the glove lawsuit is read again each month for a decision on the appeal.",
    "once": false,
-   "last": "2026-11-28",
-   "due": "2026-12-28",
-   "result": "Appeal open as to Milwaukee Electric Tool; dismissed as to TTI by stipulation (order 21 Apr 2026); district docket's last entry 29 Apr 2026"
+   "last": "2026-12-29",
+   "due": "2027-01-28",
+   "result": "District docket's last entry still 29 Apr 2026"
   },
   {
    "id": "tequila-salisbury-appeal",
@@ -2344,8 +2344,8 @@
    "file_url": null,
    "hand_note": "The appeal in the Kirkland tequila lawsuit is read again each month for new filings or a decision.",
    "once": false,
-   "last": "2026-12-01",
-   "due": "2026-12-31",
+   "last": "2026-12-30",
+   "due": "2027-01-08",
    "result": "Appeal open; schedule of 22 Oct 2026: shoppers' opening brief due 1 Dec 2026, Costco's answering brief 31 Dec 2026"
   },
   {
@@ -2363,9 +2363,9 @@
    "file_url": null,
    "hand_note": "Both makers' warranty pages are read again every three months.",
    "once": false,
-   "last": "2026-11-28",
-   "due": "2026-12-28",
-   "result": "Milwaukee 5-year portable power tools, 3-year M18/M12 packs, no money back; DeWalt 3-year, 1-year free service, 90-day money back; both 18V nominal"
+   "last": "2026-12-29",
+   "due": "2027-01-28",
+   "result": "Milwaukee 5 years; DeWalt 3 years, 1 year free service, 90-day return"
   },
   {
    "id": "clothing-maker-pages",
@@ -2383,7 +2383,7 @@
    "hand_note": "The clothing makers' own pages and store listings, their owners' filings and the FTC's clothing cases are re-read every month.",
    "once": false,
    "last": "2026-11-28",
-   "due": "2026-12-28",
+   "due": "2027-01-02",
    "result": "Thirty-six clothing brands' pages and store feeds, Pendleton's mill pages, the Levi Strauss and Kontoor 10-Ks and the textile labeling rules, 75 documents read on 28 Nov 2026. Each store's Made in USA listing count comes from its own product feed that day."
   },
   {
@@ -2439,9 +2439,9 @@
    "file_url": null,
    "hand_note": "The same NHTSA report, plus Volvo's own reports and Polestar's SEC filing. Has the XC60 started in South Carolina yet?",
    "once": false,
-   "last": "2026-11-29",
-   "due": "2026-12-29",
-   "result": null
+   "last": "2026-12-29",
+   "due": "2027-01-28",
+   "result": "No Volvo release on XC60 production starting; AALA files unchanged"
   },
   {
    "id": "lotus-origin-reads",
@@ -2458,9 +2458,9 @@
    "file_url": null,
    "hand_note": "NHTSA's report, Lotus Technology's SEC filings, Lotus Cars' accounts and the UK register. Has a new holder table been filed since the August 2026 purchase?",
    "once": false,
-   "last": "2026-11-29",
-   "due": "2026-12-29",
-   "result": null
+   "last": "2026-12-29",
+   "due": "2027-01-28",
+   "result": "Two November 6-Ks read; no new holder table"
   },
   {
    "id": "goodman-reads",
@@ -2477,9 +2477,9 @@
    "file_url": null,
    "hand_note": "CPSC's recall list, ENERGY STAR's furnace and heat pump lists, and Goodman's own pages. Any new recall, and does anything say how long the Amana licence now runs?",
    "once": false,
-   "last": "2026-11-29",
-   "due": "2026-12-29",
-   "result": null
+   "last": "2026-12-29",
+   "due": "2027-01-28",
+   "result": "2,559 listings; 50 furnace and 31 heat pump twins; no new recall"
   },
   {
    "id": "cr2032-cpsc-recalls",
@@ -2496,9 +2496,9 @@
    "file_url": null,
    "hand_note": "CPSC's recall database is searched again for CR2032, DL2032, ECR2032, BR2032 and KCR2032 every month.",
    "once": false,
-   "last": "2026-11-30",
-   "due": "2026-12-30",
-   "result": "15 recalls name a CR2032 (8 Jan 2025 to 2 Jul 2026): 4 battery packs (about 505,700 units, EEMB's covering other sizes too) and 11 products (about 296,405 units)."
+   "last": "2026-12-30",
+   "due": "2027-01-29",
+   "result": "16 recalls name a CR2032 (8 Jan 2025 to 17 Dec 2026): 4 battery packs (about 505,700 units, EEMB's covering other sizes too) and 12 products (about 301,001 units)."
   },
   {
    "id": "cr2032-sheets",
@@ -2534,8 +2534,8 @@
    "file_url": null,
    "hand_note": "CPSC's recall database is searched again for SR626SW, 377, 376, AG4 and the cell's other names every month.",
    "once": false,
-   "last": "2026-11-30",
-   "due": "2026-12-30",
+   "last": "2026-12-30",
+   "due": "2027-01-29",
    "result": "No recall names the cell; the one hit (24161) is a boiler model called AG4."
   },
   {
@@ -14600,13 +14600,13 @@
  "pages": [
   {
    "path": "/tire-dot-code-lookup/",
-   "changed": "2026-12-14",
-   "next": "2026-12-29",
+   "changed": "2026-12-28",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     },
     {
      "id": "federal-rule-texts",
@@ -14662,13 +14662,13 @@
   },
   {
    "path": "/usda-establishment-number-lookup/",
-   "changed": "2026-12-01",
-   "next": "2026-12-31",
+   "changed": "2026-12-30",
+   "next": "2027-01-29",
    "tasks": [
     {
      "id": "usda-establishments",
      "what": "USDA meat, poultry and egg plant directory",
-     "due": "2026-12-31"
+     "due": "2027-01-29"
     },
     {
      "id": "federal-rule-texts",
@@ -14741,7 +14741,7 @@
   {
    "path": "/costco-hot-dogs/",
    "changed": "2026-12-07",
-   "next": "2026-12-31",
+   "next": "2027-01-06",
    "tasks": [
     {
      "id": "costco-hot-dogs-reads",
@@ -14751,7 +14751,7 @@
     {
      "id": "usda-establishments",
      "what": "USDA meat, poultry and egg plant directory",
-     "due": "2026-12-31"
+     "due": "2027-01-29"
     }
    ],
    "claims": 3,
@@ -14793,13 +14793,13 @@
   },
   {
    "path": "/kirkland-signature/",
-   "changed": "2026-12-16",
-   "next": "2026-12-27",
+   "changed": "2026-12-27",
+   "next": "2027-01-03",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-27"
+     "due": "2027-01-03"
     }
    ],
    "claims": null,
@@ -14808,12 +14808,12 @@
   {
    "path": "/aldi/",
    "changed": "2026-11-09",
-   "next": "2026-12-29",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": 47,
@@ -14824,12 +14824,12 @@
   {
    "path": "/members-mark/",
    "changed": "2026-11-09",
-   "next": "2026-12-29",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     },
     {
      "id": "walmart-10k-sams-club",
@@ -14845,12 +14845,12 @@
   {
    "path": "/trader-joes/",
    "changed": "2026-11-11",
-   "next": "2026-12-29",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": 402,
@@ -14925,12 +14925,12 @@
   {
    "path": "/kirkland-signature/medicine/",
    "changed": "2026-11-07",
-   "next": "2026-12-29",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": 40,
@@ -15055,12 +15055,12 @@
   {
    "path": "/kirkland-signature/vodka/",
    "changed": "2026-12-01",
-   "next": "2026-12-27",
+   "next": "2027-01-03",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-27"
+     "due": "2027-01-03"
     }
    ],
    "claims": 5,
@@ -15070,18 +15070,18 @@
   },
   {
    "path": "/kirkland-signature/tequila/",
-   "changed": "2026-12-01",
-   "next": "2026-12-27",
+   "changed": "2026-12-27",
+   "next": "2027-01-03",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-27"
+     "due": "2027-01-03"
     },
     {
      "id": "tequila-salisbury-appeal",
      "what": "Salisbury v. Costco: the Ninth Circuit appeal over Kirkland tequila (No. 26-7064)",
-     "due": "2026-12-31"
+     "due": "2027-01-08"
     }
    ],
    "claims": 8,
@@ -15092,12 +15092,12 @@
   {
    "path": "/kirkland-signature/bourbon/",
    "changed": "2026-12-01",
-   "next": "2026-12-27",
+   "next": "2027-01-03",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-27"
+     "due": "2027-01-03"
     }
    ],
    "claims": 3,
@@ -15107,8 +15107,8 @@
   },
   {
    "path": "/kirkland-vs-name-brands/",
-   "changed": "2026-12-22",
-   "next": "2026-12-29",
+   "changed": "2026-12-28",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "kirkland-vs-prices",
@@ -15118,7 +15118,7 @@
     {
      "id": "name-brand-labels",
      "what": "Name-brand labels compared with Kirkland",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": 0,
@@ -15240,7 +15240,7 @@
   {
    "path": "/makers/perrigo/",
    "changed": "2026-12-01",
-   "next": "2026-12-29",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15250,7 +15250,7 @@
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": 39,
@@ -15261,7 +15261,7 @@
   {
    "path": "/makers/lnk-international/",
    "changed": "2026-11-12",
-   "next": "2026-12-29",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15271,7 +15271,7 @@
     {
      "id": "kirkland-medicine-labels",
      "what": "Kirkland medicine labels and FDA approval holders",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": 13,
@@ -15345,7 +15345,7 @@
   },
   {
    "path": "/how-we-know/",
-   "changed": "2026-12-25",
+   "changed": "2026-12-30",
    "next": "2027-01-07",
    "tasks": [],
    "claims": null,
@@ -15353,7 +15353,7 @@
   },
   {
    "path": "/sources/",
-   "changed": "2026-12-25",
+   "changed": "2026-12-30",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15361,7 +15361,7 @@
   },
   {
    "path": "/corrections/",
-   "changed": "2026-12-25",
+   "changed": "2026-12-30",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15369,7 +15369,7 @@
   },
   {
    "path": "/data/",
-   "changed": "2026-12-27",
+   "changed": "2026-12-30",
    "next": null,
    "tasks": [],
    "claims": 0,
@@ -15431,8 +15431,8 @@
   },
   {
    "path": "/makers/misa-imports/",
-   "changed": "2026-12-16",
-   "next": "2026-12-27",
+   "changed": "2026-12-27",
+   "next": "2027-01-03",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15442,7 +15442,7 @@
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-27"
+     "due": "2027-01-03"
     }
    ],
    "claims": 3,
@@ -15494,8 +15494,8 @@
   },
   {
    "path": "/home/",
-   "changed": "2026-12-25",
-   "next": "2026-12-29",
+   "changed": "2026-12-30",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "maker-pages",
@@ -15505,7 +15505,7 @@
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": null,
@@ -15513,7 +15513,7 @@
   },
   {
    "path": "/about/",
-   "changed": "2026-12-27",
+   "changed": "2026-12-30",
    "next": "2027-11-08",
    "tasks": [
     {
@@ -15626,12 +15626,12 @@
   {
    "path": "/kirkland-signature/wine/",
    "changed": "2026-12-16",
-   "next": "2026-12-27",
+   "next": "2027-01-03",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-27"
+     "due": "2027-01-03"
     },
     {
      "id": "federal-rule-texts",
@@ -15645,12 +15645,12 @@
   {
    "path": "/kirkland-signature/beer/",
    "changed": "2026-11-08",
-   "next": "2026-12-27",
+   "next": "2027-01-03",
    "tasks": [
     {
      "id": "ttb-kirkland",
      "what": "TTB label approvals for Kirkland",
-     "due": "2026-12-27"
+     "due": "2027-01-03"
     },
     {
      "id": "federal-rule-texts",
@@ -15664,12 +15664,12 @@
   {
    "path": "/great-value/",
    "changed": "2026-11-09",
-   "next": "2026-12-29",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "openfda-leads",
      "what": "FDA recall records that mention store brands",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": 49,
@@ -16537,23 +16537,23 @@
   },
   {
    "path": "/who-makes-tire-brands/",
-   "changed": "2026-12-22",
-   "next": "2026-12-29",
+   "changed": "2026-12-28",
+   "next": "2027-01-04",
    "tasks": [
     {
      "id": "nhtsa-tire-recalls",
      "what": "NHTSA tire recalls and their Part 573 reports",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     },
     {
      "id": "tire-brands-owners",
      "what": "Tire brand trademark owners (USPTO)",
-     "due": "2027-03-22"
+     "due": "2027-03-28"
     },
     {
      "id": "nhtsa-tire-plants",
      "what": "NHTSA tire plant codes",
-     "due": "2026-12-29"
+     "due": "2027-01-04"
     }
    ],
    "claims": 0,
@@ -16770,8 +16770,8 @@
   },
   {
    "path": "/cr2032-battery-equivalent/",
-   "changed": "2026-12-19",
-   "next": "2026-12-30",
+   "changed": "2026-12-30",
+   "next": "2027-01-08",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16786,7 +16786,7 @@
     {
      "id": "cr2032-cpsc-recalls",
      "what": "CPSC recalls naming CR2032, DL2032, ECR2032, BR2032 or KCR2032 cells",
-     "due": "2026-12-30"
+     "due": "2027-01-29"
     },
     {
      "id": "cr2032-sheets",
@@ -16800,7 +16800,7 @@
   {
    "path": "/sr626sw-battery-equivalent/",
    "changed": "2026-12-19",
-   "next": "2026-12-30",
+   "next": "2027-01-08",
    "tasks": [
     {
      "id": "button-batteries-charts",
@@ -16815,7 +16815,7 @@
     {
      "id": "sr626sw-cpsc-recalls",
      "what": "CPSC recalls naming SR626SW, SR626W, SR626, LR626, AG4, SR66, LR66, 377, 376 or 377A cells",
-     "due": "2026-12-30"
+     "due": "2027-01-29"
     },
     {
      "id": "sr626sw-sheets",
@@ -16828,28 +16828,28 @@
   },
   {
    "path": "/where-are-milwaukee-tools-made/",
-   "changed": "2026-11-28",
-   "next": "2026-12-28",
+   "changed": "2026-12-29",
+   "next": "2027-01-28",
    "tasks": [
     {
      "id": "tool-origin-cpsc",
      "what": "CPSC recalls naming Milwaukee or DeWalt",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     },
     {
      "id": "tool-origin-makers",
      "what": "TTI annual report, Stanley Black & Decker 10-K, DeWalt's and Milwaukee's US-made pages",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     },
     {
      "id": "tool-origin-cec",
      "what": "California appliance register: DeWalt and Milwaukee battery chargers",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     },
     {
      "id": "tool-origin-lun",
      "what": "Xu Lun v. Milwaukee Electric Tool: the Seventh Circuit appeal (No. 25-3347)",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     }
    ],
    "claims": 0,
@@ -16857,23 +16857,23 @@
   },
   {
    "path": "/where-are-dewalt-tools-made/",
-   "changed": "2026-11-28",
-   "next": "2026-12-28",
+   "changed": "2026-12-29",
+   "next": "2027-01-28",
    "tasks": [
     {
      "id": "tool-origin-cpsc",
      "what": "CPSC recalls naming Milwaukee or DeWalt",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     },
     {
      "id": "tool-origin-makers",
      "what": "TTI annual report, Stanley Black & Decker 10-K, DeWalt's and Milwaukee's US-made pages",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     },
     {
      "id": "tool-origin-cec",
      "what": "California appliance register: DeWalt and Milwaukee battery chargers",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     }
    ],
    "claims": 0,
@@ -16881,28 +16881,28 @@
   },
   {
    "path": "/milwaukee-vs-dewalt/",
-   "changed": "2026-12-01",
-   "next": "2026-12-28",
+   "changed": "2026-12-29",
+   "next": "2027-01-28",
    "tasks": [
     {
      "id": "tool-compare-warranty",
      "what": "Milwaukee's and DeWalt's warranty pages, and the two battery pages",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     },
     {
      "id": "tool-origin-cpsc",
      "what": "CPSC recalls naming Milwaukee or DeWalt",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     },
     {
      "id": "tool-origin-makers",
      "what": "TTI annual report, Stanley Black & Decker 10-K, DeWalt's and Milwaukee's US-made pages",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     },
     {
      "id": "tool-origin-cec",
      "what": "California appliance register: DeWalt and Milwaukee battery chargers",
-     "due": "2026-12-28"
+     "due": "2027-01-28"
     }
    ],
    "claims": 0,
@@ -16911,12 +16911,12 @@
   {
    "path": "/clothing-made-in-usa/",
    "changed": "2026-12-01",
-   "next": "2026-12-28",
+   "next": "2027-01-02",
    "tasks": [
     {
      "id": "clothing-maker-pages",
      "what": "Clothing makers' own pages and store product feeds (36 brands), Pendleton's mill and Made in USA pages, the Levi Strauss and Kontoor 10-Ks, the textile rules (16 CFR 303.1, 303.20, 303.33, 303.34; 19 CFR 102.21) and the FTC's clothing cases and closing letters",
-     "due": "2026-12-28"
+     "due": "2027-01-02"
     },
     {
      "id": "clothing-qcew",
@@ -16943,13 +16943,13 @@
   },
   {
    "path": "/where-is-volvo-made/",
-   "changed": "2026-11-30",
-   "next": "2026-12-29",
+   "changed": "2026-12-29",
+   "next": "2027-01-28",
    "tasks": [
     {
      "id": "volvo-origin-reads",
      "what": "Where is Volvo made: NHTSA report, Volvo reports and releases, Polestar's 20-F",
-     "due": "2026-12-29"
+     "due": "2027-01-28"
     }
    ],
    "claims": 0,
@@ -16957,13 +16957,13 @@
   },
   {
    "path": "/who-makes-lotus/",
-   "changed": "2026-12-01",
-   "next": "2026-12-29",
+   "changed": "2026-12-29",
+   "next": "2027-01-28",
    "tasks": [
     {
      "id": "lotus-origin-reads",
      "what": "Who makes Lotus: NHTSA report, Lotus Technology's SEC filings, Lotus Cars Ltd's accounts and the UK register",
-     "due": "2026-12-29"
+     "due": "2027-01-28"
     }
    ],
    "claims": 0,
@@ -16971,13 +16971,13 @@
   },
   {
    "path": "/goodman-serial-number-lookup/",
-   "changed": "2026-11-30",
-   "next": "2026-12-29",
+   "changed": "2026-12-29",
+   "next": "2027-01-28",
    "tasks": [
     {
      "id": "goodman-reads",
      "what": "Goodman, Amana and Daikin: CPSC recalls, ENERGY STAR furnace and heat pump lists, Goodman's plant and warranty pages",
-     "due": "2026-12-29"
+     "due": "2027-01-28"
     }
    ],
    "claims": 0,
@@ -17032,6 +17032,103 @@
   }
  ],
  "done": [
+  {
+   "on": "2026-12-30",
+   "task": "usda-establishments",
+   "what": "USDA’s list of meat, poultry and egg plants, December 28 edition",
+   "result": "Thirty plants are new since the November 23 list and 31 have dropped off, leaving 7,263. Twenty changed name: two in the Los Angeles area, Serv-Rite Meat and Value Meats, are now both listed as Marquez Brothers International. No plant we name on our pages was touched.",
+   "status": "7,263 plants; 30 new, 31 gone, 20 renamed since the November 23 edition"
+  },
+  {
+   "on": "2026-12-30",
+   "task": "tequila-salisbury-appeal",
+   "what": "Kirkland tequila appeal, before Costco’s December 31 deadline",
+   "result": "The trial court’s docket has had no entry since October 23, when the appeal got its number. The appeals court’s own docket wouldn’t load for us, so we can’t yet say whether the shoppers’ December 1 brief went in. We’ll try it again on January 8, after Costco’s answer is due.",
+   "status": "Trial court docket unchanged since 23 Oct 2026; appeal docket not readable on 30 Dec, next try 8 Jan 2027"
+  },
+  {
+   "on": "2026-12-30",
+   "task": "sr626sw-cpsc-recalls",
+   "what": "Any US recall of SR626SW watch cells?",
+   "result": "Still none. The search turned up a single match, a boiler whose model number happens to be AG4.",
+   "status": "No recall names the cell; the one hit (24161) is a boiler model called AG4"
+  },
+  {
+   "on": "2026-12-30",
+   "task": "cr2032-cpsc-recalls",
+   "what": "New recalls that name a CR2032",
+   "result": "One. On December 17 CPSC recalled about 4,596 OuMuaMua “Tiki Bar” party banners sold on Amazon: the light strips arrive with two CR2032s a child can get at. It’s now in the table, the sixteenth. LiCB’s bigger recall of the same day is for CR1225 and CR1632 cells, so it isn’t.",
+   "status": "16 recalls name a CR2032 (8 Jan 2025 to 17 Dec 2026): 4 battery packs and 12 products"
+  },
+  {
+   "on": "2026-12-29",
+   "task": "goodman-reads",
+   "what": "Goodman, Amana and Daikin heat pumps on ENERGY STAR",
+   "result": "Seven heat pump listings joined in December, two Goodman and five Daikin, taking the family to 2,559. ENERGY STAR also began adding “-PC” to many of the model numbers; we drop it so the pairs still line up, and all 31 Goodman and Amana heat pump twins still match. No new recall.",
+   "status": "2,559 listings; 50 furnace and 31 heat pump twins; no new recall"
+  },
+  {
+   "on": "2026-12-29",
+   "task": "lotus-origin-reads",
+   "what": "Lotus Technology’s November filings",
+   "result": "Two announcements, neither with a new list of shareholders: Geely means to help arrange up to RMB 500 million in financing (November 17), and the company plans to buy back $5 million of its shares (November 30). Lotus’s Emira page still doesn’t say who builds the V6.",
+   "status": "Two November 6-Ks read; no new holder table"
+  },
+  {
+   "on": "2026-12-29",
+   "task": "volvo-origin-reads",
+   "what": "Has the XC60 started in South Carolina?",
+   "result": "Not that Volvo has said. Its US press page carries no start-of-production release for Ridgeville, and NHTSA’s 2026 and 2027 parts-content files are the October and June versions we already use.",
+   "status": "No Volvo release on XC60 production starting; AALA files unchanged"
+  },
+  {
+   "on": "2026-12-29",
+   "task": "tool-compare-warranty",
+   "what": "Milwaukee’s five years against DeWalt’s three",
+   "result": "Both warranties read as they did: five years on Milwaukee’s portable power tools; three on most DeWalt tools, with a year of free service and 90 days to return one.",
+   "status": "Milwaukee 5 years; DeWalt 3 years, 1 year free service, 90-day return"
+  },
+  {
+   "on": "2026-12-29",
+   "task": "tool-origin-lun",
+   "what": "The glove forced-labor case against Milwaukee Tool",
+   "result": "No filing has reached the Wisconsin court’s docket since April 29, so there is still no appeal ruling to report.",
+   "status": "District docket's last entry still 29 Apr 2026"
+  },
+  {
+   "on": "2026-12-29",
+   "task": "tool-origin-cec",
+   "what": "Who files DeWalt and Milwaukee chargers in California",
+   "result": "We downloaded the approved list again and compared it with November’s file: not a single character differs. E-filliate still accounts for 250 of the 370 DeWalt-brand filings.",
+   "status": "DeWalt 370 filings, Milwaukee 92; approved lists identical to 28 Nov"
+  },
+  {
+   "on": "2026-12-29",
+   "task": "tool-origin-makers",
+   "what": "DeWalt’s USA list and Milwaukee’s American pliers",
+   "result": "DeWalt lists the same six products as last month, with one renamed: its reciprocating saw blade kit is now a “Demolition” kit. Milwaukee still calls its West Bend pliers US-made with US-sourced materials. Neither owner has filed a new annual report.",
+   "status": "DeWalt's USA page: same six products; Milwaukee pliers page unchanged"
+  },
+  {
+   "on": "2026-12-29",
+   "task": "tool-origin-cpsc",
+   "what": "Milwaukee and DeWalt recalls at CPSC",
+   "result": "A big one since November: 1.13 million DeWalt 10-inch saw blades, made in Vietnam, whose teeth can fly off. The model numbers, the date-code test and the refund line are now on the DeWalt page, and the lookup knows all three model numbers. Milwaukee’s last recall is still the 2025 chainsaw.",
+   "status": "37 recalls returned; DeWalt 29 listed (21 name a country), Milwaukee 6"
+  },
+  {
+   "on": "2026-12-28",
+   "task": "fda-ims",
+   "what": "Where FDA keeps the printable milk shippers list, after its page changed",
+   "result": "The quarterly PDFs are still published; they moved to an archive page of their own. October 2026 is the latest there, so the plant codes in our lookup are from FDA’s current print edition."
+  },
+  {
+   "on": "2026-12-27",
+   "task": "ttb-kirkland",
+   "what": "One more Kirkland tequila approved by TTB",
+   "result": "MPL Brands NV of Las Vegas got a label approval on December 23 for a Kirkland tequila bottled abroad (TTB ID 26352001000525). That makes 17 approvals behind our tequila page. We haven’t opened the label form yet, so we can’t say which bottle it is, and the page’s answer stays as it was.",
+   "status": "508 Kirkland approvals; 409 on the spirits pages, 9 not yet cited"
+  },
   {
    "on": "2026-12-25",
    "task": "beer-brands-records",
@@ -17127,7 +17224,7 @@
    "on": "2026-12-22",
    "task": "fda-ims",
    "what": "FDA’s page for the Interstate Milk Shippers List, looking for an edition newer than 1 October",
-   "result": "FDA no longer posts the list as a quarterly PDF. Since 28 November its page leads to a searchable database, which shows 2,556 US shippers against the 2,561 in our October copy. Our download can’t read the database yet, so the milk plant lookup keeps the 1 October list while we change how we read it."
+   "result": "FDA’s page, updated 28 November, now opens a searchable database in place of the PDF. The database shows 2,556 US shippers against the 2,561 in our October copy. The milk plant lookup stays on the 1 October list for now."
   },
   {
    "on": "2026-12-19",
@@ -17280,92 +17377,6 @@
    "what": "Internet Archive copies",
    "result": "Thirty sources are left without an archived copy, eight fewer than a week ago. Ten are Kia pages and five are Volvo's; the Archive fails on them every time, so we will have to keep our own saved copies or do without.",
    "status": "30 sources still without an archived copy"
-  },
-  {
-   "on": "2026-12-12",
-   "task": "dr-pepper-split",
-   "what": "Keurig Dr Pepper's split",
-   "result": "Dr Pepper's owner is still one company. On 30 November, naming four new directors, Keurig Dr Pepper again said \"early 2027\" for the split and kept the stand-in names Beverage Co. and Global Coffee Co. Its 9 December news was only the quarterly dividend, 23 cents a share.",
-   "status": "Split still planned for early 2027; no final company names"
-  },
-  {
-   "on": "2026-12-12",
-   "task": "everstart-records",
-   "what": "EverStart prices, warranty and charger filings",
-   "result": "An EverStart battery costs the same as a month ago in all eight lines we follow, from $51.37 for lawn and garden (out of stock at our Sacramento store) to $189 for Platinum AGM, and the warranty sheet hasn't changed. Walmart now titles the 24F Maxx \"minimum 725 CCA\" where it said 750. California still lists 62 charger filings, and no SEC filing has named the brand since Clarios's in May 2024.",
-   "status": "Eight prices unchanged; 62 charger filings; no new maker named"
-  },
-  {
-   "on": "2026-12-10",
-   "task": "insignia-register",
-   "what": "Insignia on California's appliance register",
-   "result": "Best Buy filed eight Insignia models on the register's refrigerator and freezer list (NS-UZ18 and NS-UZ21) on 11 November under its own name, so no factory is named for them, and GD Midea filed the NS-AC07PMWH28 portable air conditioner the same day. With two TCL models from 2015 added from the agency's full export, the page counts 725 filings, from the same 34 companies."
-  },
-  {
-   "on": "2026-12-10",
-   "task": "onn-tv-register",
-   "what": "Onn TVs on California's register, Walmart's 10-Q and the onn. support sites",
-   "result": "Shenzhen MTC filed six more Onn TVs, the newest on 10 November, so 330 filings now count. One of them, the 32-inch 32S2V1, was already on file from KTC in July, which makes 30 model numbers with two makers. KTC also filed its first 37 Westinghouse sets on 25 November. Walmart's 30 November 10-Q names neither onn. nor VIZIO, and both support sites read exactly as in November."
-  },
-  {
-   "on": "2026-12-10",
-   "task": "tire-age-carmaker-followup",
-   "what": "Toyota's 2026 RAV4 owner's manual",
-   "result": "Toyota's manuals page loaded this time, and for the 2026 RAV4 it shows no owner's manual to download. The table keeps quoting the 2025 manual; we look again in January."
-  },
-  {
-   "on": "2026-12-10",
-   "task": "fcc-id-register",
-   "what": "The FCC's grantee register and Covered List",
-   "result": "The FCC's grantee download is the very file we saved in November, last updated 22 Mar 2021. Its Covered List gained an entry on 2 Dec, RETN US LLC's internet and network services. That is a service, not a device, so the makers and equipment types the page checks FCC IDs against stay the same."
-  },
-  {
-   "on": "2026-12-10",
-   "task": "craftsman-records",
-   "what": "Craftsman chargers, recalls and Stanley Black & Decker's filings",
-   "result": "No new Craftsman charger in California's register and no new Craftsman or Sears recall at CPSC. Stanley Black & Decker's only filing since its 4 Nov quarterly report is a 7 Dec note on selling Hustler mowers, which leaves Craftsman's ownership as the page tells it."
-  },
-  {
-   "on": "2026-12-10",
-   "task": "store-tools-register",
-   "what": "California's charger register for Hart, Hyper Tough, Husky and Harbor Freight's brands",
-   "result": "Five chargers were filed since November. Jiangmen Keye put three under Hyper Tough on 7 Dec and Ningbo Great Pod one on 23 Nov; Alliance Consumer Group, already Husky's busiest filer, filed its 43rd. Hart and every Harbor Freight brand have nothing new."
-  },
-  {
-   "on": "2026-12-09",
-   "task": "toyota-origin-reads",
-   "what": "Toyota's North America and Japan plant lists",
-   "result": "Kentucky through Guanajuato, then Motomachi through Toyota Auto Body: no model has moved plants. The 2027 parts-content filing still dates from June, with the Land Cruiser its only Toyota."
-  },
-  {
-   "on": "2026-12-09",
-   "task": "usda-legend-read",
-   "what": "What USDA's plant letters and size bands mean",
-   "result": "Page 2 of USDA's data guide settles the letters: M meat, P poultry, I imports, G eggs, V voluntary, which is what our counts pointed to. Page 3 defines size by headcount, so the size chart spells out 500, 10 and $2.5 million."
-  },
-  {
-   "on": "2026-12-08",
-   "task": "costco-coffee-listings",
-   "what": "Nineteen Kirkland coffees on Costco.com",
-   "result": "Decaf House Blend, the one bag that credits Starbucks, can't be delivered in Seattle right now. Eighteen more coffees credit nobody. One bag came off our table: the 3 lb Decaffeinated Dark Roast no longer turns up when you search Costco."
-  },
-  {
-   "on": "2026-12-08",
-   "task": "usga-driver-kirkland",
-   "what": "Conforming driver heads, December 7 edition",
-   "result": "Kirkland's driver sits on page 943 of 1,264: 10.5 degrees, SM Global, LLC, markings word for word as in the November 2 edition. Still no left-handed or second loft."
-  },
-  {
-   "on": "2026-12-08",
-   "task": "usga-balls-kirkland",
-   "what": "Conforming ball list, December update",
-   "result": "Two balls marked Smyth, one white and one yellow, have joined SM Global's entries since November, making eight. Kirkland's three Performance + balls and the Tour Performance are among them, as before."
-  },
-  {
-   "on": "2026-12-08",
-   "task": "kia-origin-reads",
-   "what": "Kia assembly: NHTSA's 2027 filing and kiamedia.com",
-   "result": "Kia priced its first Seltos Hybrid on Dec 3, from $28,390, without saying where it is built; the release's footnote of US-assembled models still runs EV6, EV9, Sportage, gas Sorento and Telluride. The Sportage Hybrid's other plant hasn't been named, and NHTSA's 2027 file dates from June."
   }
  ]
 }
