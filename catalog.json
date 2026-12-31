@@ -1378,13 +1378,13 @@
    "files": {
     "json": {
      "url": "https://whoactuallymakes.com/data/evidence.json",
-     "bytes": 2915573,
-     "sha256": "aba277d0d9100a58eedb72f7125b60c64c599bb27fdc5a1576f6ac531800f93c"
+     "bytes": 2915651,
+     "sha256": "3ce6b53aa5318add7628c671f49eaf35d8db98e7fb7c504e835b6f28309db6d6"
     },
     "csv": {
      "url": "https://whoactuallymakes.com/data/evidence.csv",
-     "bytes": 2480690,
-     "sha256": "4455068c09b0320ca97b37ee2c2d9ce2330fce537334f9606003b1f4973b8bdf"
+     "bytes": 2480770,
+     "sha256": "51c0011fee5434bf044b34f5055f5f82d9ddbdec00c60491b5fdf9613e3b320e"
     }
    }
   },
